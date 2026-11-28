@@ -135,6 +135,8 @@ export interface ClotureModule {
     }
   ): Promise<{
     certified: boolean;
+    deterministicLock: boolean;
+    scope: "realized_unit" | "deterministic_lock";
     winner: unknown;
     leader: unknown;
     nSamples: number;

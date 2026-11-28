@@ -6,7 +6,9 @@
 
 ## 1. OpenAI / vLLM / OpenRouter (`top_logprobs` -> Grey-Box `AscdStopper`)
 
-Replace fixed `n=32` or `n=64` Best-of-N loops with `cloture.consensus_dist` + `cloture.extract_logprob_distribution`. Stops in **21 calls on easy prompts** (67%–92% token savings) with exact finite-sample Type-I error `<= delta`, cancelling remaining in-flight API requests immediately.
+Use `consensus_dist` for repeated score vectors on one fixed prompt. In this revision, statistical evidence consumes a contiguous prefix of preassigned call indices. The sampling law in that order must meet the native test assumptions. Independent, identically distributed rollouts with fixed score extraction suffice. A slow call can fill the lookahead window. Use canonical answer labels and count each rollout once.
+
+Read `scope` on every certified result. A statistical decision identifies the highest expected score under the rollout law. A `deterministic_budget` decision fixes the winner among this panel's allotted calls. An uncertified leader is a provisional estimate. Local cancellation requests can arrive after a provider has completed or billed work. [Replays and evidence](async-votes.md)
 
 ```python
 import asyncio
@@ -40,9 +42,10 @@ async def solve(prompt: str) -> str:
         max_calls=64,
         concurrency=8,
     )
-    answer = res.winner if res.winner is not None else res.leader
-    print(f"Answer={answer} certified={res.certified} calls={res.n_samples} cancelled={res.n_cancelled}")
-    return answer
+    if not res.certified:
+        raise RuntimeError("No certificate at this budget")
+    print(f"Answer={res.winner} scope={res.scope} samples={res.n_samples}")
+    return res.winner
 ```
 
 ---
@@ -195,10 +198,10 @@ import { loadCloture } from "./js/cloture.mjs";
 
 const cloture = await loadCloture("https://pgg898200-ship-it.github.io/cloture/wasm/cloture_core.wasm");
 
-// Cancel remaining in-flight fetch/LLM calls via AbortSignal the millisecond consensus certifies
+// Pass the AbortSignal to a client that supports cancellation.
 const res = await cloture.consensus(
   async (callIdx, signal) => callOpenAI(prompt, { seed: callIdx, signal }),
   { delta: 0.05, maxCalls: 32, concurrency: 6 }
 );
-console.log(res.winner, `certified in ${res.nSamples} calls (cancelled ${res.nCancelled})`);
+console.log({ winner: res.winner, certified: res.certified, scope: res.scope, samples: res.nSamples });
 ```

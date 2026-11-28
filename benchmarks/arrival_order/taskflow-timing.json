@@ -1,0 +1,34 @@
+{
+  "gemini_3_7_flash": {
+    "tasks": 700,
+    "fastest_solved": 412,
+    "slowest_solved": 426,
+    "all_solved": 1260,
+    "all_runs": 2100,
+    "discordant_tasks": 73
+  },
+  "luna": {
+    "tasks": 700,
+    "fastest_solved": 355,
+    "slowest_solved": 344,
+    "all_solved": 1049,
+    "all_runs": 2100,
+    "discordant_tasks": 111
+  },
+  "mini": {
+    "tasks": 700,
+    "fastest_solved": 318,
+    "slowest_solved": 324,
+    "all_solved": 977,
+    "all_runs": 2100,
+    "discordant_tasks": 129
+  },
+  "terra": {
+    "tasks": 700,
+    "fastest_solved": 385,
+    "slowest_solved": 380,
+    "all_solved": 1138,
+    "all_runs": 2100,
+    "discordant_tasks": 90
+  }
+}

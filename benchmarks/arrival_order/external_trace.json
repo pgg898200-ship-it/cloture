@@ -1,0 +1,106 @@
+{
+  "empty_answers_counted_as_misses": 1,
+  "example": {
+    "id": "aime2025-I-13",
+    "ranked_by_duration_seconds_and_exact_match": [
+      [
+        501,
+        1
+      ],
+      [
+        1059,
+        0
+      ],
+      [
+        1381,
+        1
+      ],
+      [
+        1415,
+        1
+      ],
+      [
+        1482,
+        0
+      ],
+      [
+        1515,
+        0
+      ],
+      [
+        1537,
+        0
+      ],
+      [
+        1565,
+        0
+      ],
+      [
+        1660,
+        0
+      ],
+      [
+        1895,
+        0
+      ]
+    ]
+  },
+  "limits": "Binary exact matches, ten runs per question, one model, one benchmark; no inference on certificate error rates or on whether more polls were cancelled.",
+  "models": [
+    "gpt-oss-120b"
+  ],
+  "order": "Within each question, by recorded whole-second request duration then repetition ID. This replays a simultaneous launch; start times are unavailable.",
+  "pass_definition": "Last plain boxed integer, else last digit-group, equals upstream gold integer.",
+  "prefixes": {
+    "1": {
+      "draws": 30,
+      "shortest_passes": 29,
+      "tie_break_range": [
+        29,
+        29
+      ],
+      "tied_cutoffs": 1,
+      "uniform_expected_passes": 27.4
+    },
+    "3": {
+      "draws": 90,
+      "shortest_passes": 85,
+      "tie_break_range": [
+        85,
+        85
+      ],
+      "tied_cutoffs": 4,
+      "uniform_expected_passes": 82.2
+    },
+    "5": {
+      "draws": 150,
+      "shortest_passes": 142,
+      "tie_break_range": [
+        142,
+        142
+      ],
+      "tied_cutoffs": 0,
+      "uniform_expected_passes": 137.0
+    },
+    "10": {
+      "draws": 300,
+      "shortest_passes": 274,
+      "tie_break_range": [
+        274,
+        274
+      ],
+      "tied_cutoffs": 0,
+      "uniform_expected_passes": 274.0
+    }
+  },
+  "questions": 30,
+  "shortest_three_fraction_vs_full_by_question": {
+    "equal": 23,
+    "higher": 6,
+    "lower": 1
+  },
+  "source": "https://github.com/mtkresearch/reasoning-behavior/blob/0147f40bc1089bcdc94f26168d0b5f7dac16d782/data/AIME2025__R10/gpt-oss/p1/results.json",
+  "source_sha256": "e3e18af3507373efa906f701bfc655590404fd0e566a54c4fe8463d462062696",
+  "trials": 300,
+  "uniform_triples_upper_tail_at_observed_count": 0.07377764074074074
+}

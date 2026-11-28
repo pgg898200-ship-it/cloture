@@ -1,0 +1,63 @@
+{
+  "n": 128,
+  "delta": 0.05,
+  "seed": 481516,
+  "minority_probability": 0.4,
+  "delay_unit": "uniform jitter [0,1) plus A shift",
+  "native_library_sha256": "ed6f7d8494fb5402965defd0d570ea49f86274c93301672388f645c841493816",
+  "trials": 2000,
+  "bounded_concurrency_wrong_lower_bound": {
+    "1": 0.0002621440000000001,
+    "4": 0.015267266560000006,
+    "8": 0.14226971793817603,
+    "16": 0.6720777455459108,
+    "32": 0.9939353716012719
+  },
+  "native_CITE_completion_order": {
+    "0.0": {
+      "abstain": 1586,
+      "A": 412,
+      "B": 2
+    },
+    "0.05": {
+      "abstain": 1670,
+      "A": 309,
+      "B": 21
+    },
+    "0.1": {
+      "abstain": 1351,
+      "B": 302,
+      "A": 347
+    },
+    "0.2": {
+      "B": 1530,
+      "abstain": 285,
+      "A": 185
+    },
+    "0.5": {
+      "B": 2000
+    },
+    "1.0": {
+      "B": 2000
+    }
+  },
+  "native_CITE_issue_order": {
+    "abstain": 1607,
+    "A": 393
+  },
+  "hindsight_finite_panel": {
+    "A": 1977,
+    "tie": 12,
+    "B": 11
+  },
+  "homogeneous_thresholds": {
+    "CITE": {
+      "identical_fast_votes": 9,
+      "binomial_failure_of_sufficient_event": 2.480628380239492e-18
+    },
+    "ASC-D": {
+      "identical_fast_votes": 8,
+      "binomial_failure_of_sufficient_event": 2.4254789967427854e-19
+    }
+  }
+}
