@@ -59,4 +59,6 @@ A separate project conversation replayed the async failure on 200 new seeds. The
 
 Two companion conversations reviewed the hybrid patch and agreed on a single upstream pull request. One independently exercised 1,176 Python and 776 JavaScript schedules. Reviewers also found that serialization can turn a structured answer and a literal string into the same label. The revised wrappers preserve those types and reject unsupported labels.
 
+The companion articles include the complete workload replays and the fixed-domain oracle. [Async prefix replay](https://github.com/pgg898200-ship-it/cloture/blob/6cc4e45c52c14a2a045a88f30a103f726b5ec756/docs/research/async-prefix-replay/README.md) · [Fixed-panel routing study](https://github.com/pgg898200-ship-it/cloture/blob/a1f441ebd49e172b321918ad692ffde11a8a30d3/research/panel-routes/README.md)
+
 The reviews were conducted by agents within this project. External engineering teams supplied the public traces. Independent organizational replication and production latency measurements remain open. For a critical workflow, the first question to ask of a certificate is **which decision would still be justified if the slowest agent answered differently?**
