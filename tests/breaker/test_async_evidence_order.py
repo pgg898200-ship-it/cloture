@@ -20,6 +20,48 @@ async def run_votes(kind, spawn, *, limit, width, delta=0.05):
 
 
 class AsyncEvidenceOrderTests(unittest.IsolatedAsyncioTestCase):
+    async def test_typed_labels_cannot_collapse_a_split_panel(self):
+        for left, right in [
+            ({"a": 1}, "{'a': 1}"), (True, 1), (1, 1.0), (None, "None"),
+            (b"x", "x"), ([1], (1,)), ({"k": [True]}, {"k": [1]}),
+        ]:
+            with self.subTest(left=left, right=right):
+                async def vote(i):
+                    return left if i % 2 == 0 else right
+
+                result = await consensus(vote, max_calls=60, concurrency=8)
+                self.assertFalse(result.certified)
+                self.assertEqual(result.n_samples, 60)
+
+    async def test_equivalent_dicts_count_together(self):
+        shared = [None, b"a", 3.0]
+        first = {"a": (shared, shared), "b": [2]}
+        second = {"b": [2], "a": ([None, b"a", 3.0], [None, b"a", 3.0])}
+
+        async def vote(i):
+            return first if i % 2 == 0 else second
+
+        result = await consensus(vote, max_calls=60)
+        self.assertTrue(result.certified)
+        self.assertEqual(result.winner, first)
+        self.assertLess(result.n_samples, 30)
+
+    async def test_unsupported_answer_labels_fail_explicitly(self):
+        cycle = []
+        cycle.append(cycle)
+        for value, error in [
+            (cycle, ValueError), ({"a": float("nan")}, ValueError),
+            (float("inf"), ValueError), (object(), TypeError),
+        ]:
+            with self.subTest(error=error):
+                async def vote(i):
+                    return value
+
+                with self.assertRaises(error):
+                    await consensus(vote, max_calls=4)
+                mapped = await consensus(vote, extract_answer=lambda _: "valid", max_calls=4)
+                self.assertEqual(mapped.winner, "valid")
+
     async def test_fast_minority_does_not_change_statistical_certificate(self):
         # The same preassigned 40 outputs in both runs, with every B returning first.
         async def in_order(i):

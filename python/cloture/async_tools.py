@@ -168,6 +168,33 @@ async def _collect_consensus(
     )
 
 
+def _answer_key(answer: Any, ancestors: Optional[set] = None) -> Any:
+    """Freeze a supported answer into a type-preserving, hashable value."""
+    kind = type(answer)
+    if kind is float and not math.isfinite(answer):
+        raise ValueError("Consensus answer labels must contain only finite numbers")
+    if answer is None or kind in (bool, int, float, str, bytes):
+        return kind, answer
+    if kind not in (dict, list, tuple):
+        raise TypeError("Unsupported consensus label type; use extract_answer to return a supported label")
+
+    if ancestors is None:
+        ancestors = set()
+    identity = id(answer)
+    if identity in ancestors:
+        raise ValueError("Consensus answer labels must be acyclic")
+    ancestors.add(identity)
+    try:
+        if kind is dict:
+            items = frozenset((_answer_key(k, ancestors), _answer_key(v, ancestors))
+                              for k, v in answer.items())
+        else:
+            items = tuple(_answer_key(v, ancestors) for v in answer)
+        return kind, items
+    finally:
+        ancestors.remove(identity)
+
+
 async def consensus(
     spawn_fn: Callable[[int], Awaitable[T]],
     *,
@@ -183,8 +210,10 @@ async def consensus(
     Statistical evidence consumes successive call indices starting at zero. Those
     observations must meet CiteStopper's sampling assumptions, e.g. independent
     identically distributed rollouts. Extractors must depend only on each output.
-    Use a canonical label type (e.g. strings) so distinct answers have distinct
-    keys. Each call must return a fresh awaitable for its assigned sample. A
+    Labels may be None, bool, int, finite float, str, bytes, or acyclic nested
+    dicts, lists and tuples of these built-in types. Types and sequence order are
+    significant. Dict insertion order is ignored. Use extract_answer for other
+    types and keep returned outputs stable. Each call returns a fresh awaitable. A
     stalled early index can fill the window and block new launches. Errors
     propagate and outstanding tasks are cancelled.
 
@@ -202,7 +231,7 @@ async def consensus(
 
     def prepare(out: T) -> Tuple[int, float]:
         ans = extract_answer(out) if extract_answer is not None else out
-        key = ans if isinstance(ans, (str, int, float, bytes, tuple, bool)) else str(ans)
+        key = _answer_key(ans)
         if key not in answer_to_id:
             answer_to_id[key] = len(answers)
             answers.append(ans)

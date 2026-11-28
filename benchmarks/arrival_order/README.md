@@ -38,6 +38,8 @@ The tests compare integer stopping thresholds with exact rational arithmetic, en
 
 The [deadline replay](compare-bounds.json) uses a deadline of one, one simulated jitter unit and fully launched panels. The finite tally and the statistical methods answer different questions. The every-prefix comparator uses the same bets as the checkpoint methods. The [scale replay](scale.json) includes five raw times. Construction, remote inference and transport are outside the timer.
 
+The all-prefix investigation combined a companion team’s prefix-maximum tree, the delayed-vote team’s mixture bound, and exact cutoff compilation from the sequencing team. The companion all-prefix implementation uses a different, 16-bet grid. Run `python verify_mixture_tree.py` to compare it with exact enumerations ([result](mixture-checks.json)). `python metr_mixture.py` verifies and analyzes the pinned public METR run log. Alternatively pass `--input runs.jsonl`. The [receipt](metr-mixture.json) contains timing for each model–suite group and the cheaper partial-prefix comparator. Stakes and budgets are fixed before observing outcomes. Reuse a compiled boundary across decisions with the same parameters. Rational thresholds and native floating-point thresholds can disagree at equality.
+
 ## Public traces
 
 `python external_trace.py` downloads the pinned 20.4 MB AIME trace and verifies its digest. Alternatively supply the local JSON file. The [output](external_trace.json) includes exact match rules, tie sensitivity and expected counts under uniform within-question sampling. One blank answer counts as a miss.

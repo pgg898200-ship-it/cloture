@@ -6,7 +6,7 @@
 
 ## 1. OpenAI / vLLM / OpenRouter (`top_logprobs` -> Grey-Box `AscdStopper`)
 
-Use `consensus_dist` for repeated score vectors on one fixed prompt. In this revision, statistical evidence consumes a contiguous prefix of preassigned call indices. The sampling law in that order must meet the native test assumptions. Independent, identically distributed rollouts with fixed score extraction suffice. A slow call can fill the lookahead window. Use canonical answer labels and count each rollout once.
+Use `consensus_dist` for repeated score vectors on one fixed prompt. In this revision, statistical evidence consumes a contiguous prefix of preassigned call indices. The sampling law in that order must meet the native test assumptions. Independent, identically distributed rollouts with fixed score extraction suffice. A slow call can fill the lookahead window. Count each independently generated rollout once. Request caching, coalescing, retries that replay an old response, and multiple futures wrapping one result can duplicate a vote. An index alone cannot establish freshness.
 
 Read `scope` on every certified result. A statistical decision identifies the highest expected score under the rollout law. A `deterministic_budget` decision fixes the winner among this panel's allotted calls. An uncertified leader is a provisional estimate. Local cancellation requests can arrive after a provider has completed or billed work. [Replays and evidence](async-votes.md)
 
@@ -33,7 +33,7 @@ async def sample_mcq_logprobs(prompt: str, call_idx: int) -> dict[str, float]:
     return {entry.token.strip(): entry.logprob for entry in top}
 
 
-async def solve(prompt: str) -> str:
+async def solve(prompt: str):
     res = await cloture.consensus_dist(
         spawn_fn=lambda i: sample_mcq_logprobs(prompt, i),
         extract_probs=lambda lp: cloture.extract_logprob_distribution(lp, LABELS),
@@ -42,8 +42,8 @@ async def solve(prompt: str) -> str:
         max_calls=64,
         concurrency=8,
     )
-    if not res.certified:
-        raise RuntimeError("No certificate at this budget")
+    if not res.certified or res.scope != "realized_unit":
+        return None  # This caller needs a statistical decision about the rollout law.
     print(f"Answer={res.winner} scope={res.scope} samples={res.n_samples}")
     return res.winner
 ```
@@ -52,7 +52,7 @@ async def solve(prompt: str) -> str:
 
 ## 2. Arbitrary Code / SQL / JSON / Tool Outputs (`CiteStopper` / `consensus`)
 
-When answer spaces are unbounded (canonicalized ASTs, SQL results, extracted final math answers, JSON schemas), use category-agnostic `cloture.consensus`:
+For an open set of answers, use `cloture.consensus`. Built-in scalar labels retain their types. Lists, tuples and dictionaries are compared recursively in Python. JavaScript supports JSON values, including arrays and plain records. Reordering object keys preserves label identity. For custom objects, supply a fixed extractor that returns a supported label. Keep the extracted answer stable once returned.
 
 ```python
 import cloture
@@ -70,7 +70,8 @@ async def solve_open_ended(prompt: str, call_agent_async):
         max_calls=32,
         concurrency=8,
     )
-    return (res.winner if res.winner is not None else res.leader), res
+    answer = res.winner if res.certified and res.scope == "realized_unit" else None
+    return answer, res
 ```
 
 ---
@@ -203,5 +204,6 @@ const res = await cloture.consensus(
   async (callIdx, signal) => callOpenAI(prompt, { seed: callIdx, signal }),
   { delta: 0.05, maxCalls: 32, concurrency: 6 }
 );
-console.log({ winner: res.winner, certified: res.certified, scope: res.scope, samples: res.nSamples });
+const answer = res.certified && res.scope === "realized_unit" ? res.winner : null;
+console.log({ answer, scope: res.scope, samples: res.nSamples });
 ```

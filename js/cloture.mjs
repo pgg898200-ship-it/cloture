@@ -7,6 +7,40 @@
 
 const SCOPE_NAMES = ["realized_unit", "population", "deterministic_lock"];
 
+// Serialize the supported JSON data model without invoking getters or toJSON.
+// Sorting at every object node makes record equality independent of insertion order.
+function answerKey(value, ancestors = new Set()) {
+  if (value === null || typeof value === "boolean" || typeof value === "string" ||
+      (typeof value === "number" && Number.isFinite(value))) return JSON.stringify(value);
+
+  const invalid = () => new TypeError("Consensus labels must be JSON data; use extractAnswer for custom values");
+  if (typeof value !== "object") throw invalid();
+  if (ancestors.has(value)) throw new TypeError("Cyclic consensus label; use extractAnswer");
+  ancestors.add(value);
+  let key;
+  const properties = Reflect.ownKeys(value);
+  function child(name) {
+    const prop = Object.getOwnPropertyDescriptor(value, name);
+    if (!prop?.enumerable || !Object.hasOwn(prop, "value")) throw invalid();
+    return answerKey(prop.value, ancestors);
+  }
+  if (Array.isArray(value)) {
+    // Only the elements and the required length property belong to a JSON array.
+    if (properties.length !== value.length + 1) throw invalid();
+    const elements = [];
+    for (let i = 0; i < value.length; i++) elements.push(child(i));
+    key = "[" + elements.join(",") + "]";
+  } else {
+    const proto = Object.getPrototypeOf(value);
+    if ((proto !== Object.prototype && proto !== null) || properties.some(k => typeof k !== "string")) {
+      throw invalid();
+    }
+    key = "{" + properties.sort().map(k => JSON.stringify(k) + ":" + child(k)).join(",") + "}";
+  }
+  ancestors.delete(value);
+  return key;
+}
+
 function readModeResult(view, ptr) {
   const certified = view.getInt32(ptr + 0, true) !== 0;
   const deterministicLock = view.getInt32(ptr + 4, true) !== 0;
@@ -408,7 +442,9 @@ export async function loadCloture(source) {
   /**
    * Statistical evidence uses the preassigned call-index prefix. Indexed rollouts
    * must satisfy the stopper's sampling assumptions (e.g. iid draws, fixed answer
-   * extraction with distinct canonical keys). An outstanding index can hold up
+   * extraction). Answers must be immutable JSON data: primitives, dense arrays, or
+   * plain records. Object key order is ignored. Use extractAnswer to map other
+   * values to JSON data. An outstanding index can hold up
    * further statistical evidence.
    * Any completed subset can prove a fixed-budget tally lock.
    * @param {(callIndex: number, signal: AbortSignal) => Promise<any>} spawnFn
@@ -470,7 +506,7 @@ export async function loadCloture(source) {
         if (!result.ok) throw result.error;
 
         const answer = extractAnswer(result.value);
-        const key = typeof answer === "string" || typeof answer === "number" ? answer : JSON.stringify(answer);
+        const key = answerKey(answer);
         if (!keyToId.has(key)) {
           keyToId.set(key, answers.length);
           answers.push(answer);

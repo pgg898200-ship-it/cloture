@@ -187,3 +187,38 @@ test("a new tally leader must strictly beat every possible completion", async ()
   assert.ok(Math.abs(result.logThreshold - Math.log(6 / 0.05)) < 1e-12);
   assert.ok(calls.get(0).signal.aborted);
 });
+
+test("a JSON-looking string and an object remain distinct in a 30–30 panel", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const result = await cloture.consensus(async i => i % 2 ? {"a": 1} : '{"a":1}', {
+    maxCalls: 60, concurrency: 5,
+  });
+  assert.equal(result.nSamples, 60);
+  assert.equal(result.certified, false);
+});
+
+test("equivalent nested JSON records form one category", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const first = {outer: [{b: 2, a: true}], value: null};
+  const second = {value: null, outer: [{a: true, b: 2}]};
+  const result = await cloture.consensus(async i => i % 2 ? first : second, {
+    maxCalls: 8, concurrency: 1,
+  });
+  assert.equal(result.certified, true);
+  assert.deepEqual(result.winner, first);
+});
+
+test("ambiguous and non-JSON labels require explicit extraction", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const cyclic = {}; cyclic.self = cyclic;
+  const getter = Object.defineProperty({}, "a", { enumerable: true, get() { throw Error("read getter"); } });
+  const cases = [NaN, Infinity, undefined, [undefined], {a: NaN}, 1n, new Map(), cyclic,
+    new Date(0), Array(1), [Symbol()], getter, { [Symbol("extra")]: 1 }];
+  for (const value of cases) {
+    await assert.rejects(cloture.consensus(async () => value, {maxCalls: 1}), /extractAnswer/);
+  }
+  const result = await cloture.consensus(async () => new Date(0), {
+    maxCalls: 1, extractAnswer: d => d.toISOString(),
+  });
+  assert.equal(result.winner, "1970-01-01T00:00:00.000Z");
+});
