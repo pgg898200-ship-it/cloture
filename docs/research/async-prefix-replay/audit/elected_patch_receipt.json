@@ -1,0 +1,28 @@
+{
+  "source": "arrival-study candidate, prepublication",
+  "sha256": {
+    "python/cloture/async_tools.py": "abcff86b10c132a8c14419e04f05fc08691be05866acd6f6596ca83643317fde",
+    "js/cloture.mjs": "3162128502a9078550ec7fb1dcc3fd0f947fd24b2fd05f9c36c4f3f66f96e7eb",
+    "site/wasm/cloture_core.wasm": "12731636c643a1d63181aedca415b03655d6113d58a34dd5ea3eead5c010faaf",
+    "tests/breaker/test_async_evidence_order.py": "14daa9b99f5108e48d2a0ed7af46a1510ed98c3c22bbc27d566d834d4988c0fd",
+    "js/test.mjs": "79d60568b62e2fbd46998fe565d50144da763770957afcf5c7bc10c3a786c1f8"
+  },
+  "python_forced_schedules": 1176,
+  "python_disposition": {
+    "no_cross": 680,
+    "prefix_lock": 336,
+    "out_of_order_lock": 150,
+    "statistical_cross": 10
+  },
+  "js_forced_schedules": 776,
+  "js_disposition": {
+    "no_cross": 532,
+    "prefix_lock": 168,
+    "out_of_order_lock": 73,
+    "statistical_cross": 3
+  },
+  "python_native_regression_tests": 6,
+  "js_native_regression_tests": 5,
+  "js_input_guard_checks": 14,
+  "python_input_guard_checks": 34
+}

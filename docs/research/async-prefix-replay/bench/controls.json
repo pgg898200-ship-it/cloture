@@ -1,0 +1,816 @@
+{
+  "n": 128,
+  "runs_per_case": 1000,
+  "seed": 47912,
+  "alpha": 0.05,
+  "rules": {
+    "fixed_binomial": {
+      "128": 74
+    },
+    "sparse_same_barrier": {
+      "8": 8,
+      "16": 13,
+      "32": 23,
+      "64": 44,
+      "128": 84
+    },
+    "sparse_joint_binomial": {
+      "8": 8,
+      "16": 13,
+      "32": 23,
+      "64": 41,
+      "128": 76
+    }
+  },
+  "exact_fair_crossing_rates": {
+    "fixed_binomial": 0.04634501544918897,
+    "sparse_same_barrier": 0.02119883197368486,
+    "sparse_joint_binomial": 0.04606523595514913,
+    "full_prefix": 0.041082353418475964
+  },
+  "cases": [
+    {
+      "p": 0.5,
+      "window": 32,
+      "service": "fast wins",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 47,
+            "rate": 0.047,
+            "wilson95": [
+              0.035527,
+              0.06194
+            ]
+          },
+          "median_ms_among_crossings": 1951,
+          "both_crossed_with_full_prefix": 47,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 47,
+            "rate": 0.047,
+            "wilson95": [
+              0.035527,
+              0.06194
+            ]
+          },
+          "median_ms_among_crossings": 4815,
+          "both_crossed_with_full_prefix": 47,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 2.3632,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 39,
+            "rate": 0.039,
+            "wilson95": [
+              0.028659,
+              0.052869
+            ]
+          },
+          "median_ms_among_crossings": 10888,
+          "both_crossed_with_full_prefix": 10,
+          "crossed_only_this": 29,
+          "crossed_only_full_prefix": 37,
+          "median_paired_this_over_full_prefix": 5.3771,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 27,
+            "rate": 0.027,
+            "wilson95": [
+              0.018621,
+              0.038999
+            ]
+          },
+          "median_ms_among_crossings": 1940,
+          "both_crossed_with_full_prefix": 27,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 20,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 41,
+            "rate": 0.041,
+            "wilson95": [
+              0.030365,
+              0.055148
+            ]
+          },
+          "median_ms_among_crossings": 1976,
+          "both_crossed_with_full_prefix": 34,
+          "crossed_only_this": 7,
+          "crossed_only_full_prefix": 13,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 2
+        }
+      }
+    },
+    {
+      "p": 0.5,
+      "window": 32,
+      "service": "independent",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 47,
+            "rate": 0.047,
+            "wilson95": [
+              0.035527,
+              0.06194
+            ]
+          },
+          "median_ms_among_crossings": 4907,
+          "both_crossed_with_full_prefix": 47,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 47,
+            "rate": 0.047,
+            "wilson95": [
+              0.035527,
+              0.06194
+            ]
+          },
+          "median_ms_among_crossings": 4946,
+          "both_crossed_with_full_prefix": 47,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 39,
+            "rate": 0.039,
+            "wilson95": [
+              0.028659,
+              0.052869
+            ]
+          },
+          "median_ms_among_crossings": 14450,
+          "both_crossed_with_full_prefix": 10,
+          "crossed_only_this": 29,
+          "crossed_only_full_prefix": 37,
+          "median_paired_this_over_full_prefix": 2.8354,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 27,
+            "rate": 0.027,
+            "wilson95": [
+              0.018621,
+              0.038999
+            ]
+          },
+          "median_ms_among_crossings": 4881,
+          "both_crossed_with_full_prefix": 27,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 20,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 41,
+            "rate": 0.041,
+            "wilson95": [
+              0.030365,
+              0.055148
+            ]
+          },
+          "median_ms_among_crossings": 4937,
+          "both_crossed_with_full_prefix": 34,
+          "crossed_only_this": 7,
+          "crossed_only_full_prefix": 13,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 3
+        }
+      }
+    },
+    {
+      "p": 0.5,
+      "window": 128,
+      "service": "independent",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 47,
+            "rate": 0.047,
+            "wilson95": [
+              0.035527,
+              0.06194
+            ]
+          },
+          "median_ms_among_crossings": 4886,
+          "both_crossed_with_full_prefix": 47,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 47,
+            "rate": 0.047,
+            "wilson95": [
+              0.035527,
+              0.06194
+            ]
+          },
+          "median_ms_among_crossings": 4940,
+          "both_crossed_with_full_prefix": 47,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 39,
+            "rate": 0.039,
+            "wilson95": [
+              0.028659,
+              0.052869
+            ]
+          },
+          "median_ms_among_crossings": 4964,
+          "both_crossed_with_full_prefix": 10,
+          "crossed_only_this": 29,
+          "crossed_only_full_prefix": 37,
+          "median_paired_this_over_full_prefix": 1.0031,
+          "earlier_than_full_prefix_among_paired": 3
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 27,
+            "rate": 0.027,
+            "wilson95": [
+              0.018621,
+              0.038999
+            ]
+          },
+          "median_ms_among_crossings": 4881,
+          "both_crossed_with_full_prefix": 27,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 20,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 41,
+            "rate": 0.041,
+            "wilson95": [
+              0.030365,
+              0.055148
+            ]
+          },
+          "median_ms_among_crossings": 4893,
+          "both_crossed_with_full_prefix": 34,
+          "crossed_only_this": 7,
+          "crossed_only_full_prefix": 13,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 6
+        }
+      }
+    },
+    {
+      "p": 0.6,
+      "window": 32,
+      "service": "fast wins",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 380,
+            "rate": 0.38,
+            "wilson95": [
+              0.350429,
+              0.410489
+            ]
+          },
+          "median_ms_among_crossings": 2796.0,
+          "both_crossed_with_full_prefix": 380,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 380,
+            "rate": 0.38,
+            "wilson95": [
+              0.350429,
+              0.410489
+            ]
+          },
+          "median_ms_among_crossings": 4979.5,
+          "both_crossed_with_full_prefix": 380,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.8153,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 747,
+            "rate": 0.747,
+            "wilson95": [
+              0.719145,
+              0.772964
+            ]
+          },
+          "median_ms_among_crossings": 9682,
+          "both_crossed_with_full_prefix": 354,
+          "crossed_only_this": 393,
+          "crossed_only_full_prefix": 26,
+          "median_paired_this_over_full_prefix": 3.2304,
+          "earlier_than_full_prefix_among_paired": 22
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 227,
+            "rate": 0.227,
+            "wilson95": [
+              0.202111,
+              0.253979
+            ]
+          },
+          "median_ms_among_crossings": 1982,
+          "both_crossed_with_full_prefix": 227,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 153,
+          "median_paired_this_over_full_prefix": 1.0148,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 657,
+            "rate": 0.657,
+            "wilson95": [
+              0.627027,
+              0.685771
+            ]
+          },
+          "median_ms_among_crossings": 5431,
+          "both_crossed_with_full_prefix": 366,
+          "crossed_only_this": 291,
+          "crossed_only_full_prefix": 14,
+          "median_paired_this_over_full_prefix": 1.005,
+          "earlier_than_full_prefix_among_paired": 70
+        }
+      }
+    },
+    {
+      "p": 0.6,
+      "window": 32,
+      "service": "independent",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 380,
+            "rate": 0.38,
+            "wilson95": [
+              0.350429,
+              0.410489
+            ]
+          },
+          "median_ms_among_crossings": 4994.5,
+          "both_crossed_with_full_prefix": 380,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 380,
+            "rate": 0.38,
+            "wilson95": [
+              0.350429,
+              0.410489
+            ]
+          },
+          "median_ms_among_crossings": 5222.0,
+          "both_crossed_with_full_prefix": 380,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 747,
+            "rate": 0.747,
+            "wilson95": [
+              0.719145,
+              0.772964
+            ]
+          },
+          "median_ms_among_crossings": 11562,
+          "both_crossed_with_full_prefix": 354,
+          "crossed_only_this": 393,
+          "crossed_only_full_prefix": 26,
+          "median_paired_this_over_full_prefix": 2.0091,
+          "earlier_than_full_prefix_among_paired": 37
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 227,
+            "rate": 0.227,
+            "wilson95": [
+              0.202111,
+              0.253979
+            ]
+          },
+          "median_ms_among_crossings": 4952,
+          "both_crossed_with_full_prefix": 227,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 153,
+          "median_paired_this_over_full_prefix": 1.0188,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 657,
+            "rate": 0.657,
+            "wilson95": [
+              0.627027,
+              0.685771
+            ]
+          },
+          "median_ms_among_crossings": 8758,
+          "both_crossed_with_full_prefix": 366,
+          "crossed_only_this": 291,
+          "crossed_only_full_prefix": 14,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 87
+        }
+      }
+    },
+    {
+      "p": 0.6,
+      "window": 128,
+      "service": "independent",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 380,
+            "rate": 0.38,
+            "wilson95": [
+              0.350429,
+              0.410489
+            ]
+          },
+          "median_ms_among_crossings": 4868.5,
+          "both_crossed_with_full_prefix": 380,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 380,
+            "rate": 0.38,
+            "wilson95": [
+              0.350429,
+              0.410489
+            ]
+          },
+          "median_ms_among_crossings": 4956.0,
+          "both_crossed_with_full_prefix": 380,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0075,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 747,
+            "rate": 0.747,
+            "wilson95": [
+              0.719145,
+              0.772964
+            ]
+          },
+          "median_ms_among_crossings": 4830,
+          "both_crossed_with_full_prefix": 354,
+          "crossed_only_this": 393,
+          "crossed_only_full_prefix": 26,
+          "median_paired_this_over_full_prefix": 0.9832,
+          "earlier_than_full_prefix_among_paired": 243
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 227,
+            "rate": 0.227,
+            "wilson95": [
+              0.202111,
+              0.253979
+            ]
+          },
+          "median_ms_among_crossings": 4893,
+          "both_crossed_with_full_prefix": 227,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 153,
+          "median_paired_this_over_full_prefix": 1.0059,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 657,
+            "rate": 0.657,
+            "wilson95": [
+              0.627027,
+              0.685771
+            ]
+          },
+          "median_ms_among_crossings": 4851,
+          "both_crossed_with_full_prefix": 366,
+          "crossed_only_this": 291,
+          "crossed_only_full_prefix": 14,
+          "median_paired_this_over_full_prefix": 0.9923,
+          "earlier_than_full_prefix_among_paired": 222
+        }
+      }
+    },
+    {
+      "p": 0.75,
+      "window": 32,
+      "service": "fast wins",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 1906.0,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4858.0,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 2.4657,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 6922.5,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 3.4965,
+          "earlier_than_full_prefix_among_paired": 2
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 996,
+            "rate": 0.996,
+            "wilson95": [
+              0.98976,
+              0.998443
+            ]
+          },
+          "median_ms_among_crossings": 1922.0,
+          "both_crossed_with_full_prefix": 996,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 4,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 1922.5,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 43
+        }
+      }
+    },
+    {
+      "p": 0.75,
+      "window": 32,
+      "service": "independent",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4542.5,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4888.5,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0609,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 7624.5,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.679,
+          "earlier_than_full_prefix_among_paired": 12
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 996,
+            "rate": 0.996,
+            "wilson95": [
+              0.98976,
+              0.998443
+            ]
+          },
+          "median_ms_among_crossings": 4689.0,
+          "both_crossed_with_full_prefix": 996,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 4,
+          "median_paired_this_over_full_prefix": 1.0252,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4606.5,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 179
+        }
+      }
+    },
+    {
+      "p": 0.75,
+      "window": 128,
+      "service": "independent",
+      "results": {
+        "full_prefix": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4303.5,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.0,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "contiguous": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4869.0,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 1.1149,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "fixed_binomial": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4062.0,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 0.937,
+          "earlier_than_full_prefix_among_paired": 857
+        },
+        "sparse_same_barrier": {
+          "crossed": {
+            "count": 996,
+            "rate": 0.996,
+            "wilson95": [
+              0.98976,
+              0.998443
+            ]
+          },
+          "median_ms_among_crossings": 4399.5,
+          "both_crossed_with_full_prefix": 996,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 4,
+          "median_paired_this_over_full_prefix": 1.0139,
+          "earlier_than_full_prefix_among_paired": 0
+        },
+        "sparse_joint_binomial": {
+          "crossed": {
+            "count": 1000,
+            "rate": 1.0,
+            "wilson95": [
+              0.996173,
+              1
+            ]
+          },
+          "median_ms_among_crossings": 4120.0,
+          "both_crossed_with_full_prefix": 1000,
+          "crossed_only_this": 0,
+          "crossed_only_full_prefix": 0,
+          "median_paired_this_over_full_prefix": 0.9579,
+          "earlier_than_full_prefix_among_paired": 814
+        }
+      }
+    }
+  ]
+}

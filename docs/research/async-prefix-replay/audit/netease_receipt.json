@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "all_tasks": 999799,
+    "all_annotations": 6016319,
+    "eligible": 939499,
+    "first_agrees": 618304,
+    "last_agrees": 800063,
+    "first_agrees_only": 40046,
+    "last_agrees_only": 221805,
+    "excluded_tied_middle_plurality": 60255,
+    "excluded_too_small": 44,
+    "excluded_tied_endpoint_time": 1
+  },
+  "first_agreement": 0.6581209772442547,
+  "last_agreement": 0.8515847276048192,
+  "tasksets_with_higher_last": 304,
+  "tasksets_with_lower_last": 124,
+  "tasksets_tied": 7
+}

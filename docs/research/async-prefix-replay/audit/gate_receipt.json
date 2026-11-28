@@ -1,0 +1,30 @@
+{
+  "exhaustion": {
+    "exhaustive_size": 6,
+    "levels": [
+      2,
+      3,
+      5,
+      9
+    ],
+    "schedules": 184320,
+    "updates": 1105920,
+    "distinct_partial_states_per_level": 729
+  },
+  "default_threshold": {
+    "size": 9,
+    "threshold": 20,
+    "states": 19683,
+    "forced_crossings": 3
+  },
+  "null": {
+    "slots": 32,
+    "threshold": 20,
+    "total_worlds": 4294967296,
+    "all_wins_first_needed": 8,
+    "all_wins_first_cross": 4290452423,
+    "fixed_order_cross": 140710344,
+    "fixed_order_p": 0.03276167996227741,
+    "all_wins_first_p": 0.9989487992133945
+  }
+}

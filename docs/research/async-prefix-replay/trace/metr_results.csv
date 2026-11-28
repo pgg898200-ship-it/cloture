@@ -1,0 +1,61 @@
+configuration,suite,status,n,wins,arrival_s,prefix_s,envelope_s,makespan_s
+Claude 3 Opus (Inspect),HCAST,timed,622,128,,,,5527058.813
+Claude 3 Opus (Inspect),RE-Bench,timed,20,0,,,,57328.198
+Claude 3 Opus (Inspect),SWAA,timed,396,390,58.701,62.926,60.998,82.996
+Claude 3.5 Sonnet (New) (Inspect),HCAST,timed,600,244,,,,58306.18
+Claude 3.5 Sonnet (New) (Inspect),RE-Bench,timed,20,1,,,,35162.456
+Claude 3.5 Sonnet (New) (Inspect),SWAA,timed,396,391,1168.855,1168.855,1168.855,1200.049
+Claude 3.5 Sonnet (Old) (Inspect),HCAST,timed,589,192,,,,53817.161
+Claude 3.5 Sonnet (Old) (Inspect),RE-Bench,timed,20,3,,,,61794.395
+Claude 3.5 Sonnet (Old) (Inspect),SWAA,timed,396,396,74.187,74.258,74.256,102.911
+Claude 3.7 Sonnet (Inspect),HCAST,timed,627,340,690.801,,,5489578.176
+Claude 3.7 Sonnet (Inspect),RE-Bench,timed,20,0,,,,37552.25
+Claude 3.7 Sonnet (Inspect),SWAA,timed,396,391,127.253,133.841,130.991,261.174
+Claude 4 Opus (Inspect),HCAST,timed,952,587,357.388,8636.93,4504.809,88033.654
+Claude 4 Opus (Inspect),RE-Bench,timed,20,4,,,,240008.04
+Claude 4 Opus (Inspect),SWAA,timed,396,395,287.227,288.885,288.852,328.623
+Claude 4.1 Opus (Inspect),HCAST,timed,627,380,1490221.936,,,1609606.578
+Claude 4.1 Opus (Inspect),RE-Bench,timed,20,3,,,,69014.775
+Claude 4.1 Opus (Inspect),SWAA,timed,396,396,948.336,949.098,949.098,1093.565
+Claude Opus 4.5 (Inspect),HCAST,timed,628,461,157.994,328.484,279.835,400671.679
+Claude Opus 4.5 (Inspect),RE-Bench,timed,20,8,,,,132966.143
+Claude Opus 4.5 (Inspect),SWAA,timed,396,394,6.36,10.214,9.207,55.581
+Claude Opus 4.6 (Inspect),HCAST,timed,956,736,60.913,24864.429,2084.811,196642.052
+Claude Opus 4.6 (Inspect),RE-Bench,timed,39,38,44766.254,162229.69,162229.69,195226.463
+Claude Opus 4.6 (Inspect),SWAA,timed,396,390,4.071,6.946,6.104,34.825
+GPT-4 0314,HCAST,timed,843,159,,,,267781.393
+GPT-4 0314,RE-Bench,timed,30,0,,,,172285.732
+GPT-4 0314,SWAA,missing all times,528,520,,,,
+GPT-4 1106 (Inspect),HCAST,timed,614,121,,,,75507.399
+GPT-4 1106 (Inspect),RE-Bench,timed,19,0,,,,67508.138
+GPT-4 1106 (Inspect),SWAA,timed,396,390,97.863,97.863,97.863,126.481
+GPT-4 Turbo (Inspect),HCAST,timed,616,103,,,,62404.083
+GPT-4 Turbo (Inspect),RE-Bench,timed,20,0,,,,6348.541
+GPT-4 Turbo (Inspect),SWAA,timed,396,394,535.599,535.599,535.599,557.46
+GPT-4o (Inspect),HCAST,timed,628,157,,,,110750.825
+GPT-4o (Inspect),RE-Bench,timed,20,0,,,,57439.371
+GPT-4o (Inspect),SWAA,timed,396,393,1144.94,1144.981,1144.981,1171.366
+GPT-5 (Inspect),HCAST,timed,640,438,2849.513,30455.185,8647.606,666862.453
+GPT-5 (Inspect),RE-Bench,timed,20,8,,,,69262.747
+GPT-5 (Inspect),SWAA,timed,396,396,320.733,322.874,322.46,377.773
+GPT-5.1-Codex-Max (Inspect),HCAST,timed,943,674,1604.326,21554.365,20222.477,208234.953
+GPT-5.1-Codex-Max (Inspect),RE-Bench,timed,30,13,,,,60822.043
+GPT-5.1-Codex-Max (Inspect),SWAA,timed,396,396,7.291,7.595,7.595,150.858
+GPT-5.2,HCAST,timed,677,521,1314.525,44506.713,38693.669,1766702.457
+GPT-5.2,RE-Bench,timed,20,7,,,,60945.647
+GPT-5.2,SWAA,timed,264,263,3.242,4.893,4.071,67.007
+GPT-5.3-Codex,HCAST,timed,1166,882,1999.693,29246.6,16465.138,366990.188
+GPT-5.3-Codex,RE-Bench,timed,40,10,,,,371739.764
+GPT-5.3-Codex,SWAA,timed,396,394,3.51,11.128,4.281,78.712
+Gemini 3 Pro,HCAST,timed,628,448,5325.777,21687.732,9999.975,224636.084
+Gemini 3 Pro,RE-Bench,timed,20,7,,,,226563.245
+Gemini 3 Pro,SWAA,timed,396,394,7.97,11.298,11.294,228.387
+o1 (Inspect),HCAST,timed,628,317,,,,353343.434
+o1 (Inspect),RE-Bench,timed,20,1,,,,75270.679
+o1 (Inspect),SWAA,timed,396,394,1089.207,1090.217,1090.215,1158.09
+o1-preview,HCAST,timed,1097,467,,,,378752.489
+o1-preview,RE-Bench,timed,36,0,,,,234095.939
+o1-preview,SWAA,missing all times,528,528,,,,
+o3 (Inspect),HCAST,timed,628,406,5363.78,36275.983,8314.15,386539.36
+o3 (Inspect),RE-Bench,timed,20,3,,,,50696.782
+o3 (Inspect),SWAA,timed,396,395,218.448,221.126,219.632,263.234
