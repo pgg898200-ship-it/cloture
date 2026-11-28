@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 263" role="img" aria-labelledby="title desc"><title id="title">The same ten unanimous votes after one route changes to B</title><desc id="desc">In a five plus five layout the five changed votes force a tie. After moving two calls to a third route, rewriting one of the four-vote routes leaves six votes for A.</desc><rect width="760" height="263" rx="12" fill="#f5f6f3"/>
+<text x="25" y="32" fill="#263736" font-size="21" font-weight="650" font-family="Inter,Arial,sans-serif">All ten votes start at A. One entire route changes to B.</text>
+<text x="25" y="91" fill="#263736" font-size="17" font-weight="650" font-family="Inter,Arial,sans-serif">Recorded routes</text>
+<rect x="224" y="65" width="140" height="37" rx="8" fill="none" stroke="#624379" stroke-width="1.4"/>
+<rect x="229" y="71" width="23" height="25" rx="5" fill="#624379"/>
+<text x="235" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<rect x="255" y="71" width="23" height="25" rx="5" fill="#624379"/>
+<text x="261" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<rect x="281" y="71" width="23" height="25" rx="5" fill="#624379"/>
+<text x="287" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<rect x="307" y="71" width="23" height="25" rx="5" fill="#624379"/>
+<text x="313" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<rect x="333" y="71" width="23" height="25" rx="5" fill="#624379"/>
+<text x="339" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<text x="229" y="124" fill="#263736" font-size="12" font-weight="400" font-family="Inter,Arial,sans-serif">Route 1</text>
+<rect x="374" y="65" width="140" height="37" rx="8" fill="none" stroke="#126354" stroke-width="1.4"/>
+<rect x="379" y="71" width="23" height="25" rx="5" fill="#126354"/>
+<text x="385" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="405" y="71" width="23" height="25" rx="5" fill="#126354"/>
+<text x="411" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="431" y="71" width="23" height="25" rx="5" fill="#126354"/>
+<text x="437" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="457" y="71" width="23" height="25" rx="5" fill="#126354"/>
+<text x="463" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="483" y="71" width="23" height="25" rx="5" fill="#126354"/>
+<text x="489" y="89" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<text x="379" y="124" fill="#263736" font-size="12" font-weight="400" font-family="Inter,Arial,sans-serif">Route 2</text>
+<text x="593" y="85" fill="#263736" font-size="20" font-weight="650" font-family="Inter,Arial,sans-serif">5 A  /  5 B</text>
+<text x="593" y="109" fill="#263736" font-size="15" font-weight="400" font-family="Inter,Arial,sans-serif">Tie</text>
+<text x="25" y="191" fill="#263736" font-size="17" font-weight="650" font-family="Inter,Arial,sans-serif">Two calls rerouted</text>
+<rect x="224" y="165" width="114" height="37" rx="8" fill="none" stroke="#624379" stroke-width="1.4"/>
+<rect x="229" y="171" width="23" height="25" rx="5" fill="#624379"/>
+<text x="235" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<rect x="255" y="171" width="23" height="25" rx="5" fill="#624379"/>
+<text x="261" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<rect x="281" y="171" width="23" height="25" rx="5" fill="#624379"/>
+<text x="287" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<rect x="307" y="171" width="23" height="25" rx="5" fill="#624379"/>
+<text x="313" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">B</text>
+<text x="229" y="224" fill="#263736" font-size="12" font-weight="400" font-family="Inter,Arial,sans-serif">Route 1</text>
+<rect x="348" y="165" width="114" height="37" rx="8" fill="none" stroke="#126354" stroke-width="1.4"/>
+<rect x="353" y="171" width="23" height="25" rx="5" fill="#126354"/>
+<text x="359" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="379" y="171" width="23" height="25" rx="5" fill="#126354"/>
+<text x="385" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="405" y="171" width="23" height="25" rx="5" fill="#126354"/>
+<text x="411" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="431" y="171" width="23" height="25" rx="5" fill="#126354"/>
+<text x="437" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<text x="353" y="224" fill="#263736" font-size="12" font-weight="400" font-family="Inter,Arial,sans-serif">Route 2</text>
+<rect x="472" y="165" width="62" height="37" rx="8" fill="none" stroke="#126354" stroke-width="1.4"/>
+<rect x="477" y="171" width="23" height="25" rx="5" fill="#126354"/>
+<text x="483" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<rect x="503" y="171" width="23" height="25" rx="5" fill="#126354"/>
+<text x="509" y="189" fill="white" font-size="14" font-weight="650" font-family="Inter,Arial,sans-serif">A</text>
+<text x="477" y="224" fill="#263736" font-size="12" font-weight="400" font-family="Inter,Arial,sans-serif">Route 3</text>
+<text x="593" y="185" fill="#263736" font-size="20" font-weight="650" font-family="Inter,Arial,sans-serif">6 A  /  4 B</text>
+<text x="593" y="209" fill="#263736" font-size="15" font-weight="400" font-family="Inter,Arial,sans-serif">A wins</text>
+<path d="M25 145h708" stroke="#cbd2ce"/>
+</svg>

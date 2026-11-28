@@ -1,0 +1,1174 @@
+{
+  "questions": 588,
+  "slots_per_item": 10,
+  "unresolved": 35,
+  "unanimous": 438,
+  "unanimous_key_disagreements": 15,
+  "no_rewrites": {
+    "certified": 576,
+    "key_disagreements": 57
+  },
+  "one_model": {
+    "certified": 551,
+    "key_disagreements": 42
+  },
+  "one_developer": {
+    "certified": 533,
+    "key_disagreements": 37
+  },
+  "one_recorded_route": {
+    "certified": 0,
+    "key_disagreements": 0
+  },
+  "single_moves": {
+    "claude-haiku-5-5": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "claude-sonnet-5-5": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "deepseek-v4.1-flash-flex": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "gemini-3.8-flash": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "gemma-4-31b": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "glm-5.3": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "glm-5.3-flash-flex": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "gpt-6-luna": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "gpt-6.1-sol": {
+      "certified": 0,
+      "key_disagreements": 0
+    },
+    "qwen-3.8-27b": {
+      "certified": 0,
+      "key_disagreements": 0
+    }
+  },
+  "two_moves": [
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gemma-4-31b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "glm-5.3"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "qwen-3.8-27b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gemma-4-31b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "glm-5.3"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "qwen-3.8-27b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gemma-4-31b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "glm-5.3"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "qwen-3.8-27b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "gemma-4-31b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "glm-5.3"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "qwen-3.8-27b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6.1-sol",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6.1-sol",
+        "gemma-4-31b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6.1-sol",
+        "glm-5.3"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6.1-sol",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    },
+    {
+      "moved": [
+        "gpt-6.1-sol",
+        "qwen-3.8-27b"
+      ],
+      "certified": 438,
+      "key_disagreements": 15
+    }
+  ],
+  "one_route_dropped_from_electorate": {
+    "certified": 549,
+    "key_disagreements": 43
+  },
+  "three_moves": [
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gemini-3.8-flash",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gemini-3.8-flash",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gemini-3.8-flash",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gemini-3.8-flash",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gemini-3.8-flash",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6-luna",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6-luna",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6-luna",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6-luna",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6-luna",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6.1-sol",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6.1-sol",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6.1-sol",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6.1-sol",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-haiku-5-5",
+        "gpt-6.1-sol",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gemini-3.8-flash",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gemini-3.8-flash",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gemini-3.8-flash",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gemini-3.8-flash",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gemini-3.8-flash",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6.1-sol",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6.1-sol",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6.1-sol",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6.1-sol",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "claude-sonnet-5-5",
+        "gpt-6.1-sol",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6-luna",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6-luna",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6-luna",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6-luna",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6-luna",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6.1-sol",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6.1-sol",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6.1-sol",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6.1-sol",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gemini-3.8-flash",
+        "gpt-6.1-sol",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "gpt-6.1-sol",
+        "deepseek-v4.1-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "gpt-6.1-sol",
+        "gemma-4-31b"
+      ],
+      "certified": 461,
+      "key_disagreements": 17
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "gpt-6.1-sol",
+        "glm-5.3"
+      ],
+      "certified": 468,
+      "key_disagreements": 18
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "gpt-6.1-sol",
+        "glm-5.3-flash-flex"
+      ],
+      "certified": 466,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gpt-6-luna",
+        "gpt-6.1-sol",
+        "qwen-3.8-27b"
+      ],
+      "certified": 461,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "gemma-4-31b",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "gemma-4-31b",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "gemma-4-31b",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "gemma-4-31b",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "gemma-4-31b",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3-flash-flex",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3-flash-flex",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3-flash-flex",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3-flash-flex",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "glm-5.3-flash-flex",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "qwen-3.8-27b",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "qwen-3.8-27b",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "qwen-3.8-27b",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "qwen-3.8-27b",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "deepseek-v4.1-flash-flex",
+        "qwen-3.8-27b",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3-flash-flex",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3-flash-flex",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3-flash-flex",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3-flash-flex",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "glm-5.3-flash-flex",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "qwen-3.8-27b",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "qwen-3.8-27b",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "qwen-3.8-27b",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "qwen-3.8-27b",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "gemma-4-31b",
+        "qwen-3.8-27b",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "glm-5.3-flash-flex",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "glm-5.3-flash-flex",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "glm-5.3-flash-flex",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "glm-5.3-flash-flex",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "glm-5.3-flash-flex",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "qwen-3.8-27b",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "qwen-3.8-27b",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "qwen-3.8-27b",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "qwen-3.8-27b",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3",
+        "qwen-3.8-27b",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    },
+    {
+      "moved": [
+        "glm-5.3-flash-flex",
+        "qwen-3.8-27b",
+        "claude-haiku-5-5"
+      ],
+      "certified": 450,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3-flash-flex",
+        "qwen-3.8-27b",
+        "claude-sonnet-5-5"
+      ],
+      "certified": 458,
+      "key_disagreements": 19
+    },
+    {
+      "moved": [
+        "glm-5.3-flash-flex",
+        "qwen-3.8-27b",
+        "gemini-3.8-flash"
+      ],
+      "certified": 461,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3-flash-flex",
+        "qwen-3.8-27b",
+        "gpt-6-luna"
+      ],
+      "certified": 456,
+      "key_disagreements": 21
+    },
+    {
+      "moved": [
+        "glm-5.3-flash-flex",
+        "qwen-3.8-27b",
+        "gpt-6.1-sol"
+      ],
+      "certified": 460,
+      "key_disagreements": 20
+    }
+  ],
+  "counterfactual": "Recorded votes held fixed. One new distinct route assumed."
+}

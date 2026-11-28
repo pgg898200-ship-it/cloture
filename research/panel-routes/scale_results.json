@@ -1,0 +1,549 @@
+{
+  "environment": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "panel_sha256": "0089811f7546268f0c272c79cbc802d2d98eafc46a0631bcabf15781ab84707d",
+    "benchmark_sha256": "8ec6a6c92beb3ec71e39e26bd6f1033454dad4aae5896b377f3c75c014ba2ac5"
+  },
+  "seed": 29471,
+  "reps": 9,
+  "method": "One warmed in-process snapshot per case. All report full rival bounds and one witness. Randomized method order in each rep. Exact results checked after timing. 7% expected pending; leading label chosen with 42% probability; remaining choices either global uniform or uniform among three labels tied to domain index. Input generation excluded. Results do not measure latency of a distributed system.",
+  "cases": [
+    {
+      "case": "enumeration-check",
+      "slots": 192,
+      "domains": 8,
+      "candidates": 5,
+      "f": 3,
+      "observed": 178,
+      "occupied_cells": 40,
+      "local_rivals": false,
+      "leader": "c00000",
+      "rival": "c00003",
+      "worst_margin": -64,
+      "queries_verified": 45,
+      "setup_ns": {
+        "panel_constructor_ns": 43684,
+        "panel_record_loop_ns": 133126,
+        "dense_batch_histogram_ns": 51867,
+        "sparse_conversion_from_dense_ns": 34471
+      },
+      "dense_histogram_bytes": 320,
+      "query_ns": {
+        "panel": [
+          55402,
+          26469,
+          21091,
+          23034,
+          23975,
+          22323,
+          19268,
+          18968,
+          19458
+        ],
+        "direct_python": [
+          16905,
+          15914,
+          13751,
+          13871,
+          12188,
+          13150,
+          13409,
+          13080,
+          12418
+        ],
+        "sorted_threshold": [
+          21552,
+          14211,
+          11517,
+          11898,
+          11067,
+          11567,
+          10675,
+          11567,
+          11327
+        ],
+        "direct_numpy": [
+          34932,
+          29474,
+          21732,
+          19138,
+          20520,
+          17797,
+          17826,
+          17105,
+          17586
+        ],
+        "subset_enumeration": [
+          28221,
+          22093,
+          23535,
+          21392,
+          23695,
+          22393,
+          21953,
+          20250,
+          20500
+        ]
+      },
+      "median_query_ns": {
+        "panel": 22323,
+        "direct_python": 13409,
+        "sorted_threshold": 11567,
+        "direct_numpy": 19138,
+        "subset_enumeration": 22093
+      }
+    },
+    {
+      "case": "four-choices",
+      "slots": 100000,
+      "domains": 128,
+      "candidates": 4,
+      "f": 1,
+      "observed": 92914,
+      "occupied_cells": 512,
+      "local_rivals": false,
+      "leader": "c00000",
+      "rival": "c00003",
+      "worst_margin": 12613,
+      "queries_verified": 36,
+      "setup_ns": {
+        "panel_constructor_ns": 12930558,
+        "panel_record_loop_ns": 82366707,
+        "dense_batch_histogram_ns": 753611,
+        "sparse_conversion_from_dense_ns": 108299
+      },
+      "dense_histogram_bytes": 4096,
+      "query_ns": {
+        "panel": [
+          118825,
+          110022,
+          112015,
+          102772,
+          102351,
+          94259,
+          100047,
+          100338,
+          98936
+        ],
+        "direct_python": [
+          62032,
+          63213,
+          60509,
+          61851,
+          60920,
+          60259,
+          60419,
+          64294,
+          59588
+        ],
+        "sorted_threshold": [
+          81550,
+          85927,
+          113517,
+          75541,
+          74099,
+          95311,
+          77164,
+          74380,
+          73488
+        ],
+        "direct_numpy": [
+          61390,
+          27079,
+          32588,
+          24105,
+          21362,
+          28572,
+          20871,
+          20931,
+          19439
+        ]
+      },
+      "median_query_ns": {
+        "panel": 102351,
+        "direct_python": 60920,
+        "sorted_threshold": 77164,
+        "direct_numpy": 24105
+      }
+    },
+    {
+      "case": "many-dense-choices",
+      "slots": 200000,
+      "domains": 256,
+      "candidates": 64,
+      "f": 8,
+      "observed": 186087,
+      "occupied_cells": 16370,
+      "local_rivals": false,
+      "leader": "c00000",
+      "rival": "c00049",
+      "worst_margin": 53983,
+      "queries_verified": 36,
+      "setup_ns": {
+        "panel_constructor_ns": 29709758,
+        "panel_record_loop_ns": 229642967,
+        "dense_batch_histogram_ns": 1381937,
+        "sparse_conversion_from_dense_ns": 2467537
+      },
+      "dense_histogram_bytes": 131072,
+      "query_ns": {
+        "panel": [
+          2293701,
+          2254824,
+          3657691,
+          4212199,
+          2490511,
+          2638869,
+          3019831,
+          3068513,
+          5501759
+        ],
+        "direct_python": [
+          1643382,
+          1668029,
+          1917016,
+          1842395,
+          2102268,
+          1930366,
+          2452905,
+          4260488,
+          2893244
+        ],
+        "sorted_threshold": [
+          297428,
+          264429,
+          286122,
+          377126,
+          265231,
+          329846,
+          464955,
+          731558,
+          507678
+        ],
+        "direct_numpy": [
+          118936,
+          97243,
+          115901,
+          248026,
+          111164,
+          130242,
+          127317,
+          1845240,
+          187406
+        ]
+      },
+      "median_query_ns": {
+        "panel": 3019831,
+        "direct_python": 1930366,
+        "sorted_threshold": 329846,
+        "direct_numpy": 127317
+      }
+    },
+    {
+      "case": "many-local-choices",
+      "slots": 131072,
+      "domains": 2048,
+      "candidates": 2048,
+      "f": 8,
+      "observed": 121969,
+      "occupied_cells": 8192,
+      "local_rivals": true,
+      "leader": "c00000",
+      "rival": "c00002",
+      "worst_margin": 41386,
+      "queries_verified": 36,
+      "setup_ns": {
+        "panel_constructor_ns": 31988407,
+        "panel_record_loop_ns": 171146095,
+        "dense_batch_histogram_ns": 12400317,
+        "sparse_conversion_from_dense_ns": 13141919
+      },
+      "dense_histogram_bytes": 33554432,
+      "query_ns": {
+        "panel": [
+          3755675,
+          2313820,
+          2177890,
+          2177229,
+          2130911,
+          2115298,
+          2422150,
+          3634597,
+          3337129
+        ],
+        "direct_python": [
+          353496600,
+          228537617,
+          262060270,
+          219105181,
+          217135618,
+          214706809,
+          299351363,
+          370561306,
+          328614543
+        ],
+        "sorted_threshold": [
+          2553122,
+          1534092,
+          1455525,
+          1758883,
+          1379584,
+          1918047,
+          1593178,
+          2378366,
+          1778090
+        ],
+        "direct_numpy": [
+          28732547,
+          28650066,
+          28022892,
+          27468544,
+          27629462,
+          28447707,
+          31179104,
+          29273135,
+          31169389
+        ]
+      },
+      "median_query_ns": {
+        "panel": 2313820,
+        "direct_python": 262060270,
+        "sorted_threshold": 1758883,
+        "direct_numpy": 28650066
+      }
+    },
+    {
+      "case": "large-fault-budget",
+      "slots": 65536,
+      "domains": 1024,
+      "candidates": 512,
+      "f": 512,
+      "observed": 60901,
+      "occupied_cells": 4096,
+      "local_rivals": true,
+      "leader": "c00000",
+      "rival": "c00264",
+      "worst_margin": -24241,
+      "queries_verified": 36,
+      "setup_ns": {
+        "panel_constructor_ns": 9582132,
+        "panel_record_loop_ns": 59687702,
+        "dense_batch_histogram_ns": 1248410,
+        "sparse_conversion_from_dense_ns": 3339712
+      },
+      "dense_histogram_bytes": 4194304,
+      "query_ns": {
+        "panel": [
+          4303593,
+          2999981,
+          4370552,
+          2497852,
+          2532663,
+          2546142,
+          4140873,
+          4372565,
+          4488916
+        ],
+        "direct_python": [
+          227356515,
+          167546337,
+          183742214,
+          180362552,
+          140045029,
+          139330195,
+          163315136,
+          215191897,
+          189908712
+        ],
+        "sorted_threshold": [
+          27317533,
+          17493153,
+          23945653,
+          15775611,
+          15757484,
+          17190397,
+          16946298,
+          27121634,
+          19270042
+        ],
+        "direct_numpy": [
+          8159026,
+          6658494,
+          7021999,
+          6739213,
+          5568938,
+          5414210,
+          6059951,
+          7628513,
+          6347405
+        ]
+      },
+      "median_query_ns": {
+        "panel": 4140873,
+        "direct_python": 180362552,
+        "sorted_threshold": 17493153,
+        "direct_numpy": 6658494
+      }
+    },
+    {
+      "case": "million-slots",
+      "slots": 1000000,
+      "domains": 2048,
+      "candidates": 8,
+      "f": 8,
+      "observed": 930115,
+      "occupied_cells": 16384,
+      "local_rivals": false,
+      "leader": "c00000",
+      "rival": "c00002",
+      "worst_margin": 238264,
+      "queries_verified": 36,
+      "setup_ns": {
+        "panel_constructor_ns": 176978790,
+        "panel_record_loop_ns": 1502432988,
+        "dense_batch_histogram_ns": 5013108,
+        "sparse_conversion_from_dense_ns": 2407929
+      },
+      "dense_histogram_bytes": 131072,
+      "query_ns": {
+        "panel": [
+          2888718,
+          2956999,
+          2848769,
+          2816331,
+          2779717,
+          2798434,
+          3042124,
+          2829701,
+          2823552
+        ],
+        "direct_python": [
+          1964015,
+          1900311,
+          1870547,
+          1874943,
+          1883185,
+          1857738,
+          1849366,
+          1950354,
+          1875184
+        ],
+        "sorted_threshold": [
+          1516125,
+          1581971,
+          1612266,
+          1532969,
+          1564996,
+          1615932,
+          1617924,
+          1522054,
+          1556274
+        ],
+        "direct_numpy": [
+          296427,
+          284840,
+          272893,
+          262827,
+          273984,
+          265742,
+          256809,
+          281705,
+          273393
+        ]
+      },
+      "median_query_ns": {
+        "panel": 2829701,
+        "direct_python": 1875184,
+        "sorted_threshold": 1564996,
+        "direct_numpy": 273393
+      }
+    },
+    {
+      "case": "large-certified-margin",
+      "slots": 65536,
+      "domains": 1024,
+      "candidates": 512,
+      "f": 128,
+      "observed": 60811,
+      "occupied_cells": 4096,
+      "local_rivals": true,
+      "leader": "c00000",
+      "rival": "c00002",
+      "worst_margin": 8978,
+      "queries_verified": 36,
+      "setup_ns": {
+        "panel_constructor_ns": 8457205,
+        "panel_record_loop_ns": 48867023,
+        "dense_batch_histogram_ns": 1430859,
+        "sparse_conversion_from_dense_ns": 3157935
+      },
+      "dense_histogram_bytes": 4194304,
+      "query_ns": {
+        "panel": [
+          1571106,
+          1457628,
+          1457097,
+          1618195,
+          1510145,
+          1423869,
+          1784290,
+          1506460,
+          1460572
+        ],
+        "direct_python": [
+          65797387,
+          65092418,
+          65853179,
+          65591754,
+          65049805,
+          65317349,
+          65052760,
+          67823493,
+          65489254
+        ],
+        "sorted_threshold": [
+          2948716,
+          2863230,
+          2830301,
+          3031107,
+          2965170,
+          2860306,
+          2925752,
+          2910630,
+          2828959
+        ],
+        "direct_numpy": [
+          5234434,
+          4969875,
+          5247304,
+          4949105,
+          4927102,
+          4742099,
+          7781249,
+          4778403,
+          5170331
+        ]
+      },
+      "median_query_ns": {
+        "panel": 1506460,
+        "direct_python": 65489254,
+        "sorted_threshold": 2910630,
+        "direct_numpy": 4969875
+      }
+    }
+  ]
+}
