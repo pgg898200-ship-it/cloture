@@ -62,7 +62,8 @@ def main():
         data.append({**row, "votes":[row["votes"][m] for m in models]})
     output = dict(dataset=DATASET,revision=REVISION,source_file_sha256=hashes,models=models,rows=data)
     out = Path(sys.argv[1] if len(sys.argv)>1 else Path(__file__).with_name("votes.json"))
-    out.write_text(json.dumps(output,ensure_ascii=True,separators=(",",":"))+"\n")
+    encoded = json.dumps(output, ensure_ascii=True, separators=(",", ":")) + "\n"
+    out.write_bytes(encoded.encode("utf-8"))
     print(len(data),len(models),hashlib.sha256(out.read_bytes()).hexdigest())
 
 
