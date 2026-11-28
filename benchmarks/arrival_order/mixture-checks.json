@@ -1,0 +1,6 @@
+{
+  "exact_size_thresholds": 1182,
+  "outcome_schedules": 50362,
+  "transition_checks": 297378,
+  "first_unanimous_at_delta_05": 8
+}

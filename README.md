@@ -95,6 +95,8 @@ stopper = cloture.AscdStopper(k=4, delta=0.05, max_budget=64)
 dec = stopper.update(probs)
 ```
 
+Statistical evidence uses preassigned call order. A finite-panel lock can use every returned vote. Read the [async voting study](docs/async-votes.md) for a failing replay, the repair, and its assumptions.
+
 ### 2. Audit a correlated multi-agent / LLM-as-a-judge panel
 
 ```python

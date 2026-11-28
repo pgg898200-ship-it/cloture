@@ -7,6 +7,40 @@
 
 const SCOPE_NAMES = ["realized_unit", "population", "deterministic_lock"];
 
+// Serialize the supported JSON data model without invoking getters or toJSON.
+// Sorting at every object node makes record equality independent of insertion order.
+function answerKey(value, ancestors = new Set()) {
+  if (value === null || typeof value === "boolean" || typeof value === "string" ||
+      (typeof value === "number" && Number.isFinite(value))) return JSON.stringify(value);
+
+  const invalid = () => new TypeError("Consensus labels must be JSON data; use extractAnswer for custom values");
+  if (typeof value !== "object") throw invalid();
+  if (ancestors.has(value)) throw new TypeError("Cyclic consensus label; use extractAnswer");
+  ancestors.add(value);
+  let key;
+  const properties = Reflect.ownKeys(value);
+  function child(name) {
+    const prop = Object.getOwnPropertyDescriptor(value, name);
+    if (!prop?.enumerable || !Object.hasOwn(prop, "value")) throw invalid();
+    return answerKey(prop.value, ancestors);
+  }
+  if (Array.isArray(value)) {
+    // Only the elements and the required length property belong to a JSON array.
+    if (properties.length !== value.length + 1) throw invalid();
+    const elements = [];
+    for (let i = 0; i < value.length; i++) elements.push(child(i));
+    key = "[" + elements.join(",") + "]";
+  } else {
+    const proto = Object.getPrototypeOf(value);
+    if ((proto !== Object.prototype && proto !== null) || properties.some(k => typeof k !== "string")) {
+      throw invalid();
+    }
+    key = "{" + properties.sort().map(k => JSON.stringify(k) + ":" + child(k)).join(",") + "}";
+  }
+  ancestors.delete(value);
+  return key;
+}
+
 function readModeResult(view, ptr) {
   const certified = view.getInt32(ptr + 0, true) !== 0;
   const deterministicLock = view.getInt32(ptr + 4, true) !== 0;
@@ -406,7 +440,13 @@ export async function loadCloture(source) {
   }
 
   /**
-   * Drop-in async multi-agent consensus with AbortController cancellation.
+   * Statistical evidence uses the preassigned call-index prefix. Indexed rollouts
+   * must satisfy the stopper's sampling assumptions (e.g. iid draws, fixed answer
+   * extraction). Answers must be immutable JSON data: primitives, dense arrays, or
+   * plain records. Object key order is ignored. Use extractAnswer to map other
+   * values to JSON data. An outstanding index can hold up
+   * further statistical evidence.
+   * Any completed subset can prove a fixed-budget tally lock.
    * @param {(callIndex: number, signal: AbortSignal) => Promise<any>} spawnFn
    */
   async function consensus(spawnFn, opts = {}) {
@@ -414,61 +454,121 @@ export async function loadCloture(source) {
     const maxCalls = opts.maxCalls ?? 32;
     const concurrency = opts.concurrency ?? 4;
     const extractAnswer = opts.extractAnswer ?? ((x) => x);
-    const stopper = new CiteStopper(delta, opts.deterministicLock === false ? 0 : maxCalls);
+    if (!Number.isSafeInteger(maxCalls) || maxCalls <= 0 ||
+        !Number.isSafeInteger(concurrency) || concurrency <= 0) {
+      throw new RangeError("maxCalls and concurrency must be positive safe integers");
+    }
+    const budget = opts.deterministicLock === false ? 0 : maxCalls;
+    const prefix = new CiteStopper(delta, budget);
+    const trackArrivals = budget > 0 && concurrency > 1;
+    const counts = [];
+    let tallyLeader = null;
+    let leadingCount = 0;
+    let secondCount = 0;
     const keyToId = new Map();
-    const idToVal = new Map();
-    let nextId = 0;
+    const answers = [];
+    const pending = new Map();
+    const finished = new Map();
+    const buffer = new Map();
+    const orderedOutputs = [];
+    const arrivalOutputs = [];
+    let rawOutputs = orderedOutputs;
+    let decision;
     let launched = 0;
-    let cancelled = 0;
-    let lastDec = null;
-    const rawOutputs = [];
-    const active = new Map();
+    let wake = null;
+
+    function finish(index, result) {
+      pending.delete(index);
+      finished.set(index, result);
+      if (wake) wake();
+    }
+
+    function launch(index) {
+      const controller = new AbortController();
+      pending.set(index, controller);
+      Promise.resolve().then(() => spawnFn(index, controller.signal)).then(
+        (value) => finish(index, { ok: true, value }),
+        (error) => finish(index, { ok: false, error })
+      );
+    }
 
     try {
-      const launch = () => {
-        while (launched < maxCalls && active.size < concurrency) {
-          const idx = launched++;
-          const ac = new AbortController();
-          const p = Promise.resolve()
-            .then(() => spawnFn(idx, ac.signal))
-            .then((val) => ({ idx, val, ok: true }))
-            .catch((err) => ({ idx, err, ok: false }));
-          active.set(idx, { ac, p });
+      while (orderedOutputs.length < maxCalls) {
+        // Count buffered completions against the window as well as active calls.
+        while (launched < maxCalls && launched - orderedOutputs.length < concurrency) {
+          launch(launched++);
         }
-      };
-      launch();
-      while (active.size > 0) {
-        const res = await Promise.race(Array.from(active.values(), (v) => v.p));
-        active.delete(res.idx);
-        if (!res.ok) throw res.err;
-        rawOutputs.push(res.val);
-        const ans = extractAnswer(res.val);
-        const key = typeof ans === "string" || typeof ans === "number" ? ans : JSON.stringify(ans);
+        if (!finished.size) await new Promise((resolve) => { wake = resolve; });
+        wake = null;
+        const index = finished.keys().next().value;
+        const result = finished.get(index);
+        finished.delete(index);
+        if (!result.ok) throw result.error;
+
+        const answer = extractAnswer(result.value);
+        const key = answerKey(answer);
         if (!keyToId.has(key)) {
-          keyToId.set(key, nextId);
-          idToVal.set(nextId, ans);
-          nextId++;
+          keyToId.set(key, answers.length);
+          answers.push(answer);
         }
-        lastDec = stopper.update(keyToId.get(key));
-        if (lastDec.certified) break;
-        launch();
-      }
-      for (const { ac } of active.values()) {
-        ac.abort();
-        cancelled++;
+        const id = keyToId.get(key);
+        buffer.set(index, { id, value: result.value });
+
+        if (trackArrivals) {
+          arrivalOutputs.push(result.value);
+          const count = (counts[id] ?? 0) + 1;
+          counts[id] = count;
+          if (id === tallyLeader) {
+            leadingCount = count;
+          } else if (count > leadingCount) {
+            secondCount = leadingCount;
+            tallyLeader = id;
+            leadingCount = count;
+          } else {
+            secondCount = Math.max(secondCount, count);
+          }
+        }
+        while (buffer.has(orderedOutputs.length)) {
+          const next = buffer.get(orderedOutputs.length);
+          buffer.delete(orderedOutputs.length);
+          orderedOutputs.push(next.value);
+          decision = prefix.update(next.id);
+          if (decision.certified) break;
+        }
+        if (decision?.certified) break;
+        if (trackArrivals && leadingCount - secondCount > budget - arrivalOutputs.length) {
+          // Receipt for a fixed tally. The threshold is informational; no e-value
+          // was computed for this arrival sequence. IDs follow discovery order.
+          const rank = tallyLeader + 1;
+          decision = {
+            certified: true,
+            deterministicLock: true,
+            scope: "deterministic_lock",
+            winner: tallyLeader,
+            leader: tallyLeader,
+            nSamples: arrivalOutputs.length,
+            logEvidence: 0,
+            logThreshold: Math.log(rank) + Math.log(rank + 1) - Math.log(delta),
+          };
+          rawOutputs = arrivalOutputs;
+          break;
+        }
       }
       return {
-        certified: lastDec?.certified ?? false,
-        winner: lastDec?.winner != null ? idToVal.get(lastDec.winner) : null,
-        leader: lastDec?.leader != null ? idToVal.get(lastDec.leader) : null,
-        nSamples: lastDec?.nSamples ?? 0,
-        nCancelled: cancelled,
-        logEvidence: lastDec?.logEvidence ?? 0,
-        logThreshold: lastDec?.logThreshold ?? 0,
+        certified: decision.certified,
+        deterministicLock: decision.deterministicLock,
+        scope: decision.scope,
+        winner: decision.winner != null ? answers[decision.winner] : null,
+        leader: decision.leader != null ? answers[decision.leader] : null,
+        nSamples: decision.nSamples,
+        nCancelled: pending.size,
+        logEvidence: decision.logEvidence,
+        logThreshold: decision.logThreshold,
         rawOutputs,
       };
     } finally {
-      stopper.free();
+      for (const controller of pending.values()) controller.abort();
+      prefix.free();
     }
   }
 

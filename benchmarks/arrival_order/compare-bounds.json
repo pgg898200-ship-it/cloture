@@ -1,0 +1,189 @@
+{
+  "seed": 90803,
+  "trials_per_cell": 1000,
+  "budget": 128,
+  "delta": 0.05,
+  "deadline": 1,
+  "simulations": {
+    "0.6": {
+      "independent": {
+        "ordered": {
+          "reports": 244,
+          "zeros": 0,
+          "median_report_time": 0.9914
+        },
+        "ordered_every": {
+          "reports": 356,
+          "zeros": 0,
+          "median_report_time": 0.989
+        },
+        "bounds": {
+          "reports": 244,
+          "zeros": 0,
+          "median_report_time": 0.9608
+        },
+        "finite": {
+          "reports": 997,
+          "zeros": 10,
+          "median_report_time": 0.8369
+        }
+      },
+      "first_index_late": {
+        "ordered": {
+          "reports": 0,
+          "zeros": 0,
+          "median_report_time": null
+        },
+        "ordered_every": {
+          "reports": 0,
+          "zeros": 0,
+          "median_report_time": null
+        },
+        "bounds": {
+          "reports": 207,
+          "zeros": 0,
+          "median_report_time": 0.9641
+        },
+        "finite": {
+          "reports": 994,
+          "zeros": 9,
+          "median_report_time": 0.8417
+        }
+      },
+      "minority_faster": {
+        "ordered": {
+          "reports": 0,
+          "zeros": 0,
+          "median_report_time": null
+        },
+        "ordered_every": {
+          "reports": 1,
+          "zeros": 0,
+          "median_report_time": 0.9806
+        },
+        "bounds": {
+          "reports": 2,
+          "zeros": 0,
+          "median_report_time": 0.9816
+        },
+        "finite": {
+          "reports": 316,
+          "zeros": 10,
+          "median_report_time": 0.9579
+        }
+      },
+      "in_order": {
+        "ordered": {
+          "reports": 244,
+          "zeros": 0,
+          "median_report_time": 1.0
+        },
+        "ordered_every": {
+          "reports": 356,
+          "zeros": 0,
+          "median_report_time": 0.5859
+        },
+        "bounds": {
+          "reports": 244,
+          "zeros": 0,
+          "median_report_time": 0.9688
+        },
+        "finite": {
+          "reports": 997,
+          "zeros": 10,
+          "median_report_time": 0.8438
+        }
+      }
+    },
+    "0.85": {
+      "independent": {
+        "ordered": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.9762
+        },
+        "ordered_every": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.966
+        },
+        "bounds": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.7474
+        },
+        "finite": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.594
+        }
+      },
+      "first_index_late": {
+        "ordered": {
+          "reports": 0,
+          "zeros": 0,
+          "median_report_time": null
+        },
+        "ordered_every": {
+          "reports": 0,
+          "zeros": 0,
+          "median_report_time": null
+        },
+        "bounds": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.754
+        },
+        "finite": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.5975
+        }
+      },
+      "minority_faster": {
+        "ordered": {
+          "reports": 14,
+          "zeros": 0,
+          "median_report_time": 0.9685
+        },
+        "ordered_every": {
+          "reports": 36,
+          "zeros": 0,
+          "median_report_time": 0.9643
+        },
+        "bounds": {
+          "reports": 861,
+          "zeros": 0,
+          "median_report_time": 0.9394
+        },
+        "finite": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.794
+        }
+      },
+      "in_order": {
+        "ordered": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.25
+        },
+        "ordered_every": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.1406
+        },
+        "bounds": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.2266
+        },
+        "finite": {
+          "reports": 1000,
+          "zeros": 0,
+          "median_report_time": 0.5938
+        }
+      }
+    }
+  }
+}

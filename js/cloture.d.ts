@@ -131,10 +131,13 @@ export interface ClotureModule {
       maxCalls?: number;
       concurrency?: number;
       deterministicLock?: boolean;
+      /** Return immutable JSON data, using a fixed mapping for custom objects. */
       extractAnswer?: (val: T) => unknown;
     }
   ): Promise<{
     certified: boolean;
+    deterministicLock: boolean;
+    scope: "realized_unit" | "deterministic_lock";
     winner: unknown;
     leader: unknown;
     nSamples: number;

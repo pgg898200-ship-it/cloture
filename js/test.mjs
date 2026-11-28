@@ -104,3 +104,121 @@ test("WASM module instantiates with zero imports and runs all core engines", asy
   s2.free();
   s1Clone.free();
 });
+
+function gatedWorkers(labels) {
+  const calls = new Map();
+  const spawn = (index, signal) => new Promise((resolve, reject) => {
+    calls.set(index, { resolve: () => resolve({ index, label: labels[index] }), reject, signal });
+  });
+  const tick = () => new Promise((resolve) => setImmediate(resolve));
+  return { calls, spawn, tick };
+}
+
+test("faster responses supply no statistical evidence before index zero", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const labels = Array.from({ length: 40 }, (_, i) => i % 2 ? "fast" : "slow");
+  const { calls, spawn, tick } = gatedWorkers(labels);
+  let returned = false;
+  const task = cloture.consensus(spawn, {
+    maxCalls: 40, concurrency: 40, deterministicLock: false, extractAnswer: out => out.label,
+  }).then((result) => { returned = true; return result; });
+  await tick();
+  for (let i = 1; i < 40; i += 2) calls.get(i).resolve();
+  await tick();
+  assert.equal(returned, false);
+  for (let i = 0; i < 40; i += 2) calls.get(i).resolve();
+  const result = await task;
+  assert.equal(result.certified, false);
+  assert.equal(result.nSamples, 40);
+  assert.deepEqual(result.rawOutputs.map(x => x.index), labels.map((_, i) => i));
+});
+
+test("finite tally can lock before index zero returns", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const { calls, spawn, tick } = gatedWorkers(["B", "A", "A", "A", "B"]);
+  const task = cloture.consensus(spawn, {
+    maxCalls: 5, concurrency: 5, extractAnswer: out => out.label,
+  });
+  await tick();
+  for (const i of [3, 1, 2]) calls.get(i).resolve();
+  const result = await task;
+  assert.equal(result.winner, "A");
+  assert.equal(result.certified, true);
+  assert.equal(result.deterministicLock, true);
+  assert.equal(result.scope, "deterministic_lock");
+  assert.equal(result.logEvidence, 0);
+  assert.deepEqual(result.rawOutputs.map(x => x.index), [3, 1, 2]);
+  assert.equal(result.nCancelled, 2);
+  assert.ok(calls.get(0).signal.aborted);
+  assert.ok(calls.get(4).signal.aborted);
+});
+
+test("bounded lookahead and abort on a failed call", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const { calls, spawn, tick } = gatedWorkers(Array(100).fill("X"));
+  const task = cloture.consensus(spawn, { maxCalls: 100, concurrency: 4 });
+  await tick();
+  calls.get(1).resolve();
+  calls.get(2).resolve();
+  await tick();
+  assert.deepEqual([...calls.keys()], [0, 1, 2, 3]);
+  calls.get(3).reject(new Error("worker lost"));
+  await assert.rejects(task, /worker lost/);
+  assert.ok(calls.get(0).signal.aborted);
+});
+
+test("a new tally leader must strictly beat every possible completion", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const { calls, spawn, tick } = gatedWorkers(["?", "A", "A", "B", "C", "C", "B", "B", "B", "B"]);
+  let returned = false;
+  const task = cloture.consensus(spawn, {
+    maxCalls: 10, concurrency: 10, extractAnswer: out => out.label,
+  }).then((result) => { returned = true; return result; });
+  await tick();
+  for (let i = 1; i <= 8; i++) calls.get(i).resolve();
+  await tick();
+  assert.equal(returned, false); // B has 4; A or C can still tie with two missing votes.
+  calls.get(9).resolve();
+  const result = await task;
+  assert.equal(result.winner, "B");
+  assert.equal(result.scope, "deterministic_lock");
+  assert.equal(result.nSamples, 9);
+  assert.equal(result.logEvidence, 0);
+  assert.ok(Math.abs(result.logThreshold - Math.log(6 / 0.05)) < 1e-12);
+  assert.ok(calls.get(0).signal.aborted);
+});
+
+test("a JSON-looking string and an object remain distinct in a 30–30 panel", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const result = await cloture.consensus(async i => i % 2 ? {"a": 1} : '{"a":1}', {
+    maxCalls: 60, concurrency: 5,
+  });
+  assert.equal(result.nSamples, 60);
+  assert.equal(result.certified, false);
+});
+
+test("equivalent nested JSON records form one category", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const first = {outer: [{b: 2, a: true}], value: null};
+  const second = {value: null, outer: [{a: true, b: 2}]};
+  const result = await cloture.consensus(async i => i % 2 ? first : second, {
+    maxCalls: 8, concurrency: 1,
+  });
+  assert.equal(result.certified, true);
+  assert.deepEqual(result.winner, first);
+});
+
+test("ambiguous and non-JSON labels require explicit extraction", async () => {
+  const cloture = await loadCloture(wasmBytes);
+  const cyclic = {}; cyclic.self = cyclic;
+  const getter = Object.defineProperty({}, "a", { enumerable: true, get() { throw Error("read getter"); } });
+  const cases = [NaN, Infinity, undefined, [undefined], {a: NaN}, 1n, new Map(), cyclic,
+    new Date(0), Array(1), [Symbol()], getter, { [Symbol("extra")]: 1 }];
+  for (const value of cases) {
+    await assert.rejects(cloture.consensus(async () => value, {maxCalls: 1}), /extractAnswer/);
+  }
+  const result = await cloture.consensus(async () => new Date(0), {
+    maxCalls: 1, extractAnswer: d => d.toISOString(),
+  });
+  assert.equal(result.winner, "1970-01-01T00:00:00.000Z");
+});
