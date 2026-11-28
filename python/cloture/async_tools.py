@@ -43,6 +43,8 @@ class _BudgetTally:
         self.budget = budget
         self.threshold = threshold
         self.scores: Dict[int, int] = {}
+        self.leader: Optional[int] = None
+        self.top = self.second = 0
         self.count = 0
 
     def update(self, ballot: Iterable[Tuple[int, float]]) -> Optional[ModeDecision]:
@@ -50,15 +52,23 @@ class _BudgetTally:
 
         for label, weight in ballot:
             if weight > 0:
-                self.scores[label] = self.scores.get(label, 0) + int(weight * self.scale)
+                score = self.scores.get(label, 0) + int(weight * self.scale)
+                self.scores[label] = score
+                # Only this label's score rose. A new leader displaces the
+                # old leader into second place, including a former tie.
+                if label == self.leader:
+                    self.top = score
+                elif score > self.top:
+                    self.second, self.top, self.leader = self.top, score, label
+                elif score > self.second:
+                    self.second = score
         self.count += 1
         # Even a unanimous completion cannot lock a panel at or before halfway.
         if 2 * self.count <= self.budget:
             return None
-        leader = max(self.scores, key=self.scores.__getitem__)
-        second = max((v for k, v in self.scores.items() if k != leader), default=0)
-        margin = self.scores[leader] - second
-        if margin <= (self.budget - self.count) * self.scale + self.count:
+        leader = self.leader
+        margin = self.top - self.second
+        if leader is None or margin <= (self.budget - self.count) * self.scale + self.count:
             return None
         return ModeDecision(
             certified=True, deterministic_lock=True, winner=leader, leader=leader,
