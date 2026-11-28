@@ -167,6 +167,24 @@ class AsyncEvidenceOrderTests(unittest.IsolatedAsyncioTestCase):
 
 
 class FinitePanelArithmeticTests(unittest.TestCase):
+    def test_incremental_tally_matches_exhaustive_top_two(self):
+        from cloture.async_tools import _BudgetTally
+
+        rng = random.Random(47594)
+        for labels in (1, 2, 17, 1024):
+            tally = _BudgetTally(200, lambda _: 1.0)
+            scores = [0] * labels
+            for _ in range(200):
+                ballot = [(rng.randrange(labels), rng.choice([1e-300, 0.1, .5, 1.0]))
+                          for _ in range(3)]
+                for label, weight in ballot:
+                    scores[label] += int(weight * tally.scale)
+                tally.update(ballot)
+                ordered = sorted(scores, reverse=True) + [0]
+                self.assertEqual((tally.top, tally.second), tuple(ordered[:2]))
+                if tally.top:
+                    self.assertEqual(scores[tally.leader], tally.top)
+
     def test_fractional_certificates_survive_every_possible_challenger(self):
         from cloture.async_tools import _BudgetTally
 
