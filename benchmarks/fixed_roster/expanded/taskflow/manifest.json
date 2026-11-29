@@ -1,0 +1,146 @@
+{
+  "data/qa_tfas_optimized_sol/gemini_3_7_flash-run1.parquet": {
+    "bytes": 712766145,
+    "sha256": "56140eda20064ce22a07b132cb474b3adc6c3c123b5a167ebe8eff2c7c9ca687"
+  },
+  "data/qa_tfas_optimized_sol/gemini_3_7_flash-run2.parquet": {
+    "bytes": 661357349,
+    "sha256": "185e3edf9ee42b47e638b600066e8747dd6372074b534487a1c21fa6f6724f39"
+  },
+  "data/qa_tfas_optimized_sol/gemini_3_7_flash-run3.parquet": {
+    "bytes": 642174075,
+    "sha256": "86d6d99e32997ca5d135633a32854a877f2cfcbe84d13af079291dcf3793516e"
+  },
+  "data/qa_tfas_optimized_sol/luna-run1.parquet": {
+    "bytes": 38284242,
+    "sha256": "5a23d3a121c576440c3325367506db1bc6df1ffe1a0fb6a1a42202fdc3ce4ff9"
+  },
+  "data/qa_tfas_optimized_sol/luna-run2.parquet": {
+    "bytes": 36980176,
+    "sha256": "e9715ab8867a8f80e625dae80b786dc2c9c5f9707246529b7c6e1a4beeccf3e2"
+  },
+  "data/qa_tfas_optimized_sol/luna-run3.parquet": {
+    "bytes": 37023395,
+    "sha256": "553f8e53f8d9499be8fababa9d7d8a71b53a30a9b1e9faf05ed75fe44bf09d63"
+  },
+  "data/qa_tfas_optimized_sol/mini-run1.parquet": {
+    "bytes": 55580700,
+    "sha256": "f2d20fd5172d18231876df2880f52331483105c753456fe0e4fc4aa6d49aa887"
+  },
+  "data/qa_tfas_optimized_sol/mini-run2.parquet": {
+    "bytes": 54970394,
+    "sha256": "462ea3536d75fdfec93478e1d18ceebf59f4c500c24d11d45d2d30f0191d10ca"
+  },
+  "data/qa_tfas_optimized_sol/mini-run3.parquet": {
+    "bytes": 54872236,
+    "sha256": "c9fb67093ad4b01733a1e91b55ac3e424d94c219197091dde168f5c470a14a67"
+  },
+  "data/qa_tfas_optimized_sol/terra-run1.parquet": {
+    "bytes": 40452466,
+    "sha256": "c9db97f16d1ab02fef1e45fec6cfa36406e56255a58574ae348f4e02a56efb2b"
+  },
+  "data/qa_tfas_optimized_sol/terra-run2.parquet": {
+    "bytes": 41019817,
+    "sha256": "9ea5752306d832dda9083182d37f7715e566524936c44040df4a164e620dccea"
+  },
+  "data/qa_tfas_optimized_sol/terra-run3.parquet": {
+    "bytes": 40797020,
+    "sha256": "4048abb36c409d7ea21c7df486a8f837628339062655976b7017d5abbbc67772"
+  },
+  "data/single_prompt/gemini_3_7_flash-run1.parquet": {
+    "bytes": 554830939,
+    "sha256": "dee351735e2dd3a1115501c475ec8f7df054ab58da3bf21ea9a9b1fea5c6166e"
+  },
+  "data/single_prompt/gemini_3_7_flash-run2.parquet": {
+    "bytes": 276013776,
+    "sha256": "e495ace6c2e6ae55c6c1acc48302eb5bdfa85d73c0b35290d25c5a3349915fa6"
+  },
+  "data/single_prompt/gemini_3_7_flash-run3.parquet": {
+    "bytes": 319795371,
+    "sha256": "0177e4508dcae5b9704823164383688fa3e873c99a671ca381969d1fcb9d17c6"
+  },
+  "data/single_prompt/luna-run1.parquet": {
+    "bytes": 20691558,
+    "sha256": "1a7af8a0531b4d1283bca357b00f1e4f42ab65b4a5088bee8082a95ff6e2017b"
+  },
+  "data/single_prompt/luna-run2.parquet": {
+    "bytes": 20305155,
+    "sha256": "53855644b4dc24ac7cf37e7d9d864c7214e5ffff00572b373b49c82eba84b91d"
+  },
+  "data/single_prompt/luna-run3.parquet": {
+    "bytes": 20569291,
+    "sha256": "1ae2253c838597906de68a80dc9c8f918a821d198b897db51586b4db2d5f8a54"
+  },
+  "data/single_prompt/mini-run1.parquet": {
+    "bytes": 33149315,
+    "sha256": "0b85264ffba2a84e6e678ad91a0868f6bca4521c97f428389bb0f52476a44665"
+  },
+  "data/single_prompt/mini-run2.parquet": {
+    "bytes": 32259557,
+    "sha256": "b55c3384bcb962fbd644ff964d72d744104051cc9a7dd41648a86913b2ef23c3"
+  },
+  "data/single_prompt/mini-run3.parquet": {
+    "bytes": 32154522,
+    "sha256": "5390de4feca59eace8a8b7c50330dba21e9f83be8fda1cb1241d07bec3aae7b2"
+  },
+  "data/single_prompt/terra-run1.parquet": {
+    "bytes": 21630042,
+    "sha256": "5711a1547e4ace06c246b3e062ca3e60e841b09f7857ff800ec98072309701e6"
+  },
+  "data/single_prompt/terra-run2.parquet": {
+    "bytes": 21736655,
+    "sha256": "7e7d67a91752d29d3109a2a4d179b8973b86e7337987e941f72732e045956448"
+  },
+  "data/single_prompt/terra-run3.parquet": {
+    "bytes": 21728884,
+    "sha256": "9a18568e4b1319b63820bd6f71cddfb6680ee22154a1684f509ef93bf5c36415"
+  },
+  "data/split_prompt/gemini_3_7_flash-run1.parquet": {
+    "bytes": 733664992,
+    "sha256": "c90b549aeaea62852207367168c2eeadc2c0dfdab625671c978f151d1625944d"
+  },
+  "data/split_prompt/gemini_3_7_flash-run2.parquet": {
+    "bytes": 698039552,
+    "sha256": "0dfec228d17bf7da3a3a9d4a185dba53c3f250e42aa20ae8802b9b02c712efab"
+  },
+  "data/split_prompt/gemini_3_7_flash-run3.parquet": {
+    "bytes": 676500838,
+    "sha256": "7c89af19125d0e2d75e34bacae7a8881b0b5d9bf1e228dea40b0777ec2f804c0"
+  },
+  "data/split_prompt/luna-run1.parquet": {
+    "bytes": 34261163,
+    "sha256": "e7da9df098f0f50eae7965b2b2b45a1a5809c90d74066b661becf461bca60aa0"
+  },
+  "data/split_prompt/luna-run2.parquet": {
+    "bytes": 34025751,
+    "sha256": "e63641b0b32088c80875958773a56cca37b747f895ef2f9b3c943b55c4d5e7f1"
+  },
+  "data/split_prompt/luna-run3.parquet": {
+    "bytes": 33438159,
+    "sha256": "5f9fdccc604ef255038097f9866fdd91b9d8b5ae60ecb4772cc97b06e53e71b9"
+  },
+  "data/split_prompt/mini-run1.parquet": {
+    "bytes": 51848701,
+    "sha256": "6b9fb73adb9cd49c3bde3a54c7116dd9ea938e36b18d9a6c781e30038b8f373f"
+  },
+  "data/split_prompt/mini-run2.parquet": {
+    "bytes": 51338866,
+    "sha256": "f99e72599abc8d52dfc6f846750ba1159ab3377f92f023f31864f9bde4bb8484"
+  },
+  "data/split_prompt/mini-run3.parquet": {
+    "bytes": 51462811,
+    "sha256": "64e0285bfd9db92ffc0842f0522710fc9eba2f4c9a690d584e7206917cce7eab"
+  },
+  "data/split_prompt/terra-run1.parquet": {
+    "bytes": 36880219,
+    "sha256": "bd9c2a4b9cc116e4aeea22baa134b145c2bfc2e97792a6824df1cb2876bb2b05"
+  },
+  "data/split_prompt/terra-run2.parquet": {
+    "bytes": 37290565,
+    "sha256": "968f34a63e33858dc92614b54ef49a88eafe90b49036c1879e1d58a103c661e5"
+  },
+  "data/split_prompt/terra-run3.parquet": {
+    "bytes": 36873238,
+    "sha256": "5a65e52a21c89cce548c37f88afb7f911d7efd3ac99a3fee19b187fe23d62dac"
+  }
+}

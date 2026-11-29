@@ -1,0 +1,122 @@
+{
+  "shards": 36,
+  "selected_attempt_rows": 25200,
+  "roster_size": 700,
+  "stable_ids_sha256": "e0d3cba56ce245455413f247c3b55b40d16ef3c1e794c7249056de8c4fbe61eb",
+  "status_by_condition": {
+    "qa_tfas_optimized_sol": [
+      {
+        "status": "failed",
+        "reward": 0.0,
+        "count": 13
+      },
+      {
+        "status": "failed",
+        "reward": 1.0,
+        "count": 1
+      },
+      {
+        "status": "failed",
+        "reward": null,
+        "count": 20
+      },
+      {
+        "status": "successful",
+        "reward": 0.0,
+        "count": 4138
+      },
+      {
+        "status": "successful",
+        "reward": 1.0,
+        "count": 4228
+      }
+    ],
+    "single_prompt": [
+      {
+        "status": "failed",
+        "reward": 0.0,
+        "count": 2
+      },
+      {
+        "status": "failed",
+        "reward": null,
+        "count": 11
+      },
+      {
+        "status": "successful",
+        "reward": 0.0,
+        "count": 3963
+      },
+      {
+        "status": "successful",
+        "reward": 1.0,
+        "count": 4424
+      }
+    ],
+    "split_prompt": [
+      {
+        "status": "failed",
+        "reward": 0.0,
+        "count": 14
+      },
+      {
+        "status": "failed",
+        "reward": 1.0,
+        "count": 2
+      },
+      {
+        "status": "failed",
+        "reward": null,
+        "count": 23
+      },
+      {
+        "status": "successful",
+        "reward": 0.0,
+        "count": 4188
+      },
+      {
+        "status": "successful",
+        "reward": 1.0,
+        "count": 4173
+      }
+    ]
+  },
+  "projection_sha256": {
+    "qa_tfas_optimized_sol/gemini_3_7_flash-run1.csv": "2dbf706fd20dd787e9e1a1190d51aab13c6f17daea40a30c8ae03a9b047de285",
+    "qa_tfas_optimized_sol/gemini_3_7_flash-run2.csv": "757026f3bf2d69d939e30ce49cad6757ca1729bc23b4dcb0787b35a97c9c7665",
+    "qa_tfas_optimized_sol/gemini_3_7_flash-run3.csv": "3c7a3376f644ddac638ce096d930fc04e36c308ef01de297673b4035ae03837a",
+    "qa_tfas_optimized_sol/luna-run1.csv": "30a1e0d82a4f179f9d527152c23fccea2a928ecdc9ca22ed548db21004b75e1c",
+    "qa_tfas_optimized_sol/luna-run2.csv": "74a003b7111b0895ff1c0ecd5bc401ade607dc35aa5d932605d8baaeac1320de",
+    "qa_tfas_optimized_sol/luna-run3.csv": "91f8e89204781d64feb8bf11614b4041bf88bb35b23dfa62287a03691378d2a0",
+    "qa_tfas_optimized_sol/mini-run1.csv": "ec2c18a97c2c87884844d146df95b46f987be8fee0c899341965d7a006a9693a",
+    "qa_tfas_optimized_sol/mini-run2.csv": "e03c8a23ef9e112d3ada524e59a2a4045ec8b5016ded9e28b72e0ceb8c215768",
+    "qa_tfas_optimized_sol/mini-run3.csv": "d6fe4500483b6512f7e449ab544a56a52be1d7c158a29cb1f9063523d2cc190b",
+    "qa_tfas_optimized_sol/terra-run1.csv": "0ddf6117713654c876a164a4285fbab5404f1f381b39d337c4f61279c3d4b40d",
+    "qa_tfas_optimized_sol/terra-run2.csv": "772e635c610fa8b09ab971bb5b8b07cc6efd2bd9954ce194df926e9e0a29cc1f",
+    "qa_tfas_optimized_sol/terra-run3.csv": "dc4324882e615c7c3d2755d7da8deb060528d5b7adb7a4f639638334042c81a9",
+    "single_prompt/gemini_3_7_flash-run1.csv": "f4a005dcb21cc45170e0738ccdd4f4c250fa7c0a7dd134ecb8afebee35797549",
+    "single_prompt/gemini_3_7_flash-run2.csv": "3422825b6ec1286f819113df49b62025ae7c7d3525f6e0a0f306d4e6d926e421",
+    "single_prompt/gemini_3_7_flash-run3.csv": "4403afbe9e350c6c726762eeb9c976247489e80d6c695bbdb7bf6cb889db77a4",
+    "single_prompt/luna-run1.csv": "d9383e9aaf5e88b2af0c4b9862b0a4c9de4cdaa9308953710b482a11e44bde56",
+    "single_prompt/luna-run2.csv": "0711df1ee2476e2be1616635d2c76982e19a592c1a48e09806d4f9afd05dfed9",
+    "single_prompt/luna-run3.csv": "4f5d2977f938e30267a4bc95f218963970ed32b58c9fab16a5e0f7eaf5ed3637",
+    "single_prompt/mini-run1.csv": "5c380e977751f81c1d4b8f1807a8496e71aeda5960b17afbc332648d199df949",
+    "single_prompt/mini-run2.csv": "7aa6075da07966566726aa661f36c01dc4c52068825ea362e25ab2e28aee860d",
+    "single_prompt/mini-run3.csv": "b8aac00f60d6186fb5035bcad78343d8088a7be78dfd5cf6adbd966d83cf1ea7",
+    "single_prompt/terra-run1.csv": "87d898409e3e6f14176ab76b0e4973544711b1d8dace7dca6db8124de3a62c29",
+    "single_prompt/terra-run2.csv": "ee88d77986dd7be8fb9bb59ba2c1254540cb7457326210cb2cde9ad92d09896f",
+    "single_prompt/terra-run3.csv": "25bf5049cbf6581e0758fa262a4439e0fe7ad5e86670614db5da05753c77fb30",
+    "split_prompt/gemini_3_7_flash-run1.csv": "81e728611dc28aa3bbe977e919db4d430d427ba5cac8b0df2132f472380f2733",
+    "split_prompt/gemini_3_7_flash-run2.csv": "3090c44904a2f953d69a276cae410fc8e26e60931947bfb0f5936cba04a94b91",
+    "split_prompt/gemini_3_7_flash-run3.csv": "03751039940a664546c1f09ee39325a9b888082c5636a96f30a0c5395dd67693",
+    "split_prompt/luna-run1.csv": "e039043ac47f3eaf4abac4b43355ecb849633f7e2f2e4ea36956cf63429356be",
+    "split_prompt/luna-run2.csv": "3f3bb9062cae4083cba5f7c038391d87bba46b347a9784a0a8e0678f127e4b25",
+    "split_prompt/luna-run3.csv": "36fe14a1e1e0e8dd0df15587339e0cb96b96b513077d861765961290c586756d",
+    "split_prompt/mini-run1.csv": "dc211166327921cfc2e81fe34538edaed59ed601813a8bdba505afb0e1701859",
+    "split_prompt/mini-run2.csv": "19d1882c5936591345b5f9c938f9bea4602219b242c7c2a8e9bc08446f08b6d7",
+    "split_prompt/mini-run3.csv": "deab64d601c6a6e13beaf9f7c3ab6679eae9623eb1a9496f2a2c7fc379b9d66c",
+    "split_prompt/terra-run1.csv": "c28ca2c614990ec830020fe779f5da27dd25b27f263a598779795eac3c02a6a7",
+    "split_prompt/terra-run2.csv": "716fa9dc6c26406ae43b9a1b77c4f9fc8b774f087f70da70026c643989231722",
+    "split_prompt/terra-run3.csv": "e0b322e22c3ab5cace5b775062ab31091519ffe7646708e7e5829af161e035d4"
+  }
+}

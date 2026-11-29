@@ -1,0 +1,31 @@
+{
+  "independent_matches": 360,
+  "conditional_counterexample": {
+    "n": 100,
+    "yes": 60,
+    "methods": {
+      "partial": {
+        "arrived": 12,
+        "yes_decision": 0,
+        "time": 1.0,
+        "started": 100
+      },
+      "exact": {
+        "arrived": 66,
+        "yes_decision": 1,
+        "time": 2.0,
+        "started": 100
+      },
+      "complete": {
+        "arrived": 66,
+        "yes_decision": 1,
+        "time": 2.0,
+        "started": 100
+      }
+    }
+  },
+  "simultaneous_full_crossings": [
+    50,
+    1
+  ]
+}

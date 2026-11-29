@@ -1,0 +1,16 @@
+{
+  "totals": {
+    "mix_all_partial": {
+      "started": 607252,
+      "seconds": 11465697.758784,
+      "arrivals": 575525,
+      "wrong": 1
+    },
+    "mix_all_complete": {
+      "started": 637058,
+      "seconds": 12104205.480516,
+      "arrivals": 605832,
+      "wrong": 1
+    }
+  }
+}

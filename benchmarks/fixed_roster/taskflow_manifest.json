@@ -1,0 +1,14 @@
+{
+  "gemini_3_7_flash-run1.parquet": "dee351735e2dd3a1115501c475ec8f7df054ab58da3bf21ea9a9b1fea5c6166e",
+  "gemini_3_7_flash-run2.parquet": "e495ace6c2e6ae55c6c1acc48302eb5bdfa85d73c0b35290d25c5a3349915fa6",
+  "gemini_3_7_flash-run3.parquet": "0177e4508dcae5b9704823164383688fa3e873c99a671ca381969d1fcb9d17c6",
+  "luna-run1.parquet": "1a7af8a0531b4d1283bca357b00f1e4f42ab65b4a5088bee8082a95ff6e2017b",
+  "luna-run2.parquet": "53855644b4dc24ac7cf37e7d9d864c7214e5ffff00572b373b49c82eba84b91d",
+  "luna-run3.parquet": "1ae2253c838597906de68a80dc9c8f918a821d198b897db51586b4db2d5f8a54",
+  "mini-run1.parquet": "0b85264ffba2a84e6e678ad91a0868f6bca4521c97f428389bb0f52476a44665",
+  "mini-run2.parquet": "b55c3384bcb962fbd644ff964d72d744104051cc9a7dd41648a86913b2ef23c3",
+  "mini-run3.parquet": "5390de4feca59eace8a8b7c50330dba21e9f83be8fda1cb1241d07bec3aae7b2",
+  "terra-run1.parquet": "5711a1547e4ace06c246b3e062ca3e60e841b09f7857ff800ec98072309701e6",
+  "terra-run2.parquet": "7e7d67a91752d29d3109a2a4d179b8973b86e7337987e941f72732e045956448",
+  "terra-run3.parquet": "9a18568e4b1319b63820bd6f71cddfb6680ee22154a1684f509ef93bf5c36415"
+}
