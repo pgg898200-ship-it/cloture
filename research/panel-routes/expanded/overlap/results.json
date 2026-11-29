@@ -1,0 +1,260 @@
+{
+  "python": "3.12.14",
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpu_affinity_count": 9,
+  "results": [
+    {
+      "workload": "three_partition_layers",
+      "voters": 8192,
+      "registry_sets": 96,
+      "answers": 6,
+      "budget": 2,
+      "setup_and_generation_wall_ms": 89.677,
+      "trials": 12,
+      "median_cpu_ms": {
+        "certificate": 0.617,
+        "bounded_direct_union": 0.614,
+        "direct_union": 13.825
+      },
+      "median_wall_ms": {
+        "certificate": 0.837,
+        "bounded_direct_union": 0.877,
+        "direct_union": 42.56
+      },
+      "cpu_trials_ms": {
+        "certificate": [
+          0.945,
+          0.548,
+          0.564,
+          0.539,
+          0.553,
+          0.67,
+          0.534,
+          1.013,
+          1.014,
+          0.872,
+          0.518,
+          0.943
+        ],
+        "bounded_direct_union": [
+          0.872,
+          0.527,
+          0.567,
+          0.489,
+          0.499,
+          0.509,
+          0.572,
+          0.656,
+          0.861,
+          0.848,
+          0.875,
+          0.891
+        ],
+        "direct_union": [
+          26.349,
+          10.203,
+          9.971,
+          10.516,
+          11.437,
+          10.717,
+          10.096,
+          18.119,
+          17.84,
+          16.213,
+          16.219,
+          16.855
+        ]
+      }
+    },
+    {
+      "workload": "few_large_sets",
+      "voters": 8192,
+      "registry_sets": 96,
+      "answers": 6,
+      "budget": 2,
+      "setup_and_generation_wall_ms": 83.003,
+      "trials": 12,
+      "median_cpu_ms": {
+        "certificate": 0.585,
+        "bounded_direct_union": 0.603,
+        "direct_union": 17.705
+      },
+      "median_wall_ms": {
+        "certificate": 0.743,
+        "bounded_direct_union": 0.849,
+        "direct_union": 58.526
+      },
+      "cpu_trials_ms": {
+        "certificate": [
+          0.938,
+          0.516,
+          0.543,
+          0.611,
+          0.536,
+          0.957,
+          0.905,
+          0.546,
+          0.559,
+          0.621,
+          0.522,
+          0.952
+        ],
+        "bounded_direct_union": [
+          1.034,
+          0.54,
+          0.666,
+          0.511,
+          0.892,
+          0.842,
+          0.769,
+          0.513,
+          0.487,
+          0.51,
+          0.521,
+          0.844
+        ],
+        "direct_union": [
+          17.757,
+          16.278,
+          17.222,
+          17.613,
+          18.55,
+          25.499,
+          25.139,
+          17.923,
+          18.265,
+          16.765,
+          17.652,
+          17.481
+        ]
+      }
+    },
+    {
+      "workload": "shared_core",
+      "voters": 8192,
+      "registry_sets": 96,
+      "answers": 6,
+      "budget": 2,
+      "setup_and_generation_wall_ms": 99.051,
+      "trials": 12,
+      "median_cpu_ms": {
+        "certificate": 0.512,
+        "bounded_direct_union": 18.175,
+        "direct_union": 17.274
+      },
+      "median_wall_ms": {
+        "certificate": 0.524,
+        "bounded_direct_union": 39.648,
+        "direct_union": 32.266
+      },
+      "cpu_trials_ms": {
+        "certificate": [
+          0.585,
+          0.512,
+          0.593,
+          0.54,
+          0.495,
+          0.495,
+          0.533,
+          0.575,
+          0.511,
+          0.496,
+          0.507,
+          0.495
+        ],
+        "bounded_direct_union": [
+          18.274,
+          18.255,
+          17.894,
+          19.409,
+          17.755,
+          17.472,
+          17.479,
+          17.957,
+          18.201,
+          26.724,
+          28.28,
+          18.149
+        ],
+        "direct_union": [
+          17.597,
+          17.69,
+          17.32,
+          17.996,
+          17.228,
+          16.918,
+          16.723,
+          16.67,
+          17.068,
+          27.223,
+          20.045,
+          16.708
+        ]
+      }
+    },
+    {
+      "workload": "near_shared_core",
+      "voters": 8192,
+      "registry_sets": 96,
+      "answers": 6,
+      "budget": 2,
+      "setup_and_generation_wall_ms": 73.792,
+      "trials": 12,
+      "median_cpu_ms": {
+        "certificate": 15.532,
+        "bounded_direct_union": 20.281,
+        "direct_union": 17.878
+      },
+      "median_wall_ms": {
+        "certificate": 37.871,
+        "bounded_direct_union": 49.467,
+        "direct_union": 44.104
+      },
+      "cpu_trials_ms": {
+        "certificate": [
+          25.386,
+          17.064,
+          14.006,
+          26.202,
+          14.141,
+          25.151,
+          14.508,
+          14.988,
+          16.684,
+          15.277,
+          15.281,
+          15.782
+        ],
+        "bounded_direct_union": [
+          24.346,
+          21.944,
+          18.224,
+          19.633,
+          18.156,
+          22.924,
+          17.697,
+          17.317,
+          17.698,
+          27.631,
+          26.355,
+          20.929
+        ],
+        "direct_union": [
+          18.237,
+          24.917,
+          17.769,
+          16.995,
+          17.443,
+          22.699,
+          17.272,
+          17.09,
+          17.987,
+          27.723,
+          21.317,
+          17.695
+        ]
+      }
+    }
+  ]
+}

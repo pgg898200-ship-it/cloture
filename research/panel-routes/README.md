@@ -1,5 +1,7 @@
 # Ten models, two routes, zero guaranteed winners
 
+[Expanded illustrated study of ten languages, 12,032 archived model panels and 10,000 human-labeled images](expanded/README.md)
+
 Ten models answered 588 questions. On 438 questions, every model returned the same letter. How many of those decisions would still have a unique winner if one service had returned arbitrary answers?
 
 **Zero.** Five models used LLM Gateway. The other five used Neuralwatt. On a unanimous question, rewriting either route's five answers to the same rival produces a 5–5 tie. Adding more models behind the same two routes can never give a strict plurality guarantee against a rewrite of either route. This is a property of the roster that an engineer can check before paying for the first call. [Evaluation protocol and routing](https://github.com/3ae3ae/mmlu-prox-lite-evals/blob/f36f932891872ffdae1cd0054f86b57cac950eca/README.md#models) · [Recorded model outputs](https://huggingface.co/datasets/3ae3ae3ae/mmlu-prox-lite-evals/tree/691773a72b353486961d40e99a6c5cbe31c89c43)

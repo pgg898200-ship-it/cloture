@@ -1,0 +1,9 @@
+objective,max_moves,language,vector,total_certified,both_invalid,both_invalid_others_agree,signature_certified,outside_signature_certified
+pooled_all,4,sw,0012123031,405,79,57,0,405
+pooled_all,4,en,0012123031,508,1,0,0,508
+sw_all,4,sw,0010221331,408,79,57,0,408
+sw_all,4,en,0010221331,502,1,0,0,502
+pooled_all,5,sw,0012133202,465,79,57,57,408
+pooled_all,5,en,0012133202,512,1,0,0,512
+sw_all,5,sw,0210133202,468,79,57,57,411
+sw_all,5,en,0210133202,505,1,0,0,505

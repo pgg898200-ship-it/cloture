@@ -1,0 +1,118 @@
+{
+  "archive_join": {
+    "unresolved": {
+      "claude-3-5-haiku": 81,
+      "claude-3-5-sonnet": 38,
+      "deepseek-chat": 108,
+      "gemini-1.5-flash": 160,
+      "gemini-1.5-pro": 55,
+      "Meta-Llama-3_1-8B": 30,
+      "Meta-Llama-3_1-70B": 5,
+      "gpt-4o-20": 101,
+      "gpt-4o-mini": 1,
+      "Qwen1.5": 2224
+    },
+    "inconsistent_answer_index": {
+      "claude-3-5-haiku": [
+        3983
+      ],
+      "claude-3-5-sonnet": [
+        3983
+      ],
+      "deepseek-chat": [
+        3983
+      ],
+      "gemini-1.5-flash": [
+        3983
+      ],
+      "gemini-1.5-pro": [
+        3983
+      ],
+      "Meta-Llama-3_1-8B": [
+        3983
+      ],
+      "Meta-Llama-3_1-70B": [
+        3983
+      ],
+      "gpt-4o-20": [
+        3983
+      ],
+      "gpt-4o-mini": [
+        3983
+      ]
+    }
+  },
+  "total_item_ids": 12032,
+  "deduplication": {
+    "unique_question_option_pairs": 11873,
+    "extra_item_ids": 159,
+    "groups_with_multiple_ids": 159,
+    "groups_with_conflicting_keys": 0,
+    "groups_with_different_ballots": 56
+  },
+  "independently_verified_per_group_layout_counts": 102,
+  "primary": [
+    {
+      "shape": "5/5",
+      "coverage": 0.0,
+      "expected_key_disagreements": 0.0
+    },
+    {
+      "shape": "4/4/2",
+      "coverage": 0.23819813829787234,
+      "expected_key_disagreements": 159.0
+    },
+    {
+      "shape": "4/3/3",
+      "coverage": 0.30885416666666665,
+      "expected_key_disagreements": 243.53333333333333
+    },
+    {
+      "shape": "3/3/2/2",
+      "coverage": 0.4844515814969605,
+      "expected_key_disagreements": 507.74285714285713
+    },
+    {
+      "shape": "2/2/2/2/2",
+      "coverage": 0.6052326072272881,
+      "expected_key_disagreements": 769.6349206349206
+    },
+    {
+      "shape": "1/1/1/1/1/1/1/1/1/1",
+      "coverage": 0.7456781914893617,
+      "expected_key_disagreements": 1291.0
+    }
+  ],
+  "unique_question_options_keep_lowest_id": [
+    {
+      "shape": "5/5",
+      "coverage": 0.0,
+      "expected_key_disagreements": 0.0
+    },
+    {
+      "shape": "4/4/2",
+      "coverage": 0.23827170891939695,
+      "expected_key_disagreements": 154.0
+    },
+    {
+      "shape": "4/3/3",
+      "coverage": 0.3088969370279907,
+      "expected_key_disagreements": 237.2
+    },
+    {
+      "shape": "3/3/2/2",
+      "coverage": 0.484467158378554,
+      "expected_key_disagreements": 497.74285714285713
+    },
+    {
+      "shape": "2/2/2/2/2",
+      "coverage": 0.6051679213474884,
+      "expected_key_disagreements": 755.6349206349206
+    },
+    {
+      "shape": "1/1/1/1/1/1/1/1/1/1",
+      "coverage": 0.7463151688705466,
+      "expected_key_disagreements": 1270.0
+    }
+  ]
+}

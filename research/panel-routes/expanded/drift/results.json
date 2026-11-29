@@ -1,0 +1,5405 @@
+{
+  "source_dataset": "3ae3ae3ae/mmlu-prox-lite-evals",
+  "source_revision": "691773a72b353486961d40e99a6c5cbe31c89c43",
+  "fixture_file_sha256": "e8666bfe20efe407338faebc2e0d2351102d5aedc0c4ff604b9afc3c2cdcd9a2",
+  "matrix_rows": 5880,
+  "items_per_language": {
+    "ar": 588,
+    "de": 588,
+    "en": 588,
+    "id": 588,
+    "ja": 588,
+    "ko": 588,
+    "pt": 588,
+    "ru": 588,
+    "sw": 588,
+    "zh": 588
+  },
+  "model_order": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5",
+    "deepseek-v4.1-flash-flex",
+    "gemini-3.8-flash",
+    "gemma-4-31b",
+    "glm-5.3",
+    "glm-5.3-flash-flex",
+    "gpt-6-luna",
+    "gpt-6.1-sol",
+    "qwen-3.8-27b"
+  ],
+  "base": "0010111001",
+  "results": [
+    {
+      "retained": [
+        5,
+        5
+      ],
+      "new_domains": [],
+      "assignments": 1,
+      "fixed_vector": "0010111001",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        4,
+        4
+      ],
+      "new_domains": [
+        2
+      ],
+      "assignments": 25,
+      "fixed_vector": "0010111022",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4137,
+                4137
+              ],
+              "wrong_range": [
+                172,
+                172
+              ],
+              "fixed_covered": 4137,
+              "fixed_wrong": 172
+            },
+            "ar": {
+              "covered_range": [
+                409,
+                409
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 409,
+              "fixed_wrong": 18
+            },
+            "de": {
+              "covered_range": [
+                437,
+                437
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 437,
+              "fixed_wrong": 20
+            },
+            "en": {
+              "covered_range": [
+                438,
+                438
+              ],
+              "wrong_range": [
+                15,
+                15
+              ],
+              "fixed_covered": 438,
+              "fixed_wrong": 15
+            },
+            "id": {
+              "covered_range": [
+                418,
+                418
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 418,
+              "fixed_wrong": 14
+            },
+            "ja": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 18
+            },
+            "ko": {
+              "covered_range": [
+                413,
+                413
+              ],
+              "wrong_range": [
+                19,
+                19
+              ],
+              "fixed_covered": 413,
+              "fixed_wrong": 19
+            },
+            "pt": {
+              "covered_range": [
+                432,
+                432
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 432,
+              "fixed_wrong": 17
+            },
+            "ru": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 20
+            },
+            "sw": {
+              "covered_range": [
+                319,
+                319
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 319,
+              "fixed_wrong": 14
+            },
+            "zh": {
+              "covered_range": [
+                421,
+                421
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 421,
+              "fixed_wrong": 17
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 6,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        4,
+        3
+      ],
+      "new_domains": [
+        3
+      ],
+      "assignments": 100,
+      "fixed_vector": "0010112022",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4297,
+                4454
+              ],
+              "wrong_range": [
+                197,
+                223
+              ],
+              "fixed_covered": 4376,
+              "fixed_wrong": 220
+            },
+            "ar": {
+              "covered_range": [
+                428,
+                442
+              ],
+              "wrong_range": [
+                19,
+                23
+              ],
+              "fixed_covered": 440,
+              "fixed_wrong": 23
+            },
+            "de": {
+              "covered_range": [
+                449,
+                461
+              ],
+              "wrong_range": [
+                20,
+                26
+              ],
+              "fixed_covered": 455,
+              "fixed_wrong": 25
+            },
+            "en": {
+              "covered_range": [
+                450,
+                468
+              ],
+              "wrong_range": [
+                17,
+                21
+              ],
+              "fixed_covered": 460,
+              "fixed_wrong": 20
+            },
+            "id": {
+              "covered_range": [
+                432,
+                463
+              ],
+              "wrong_range": [
+                17,
+                24
+              ],
+              "fixed_covered": 442,
+              "fixed_wrong": 18
+            },
+            "ja": {
+              "covered_range": [
+                442,
+                457
+              ],
+              "wrong_range": [
+                21,
+                24
+              ],
+              "fixed_covered": 446,
+              "fixed_wrong": 23
+            },
+            "ko": {
+              "covered_range": [
+                431,
+                450
+              ],
+              "wrong_range": [
+                19,
+                23
+              ],
+              "fixed_covered": 435,
+              "fixed_wrong": 23
+            },
+            "pt": {
+              "covered_range": [
+                448,
+                466
+              ],
+              "wrong_range": [
+                19,
+                26
+              ],
+              "fixed_covered": 464,
+              "fixed_wrong": 25
+            },
+            "ru": {
+              "covered_range": [
+                435,
+                461
+              ],
+              "wrong_range": [
+                21,
+                23
+              ],
+              "fixed_covered": 448,
+              "fixed_wrong": 21
+            },
+            "sw": {
+              "covered_range": [
+                330,
+                363
+              ],
+              "wrong_range": [
+                17,
+                20
+              ],
+              "fixed_covered": 343,
+              "fixed_wrong": 20
+            },
+            "zh": {
+              "covered_range": [
+                433,
+                457
+              ],
+              "wrong_range": [
+                19,
+                24
+              ],
+              "fixed_covered": 443,
+              "fixed_wrong": 22
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 6,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 3,
+          "max_exposed": 7,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        3,
+        3
+      ],
+      "new_domains": [
+        4
+      ],
+      "assignments": 100,
+      "fixed_vector": "0010112222",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4269,
+                4539
+              ],
+              "wrong_range": [
+                193,
+                231
+              ],
+              "fixed_covered": 4409,
+              "fixed_wrong": 204
+            },
+            "ar": {
+              "covered_range": [
+                419,
+                458
+              ],
+              "wrong_range": [
+                19,
+                24
+              ],
+              "fixed_covered": 434,
+              "fixed_wrong": 20
+            },
+            "de": {
+              "covered_range": [
+                447,
+                469
+              ],
+              "wrong_range": [
+                20,
+                25
+              ],
+              "fixed_covered": 456,
+              "fixed_wrong": 23
+            },
+            "en": {
+              "covered_range": [
+                449,
+                478
+              ],
+              "wrong_range": [
+                16,
+                22
+              ],
+              "fixed_covered": 461,
+              "fixed_wrong": 18
+            },
+            "id": {
+              "covered_range": [
+                434,
+                466
+              ],
+              "wrong_range": [
+                17,
+                25
+              ],
+              "fixed_covered": 450,
+              "fixed_wrong": 17
+            },
+            "ja": {
+              "covered_range": [
+                431,
+                463
+              ],
+              "wrong_range": [
+                18,
+                26
+              ],
+              "fixed_covered": 451,
+              "fixed_wrong": 23
+            },
+            "ko": {
+              "covered_range": [
+                427,
+                453
+              ],
+              "wrong_range": [
+                20,
+                24
+              ],
+              "fixed_covered": 442,
+              "fixed_wrong": 21
+            },
+            "pt": {
+              "covered_range": [
+                442,
+                476
+              ],
+              "wrong_range": [
+                19,
+                25
+              ],
+              "fixed_covered": 459,
+              "fixed_wrong": 21
+            },
+            "ru": {
+              "covered_range": [
+                435,
+                467
+              ],
+              "wrong_range": [
+                20,
+                26
+              ],
+              "fixed_covered": 457,
+              "fixed_wrong": 23
+            },
+            "sw": {
+              "covered_range": [
+                333,
+                362
+              ],
+              "wrong_range": [
+                16,
+                22
+              ],
+              "fixed_covered": 350,
+              "fixed_wrong": 16
+            },
+            "zh": {
+              "covered_range": [
+                432,
+                460
+              ],
+              "wrong_range": [
+                17,
+                27
+              ],
+              "fixed_covered": 449,
+              "fixed_wrong": 22
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4137,
+                4137
+              ],
+              "wrong_range": [
+                172,
+                172
+              ],
+              "fixed_covered": 4137,
+              "fixed_wrong": 172
+            },
+            "ar": {
+              "covered_range": [
+                409,
+                409
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 409,
+              "fixed_wrong": 18
+            },
+            "de": {
+              "covered_range": [
+                437,
+                437
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 437,
+              "fixed_wrong": 20
+            },
+            "en": {
+              "covered_range": [
+                438,
+                438
+              ],
+              "wrong_range": [
+                15,
+                15
+              ],
+              "fixed_covered": 438,
+              "fixed_wrong": 15
+            },
+            "id": {
+              "covered_range": [
+                418,
+                418
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 418,
+              "fixed_wrong": 14
+            },
+            "ja": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 18
+            },
+            "ko": {
+              "covered_range": [
+                413,
+                413
+              ],
+              "wrong_range": [
+                19,
+                19
+              ],
+              "fixed_covered": 413,
+              "fixed_wrong": 19
+            },
+            "pt": {
+              "covered_range": [
+                432,
+                432
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 432,
+              "fixed_wrong": 17
+            },
+            "ru": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 20
+            },
+            "sw": {
+              "covered_range": [
+                319,
+                319
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 319,
+              "fixed_wrong": 14
+            },
+            "zh": {
+              "covered_range": [
+                421,
+                421
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 421,
+              "fixed_wrong": 17
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 3,
+          "max_exposed": 6,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 4,
+          "max_exposed": 7,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        3,
+        3
+      ],
+      "new_domains": [
+        2,
+        2
+      ],
+      "assignments": 300,
+      "fixed_vector": "0010112233",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 3,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4853,
+                4904
+              ],
+              "wrong_range": [
+                297,
+                316
+              ],
+              "fixed_covered": 4879,
+              "fixed_wrong": 306
+            },
+            "ar": {
+              "covered_range": [
+                490,
+                499
+              ],
+              "wrong_range": [
+                28,
+                32
+              ],
+              "fixed_covered": 492,
+              "fixed_wrong": 30
+            },
+            "de": {
+              "covered_range": [
+                495,
+                502
+              ],
+              "wrong_range": [
+                29,
+                31
+              ],
+              "fixed_covered": 499,
+              "fixed_wrong": 30
+            },
+            "en": {
+              "covered_range": [
+                501,
+                512
+              ],
+              "wrong_range": [
+                27,
+                30
+              ],
+              "fixed_covered": 505,
+              "fixed_wrong": 29
+            },
+            "id": {
+              "covered_range": [
+                499,
+                508
+              ],
+              "wrong_range": [
+                32,
+                36
+              ],
+              "fixed_covered": 505,
+              "fixed_wrong": 35
+            },
+            "ja": {
+              "covered_range": [
+                489,
+                496
+              ],
+              "wrong_range": [
+                31,
+                36
+              ],
+              "fixed_covered": 493,
+              "fixed_wrong": 33
+            },
+            "ko": {
+              "covered_range": [
+                487,
+                497
+              ],
+              "wrong_range": [
+                27,
+                31
+              ],
+              "fixed_covered": 489,
+              "fixed_wrong": 27
+            },
+            "pt": {
+              "covered_range": [
+                496,
+                506
+              ],
+              "wrong_range": [
+                30,
+                35
+              ],
+              "fixed_covered": 500,
+              "fixed_wrong": 32
+            },
+            "ru": {
+              "covered_range": [
+                495,
+                506
+              ],
+              "wrong_range": [
+                28,
+                32
+              ],
+              "fixed_covered": 500,
+              "fixed_wrong": 31
+            },
+            "sw": {
+              "covered_range": [
+                394,
+                408
+              ],
+              "wrong_range": [
+                26,
+                28
+              ],
+              "fixed_covered": 397,
+              "fixed_wrong": 26
+            },
+            "zh": {
+              "covered_range": [
+                488,
+                504
+              ],
+              "wrong_range": [
+                30,
+                36
+              ],
+              "fixed_covered": 499,
+              "fixed_wrong": 33
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4137,
+                4137
+              ],
+              "wrong_range": [
+                172,
+                172
+              ],
+              "fixed_covered": 4137,
+              "fixed_wrong": 172
+            },
+            "ar": {
+              "covered_range": [
+                409,
+                409
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 409,
+              "fixed_wrong": 18
+            },
+            "de": {
+              "covered_range": [
+                437,
+                437
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 437,
+              "fixed_wrong": 20
+            },
+            "en": {
+              "covered_range": [
+                438,
+                438
+              ],
+              "wrong_range": [
+                15,
+                15
+              ],
+              "fixed_covered": 438,
+              "fixed_wrong": 15
+            },
+            "id": {
+              "covered_range": [
+                418,
+                418
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 418,
+              "fixed_wrong": 14
+            },
+            "ja": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 18
+            },
+            "ko": {
+              "covered_range": [
+                413,
+                413
+              ],
+              "wrong_range": [
+                19,
+                19
+              ],
+              "fixed_covered": 413,
+              "fixed_wrong": 19
+            },
+            "pt": {
+              "covered_range": [
+                432,
+                432
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 432,
+              "fixed_wrong": 17
+            },
+            "ru": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 20
+            },
+            "sw": {
+              "covered_range": [
+                319,
+                319
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 319,
+              "fixed_wrong": 14
+            },
+            "zh": {
+              "covered_range": [
+                421,
+                421
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 421,
+              "fixed_wrong": 17
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 3,
+          "max_exposed": 6,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 4,
+          "max_exposed": 7,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        3,
+        2
+      ],
+      "new_domains": [
+        3,
+        2
+      ],
+      "assignments": 2000,
+      "fixed_vector": "0010122233",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 3,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4852,
+                4973
+              ],
+              "wrong_range": [
+                294,
+                334
+              ],
+              "fixed_covered": 4873,
+              "fixed_wrong": 305
+            },
+            "ar": {
+              "covered_range": [
+                489,
+                500
+              ],
+              "wrong_range": [
+                28,
+                32
+              ],
+              "fixed_covered": 493,
+              "fixed_wrong": 30
+            },
+            "de": {
+              "covered_range": [
+                495,
+                505
+              ],
+              "wrong_range": [
+                29,
+                35
+              ],
+              "fixed_covered": 495,
+              "fixed_wrong": 29
+            },
+            "en": {
+              "covered_range": [
+                500,
+                515
+              ],
+              "wrong_range": [
+                27,
+                33
+              ],
+              "fixed_covered": 504,
+              "fixed_wrong": 28
+            },
+            "id": {
+              "covered_range": [
+                499,
+                510
+              ],
+              "wrong_range": [
+                32,
+                38
+              ],
+              "fixed_covered": 500,
+              "fixed_wrong": 33
+            },
+            "ja": {
+              "covered_range": [
+                489,
+                500
+              ],
+              "wrong_range": [
+                31,
+                38
+              ],
+              "fixed_covered": 496,
+              "fixed_wrong": 34
+            },
+            "ko": {
+              "covered_range": [
+                487,
+                501
+              ],
+              "wrong_range": [
+                27,
+                35
+              ],
+              "fixed_covered": 491,
+              "fixed_wrong": 30
+            },
+            "pt": {
+              "covered_range": [
+                495,
+                507
+              ],
+              "wrong_range": [
+                30,
+                35
+              ],
+              "fixed_covered": 500,
+              "fixed_wrong": 32
+            },
+            "ru": {
+              "covered_range": [
+                494,
+                509
+              ],
+              "wrong_range": [
+                28,
+                34
+              ],
+              "fixed_covered": 499,
+              "fixed_wrong": 29
+            },
+            "sw": {
+              "covered_range": [
+                394,
+                468
+              ],
+              "wrong_range": [
+                26,
+                30
+              ],
+              "fixed_covered": 399,
+              "fixed_wrong": 28
+            },
+            "zh": {
+              "covered_range": [
+                487,
+                504
+              ],
+              "wrong_range": [
+                30,
+                37
+              ],
+              "fixed_covered": 496,
+              "fixed_wrong": 32
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4137,
+                4137
+              ],
+              "wrong_range": [
+                172,
+                172
+              ],
+              "fixed_covered": 4137,
+              "fixed_wrong": 172
+            },
+            "ar": {
+              "covered_range": [
+                409,
+                409
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 409,
+              "fixed_wrong": 18
+            },
+            "de": {
+              "covered_range": [
+                437,
+                437
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 437,
+              "fixed_wrong": 20
+            },
+            "en": {
+              "covered_range": [
+                438,
+                438
+              ],
+              "wrong_range": [
+                15,
+                15
+              ],
+              "fixed_covered": 438,
+              "fixed_wrong": 15
+            },
+            "id": {
+              "covered_range": [
+                418,
+                418
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 418,
+              "fixed_wrong": 14
+            },
+            "ja": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 18
+            },
+            "ko": {
+              "covered_range": [
+                413,
+                413
+              ],
+              "wrong_range": [
+                19,
+                19
+              ],
+              "fixed_covered": 413,
+              "fixed_wrong": 19
+            },
+            "pt": {
+              "covered_range": [
+                432,
+                432
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 432,
+              "fixed_wrong": 17
+            },
+            "ru": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 20
+            },
+            "sw": {
+              "covered_range": [
+                319,
+                319
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 319,
+              "fixed_wrong": 14
+            },
+            "zh": {
+              "covered_range": [
+                421,
+                421
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 421,
+              "fixed_wrong": 17
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 3,
+          "max_exposed": 6,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 5,
+          "max_exposed": 8,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        3,
+        2
+      ],
+      "new_domains": [
+        2,
+        2,
+        1
+      ],
+      "assignments": 3000,
+      "fixed_vector": "0010122334",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 3,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4971,
+                5068
+              ],
+              "wrong_range": [
+                315,
+                357
+              ],
+              "fixed_covered": 4988,
+              "fixed_wrong": 350
+            },
+            "ar": {
+              "covered_range": [
+                499,
+                505
+              ],
+              "wrong_range": [
+                29,
+                33
+              ],
+              "fixed_covered": 502,
+              "fixed_wrong": 32
+            },
+            "de": {
+              "covered_range": [
+                501,
+                509
+              ],
+              "wrong_range": [
+                29,
+                36
+              ],
+              "fixed_covered": 506,
+              "fixed_wrong": 35
+            },
+            "en": {
+              "covered_range": [
+                512,
+                522
+              ],
+              "wrong_range": [
+                29,
+                35
+              ],
+              "fixed_covered": 516,
+              "fixed_wrong": 34
+            },
+            "id": {
+              "covered_range": [
+                507,
+                517
+              ],
+              "wrong_range": [
+                34,
+                40
+              ],
+              "fixed_covered": 516,
+              "fixed_wrong": 40
+            },
+            "ja": {
+              "covered_range": [
+                500,
+                509
+              ],
+              "wrong_range": [
+                33,
+                39
+              ],
+              "fixed_covered": 507,
+              "fixed_wrong": 38
+            },
+            "ko": {
+              "covered_range": [
+                500,
+                511
+              ],
+              "wrong_range": [
+                28,
+                37
+              ],
+              "fixed_covered": 502,
+              "fixed_wrong": 35
+            },
+            "pt": {
+              "covered_range": [
+                507,
+                514
+              ],
+              "wrong_range": [
+                33,
+                38
+              ],
+              "fixed_covered": 510,
+              "fixed_wrong": 36
+            },
+            "ru": {
+              "covered_range": [
+                504,
+                515
+              ],
+              "wrong_range": [
+                30,
+                35
+              ],
+              "fixed_covered": 509,
+              "fixed_wrong": 33
+            },
+            "sw": {
+              "covered_range": [
+                412,
+                474
+              ],
+              "wrong_range": [
+                29,
+                32
+              ],
+              "fixed_covered": 415,
+              "fixed_wrong": 30
+            },
+            "zh": {
+              "covered_range": [
+                497,
+                514
+              ],
+              "wrong_range": [
+                33,
+                39
+              ],
+              "fixed_covered": 505,
+              "fixed_wrong": 37
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4209,
+                4400
+              ],
+              "wrong_range": [
+                188,
+                213
+              ],
+              "fixed_covered": 4286,
+              "fixed_wrong": 212
+            },
+            "ar": {
+              "covered_range": [
+                418,
+                439
+              ],
+              "wrong_range": [
+                18,
+                23
+              ],
+              "fixed_covered": 428,
+              "fixed_wrong": 22
+            },
+            "de": {
+              "covered_range": [
+                442,
+                457
+              ],
+              "wrong_range": [
+                20,
+                25
+              ],
+              "fixed_covered": 448,
+              "fixed_wrong": 23
+            },
+            "en": {
+              "covered_range": [
+                444,
+                463
+              ],
+              "wrong_range": [
+                16,
+                20
+              ],
+              "fixed_covered": 454,
+              "fixed_wrong": 19
+            },
+            "id": {
+              "covered_range": [
+                423,
+                453
+              ],
+              "wrong_range": [
+                16,
+                23
+              ],
+              "fixed_covered": 430,
+              "fixed_wrong": 18
+            },
+            "ja": {
+              "covered_range": [
+                434,
+                454
+              ],
+              "wrong_range": [
+                19,
+                24
+              ],
+              "fixed_covered": 440,
+              "fixed_wrong": 23
+            },
+            "ko": {
+              "covered_range": [
+                424,
+                441
+              ],
+              "wrong_range": [
+                19,
+                22
+              ],
+              "fixed_covered": 429,
+              "fixed_wrong": 22
+            },
+            "pt": {
+              "covered_range": [
+                440,
+                463
+              ],
+              "wrong_range": [
+                18,
+                25
+              ],
+              "fixed_covered": 450,
+              "fixed_wrong": 23
+            },
+            "ru": {
+              "covered_range": [
+                429,
+                454
+              ],
+              "wrong_range": [
+                20,
+                23
+              ],
+              "fixed_covered": 433,
+              "fixed_wrong": 21
+            },
+            "sw": {
+              "covered_range": [
+                324,
+                352
+              ],
+              "wrong_range": [
+                16,
+                19
+              ],
+              "fixed_covered": 337,
+              "fixed_wrong": 19
+            },
+            "zh": {
+              "covered_range": [
+                428,
+                451
+              ],
+              "wrong_range": [
+                18,
+                24
+              ],
+              "fixed_covered": 437,
+              "fixed_wrong": 22
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 3,
+          "max_exposed": 6,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 5,
+          "max_exposed": 8,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        2,
+        2
+      ],
+      "new_domains": [
+        2,
+        2,
+        2
+      ],
+      "assignments": 1500,
+      "fixed_vector": "0012123344",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 2,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                5192,
+                5192
+              ],
+              "wrong_range": [
+                376,
+                376
+              ],
+              "fixed_covered": 5192,
+              "fixed_wrong": 376
+            },
+            "ar": {
+              "covered_range": [
+                514,
+                514
+              ],
+              "wrong_range": [
+                33,
+                33
+              ],
+              "fixed_covered": 514,
+              "fixed_wrong": 33
+            },
+            "de": {
+              "covered_range": [
+                516,
+                516
+              ],
+              "wrong_range": [
+                36,
+                36
+              ],
+              "fixed_covered": 516,
+              "fixed_wrong": 36
+            },
+            "en": {
+              "covered_range": [
+                533,
+                533
+              ],
+              "wrong_range": [
+                37,
+                37
+              ],
+              "fixed_covered": 533,
+              "fixed_wrong": 37
+            },
+            "id": {
+              "covered_range": [
+                529,
+                529
+              ],
+              "wrong_range": [
+                41,
+                41
+              ],
+              "fixed_covered": 529,
+              "fixed_wrong": 41
+            },
+            "ja": {
+              "covered_range": [
+                522,
+                522
+              ],
+              "wrong_range": [
+                41,
+                41
+              ],
+              "fixed_covered": 522,
+              "fixed_wrong": 41
+            },
+            "ko": {
+              "covered_range": [
+                518,
+                518
+              ],
+              "wrong_range": [
+                37,
+                37
+              ],
+              "fixed_covered": 518,
+              "fixed_wrong": 37
+            },
+            "pt": {
+              "covered_range": [
+                525,
+                525
+              ],
+              "wrong_range": [
+                40,
+                40
+              ],
+              "fixed_covered": 525,
+              "fixed_wrong": 40
+            },
+            "ru": {
+              "covered_range": [
+                524,
+                524
+              ],
+              "wrong_range": [
+                35,
+                35
+              ],
+              "fixed_covered": 524,
+              "fixed_wrong": 35
+            },
+            "sw": {
+              "covered_range": [
+                492,
+                492
+              ],
+              "wrong_range": [
+                35,
+                35
+              ],
+              "fixed_covered": 492,
+              "fixed_wrong": 35
+            },
+            "zh": {
+              "covered_range": [
+                519,
+                519
+              ],
+              "wrong_range": [
+                41,
+                41
+              ],
+              "fixed_covered": 519,
+              "fixed_wrong": 41
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 3,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4824,
+                4824
+              ],
+              "wrong_range": [
+                288,
+                288
+              ],
+              "fixed_covered": 4824,
+              "fixed_wrong": 288
+            },
+            "ar": {
+              "covered_range": [
+                489,
+                489
+              ],
+              "wrong_range": [
+                28,
+                28
+              ],
+              "fixed_covered": 489,
+              "fixed_wrong": 28
+            },
+            "de": {
+              "covered_range": [
+                495,
+                495
+              ],
+              "wrong_range": [
+                29,
+                29
+              ],
+              "fixed_covered": 495,
+              "fixed_wrong": 29
+            },
+            "en": {
+              "covered_range": [
+                499,
+                499
+              ],
+              "wrong_range": [
+                27,
+                27
+              ],
+              "fixed_covered": 499,
+              "fixed_wrong": 27
+            },
+            "id": {
+              "covered_range": [
+                497,
+                497
+              ],
+              "wrong_range": [
+                32,
+                32
+              ],
+              "fixed_covered": 497,
+              "fixed_wrong": 32
+            },
+            "ja": {
+              "covered_range": [
+                487,
+                487
+              ],
+              "wrong_range": [
+                31,
+                31
+              ],
+              "fixed_covered": 487,
+              "fixed_wrong": 31
+            },
+            "ko": {
+              "covered_range": [
+                487,
+                487
+              ],
+              "wrong_range": [
+                27,
+                27
+              ],
+              "fixed_covered": 487,
+              "fixed_wrong": 27
+            },
+            "pt": {
+              "covered_range": [
+                495,
+                495
+              ],
+              "wrong_range": [
+                30,
+                30
+              ],
+              "fixed_covered": 495,
+              "fixed_wrong": 30
+            },
+            "ru": {
+              "covered_range": [
+                494,
+                494
+              ],
+              "wrong_range": [
+                28,
+                28
+              ],
+              "fixed_covered": 494,
+              "fixed_wrong": 28
+            },
+            "sw": {
+              "covered_range": [
+                394,
+                394
+              ],
+              "wrong_range": [
+                26,
+                26
+              ],
+              "fixed_covered": 394,
+              "fixed_wrong": 26
+            },
+            "zh": {
+              "covered_range": [
+                487,
+                487
+              ],
+              "wrong_range": [
+                30,
+                30
+              ],
+              "fixed_covered": 487,
+              "fixed_wrong": 30
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4137,
+                4137
+              ],
+              "wrong_range": [
+                172,
+                172
+              ],
+              "fixed_covered": 4137,
+              "fixed_wrong": 172
+            },
+            "ar": {
+              "covered_range": [
+                409,
+                409
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 409,
+              "fixed_wrong": 18
+            },
+            "de": {
+              "covered_range": [
+                437,
+                437
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 437,
+              "fixed_wrong": 20
+            },
+            "en": {
+              "covered_range": [
+                438,
+                438
+              ],
+              "wrong_range": [
+                15,
+                15
+              ],
+              "fixed_covered": 438,
+              "fixed_wrong": 15
+            },
+            "id": {
+              "covered_range": [
+                418,
+                418
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 418,
+              "fixed_wrong": 14
+            },
+            "ja": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 18
+            },
+            "ko": {
+              "covered_range": [
+                413,
+                413
+              ],
+              "wrong_range": [
+                19,
+                19
+              ],
+              "fixed_covered": 413,
+              "fixed_wrong": 19
+            },
+            "pt": {
+              "covered_range": [
+                432,
+                432
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 432,
+              "fixed_wrong": 17
+            },
+            "ru": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 20
+            },
+            "sw": {
+              "covered_range": [
+                319,
+                319
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 319,
+              "fixed_wrong": 14
+            },
+            "zh": {
+              "covered_range": [
+                421,
+                421
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 421,
+              "fixed_wrong": 17
+            }
+          }
+        },
+        {
+          "k": 3,
+          "max_exposed": 5,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        },
+        {
+          "k": 6,
+          "max_exposed": 8,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "retained": [
+        1,
+        1
+      ],
+      "new_domains": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "assignments": 25,
+      "fixed_vector": "0213456789",
+      "drift": [
+        {
+          "k": 0,
+          "max_exposed": 1,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                5455,
+                5455
+              ],
+              "wrong_range": [
+                486,
+                486
+              ],
+              "fixed_covered": 5455,
+              "fixed_wrong": 486
+            },
+            "ar": {
+              "covered_range": [
+                546,
+                546
+              ],
+              "wrong_range": [
+                45,
+                45
+              ],
+              "fixed_covered": 546,
+              "fixed_wrong": 45
+            },
+            "de": {
+              "covered_range": [
+                544,
+                544
+              ],
+              "wrong_range": [
+                47,
+                47
+              ],
+              "fixed_covered": 544,
+              "fixed_wrong": 47
+            },
+            "en": {
+              "covered_range": [
+                551,
+                551
+              ],
+              "wrong_range": [
+                42,
+                42
+              ],
+              "fixed_covered": 551,
+              "fixed_wrong": 42
+            },
+            "id": {
+              "covered_range": [
+                549,
+                549
+              ],
+              "wrong_range": [
+                49,
+                49
+              ],
+              "fixed_covered": 549,
+              "fixed_wrong": 49
+            },
+            "ja": {
+              "covered_range": [
+                545,
+                545
+              ],
+              "wrong_range": [
+                51,
+                51
+              ],
+              "fixed_covered": 545,
+              "fixed_wrong": 51
+            },
+            "ko": {
+              "covered_range": [
+                546,
+                546
+              ],
+              "wrong_range": [
+                52,
+                52
+              ],
+              "fixed_covered": 546,
+              "fixed_wrong": 52
+            },
+            "pt": {
+              "covered_range": [
+                550,
+                550
+              ],
+              "wrong_range": [
+                49,
+                49
+              ],
+              "fixed_covered": 550,
+              "fixed_wrong": 49
+            },
+            "ru": {
+              "covered_range": [
+                549,
+                549
+              ],
+              "wrong_range": [
+                43,
+                43
+              ],
+              "fixed_covered": 549,
+              "fixed_wrong": 43
+            },
+            "sw": {
+              "covered_range": [
+                528,
+                528
+              ],
+              "wrong_range": [
+                52,
+                52
+              ],
+              "fixed_covered": 528,
+              "fixed_wrong": 52
+            },
+            "zh": {
+              "covered_range": [
+                547,
+                547
+              ],
+              "wrong_range": [
+                56,
+                56
+              ],
+              "fixed_covered": 547,
+              "fixed_wrong": 56
+            }
+          }
+        },
+        {
+          "k": 1,
+          "max_exposed": 2,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                5192,
+                5192
+              ],
+              "wrong_range": [
+                376,
+                376
+              ],
+              "fixed_covered": 5192,
+              "fixed_wrong": 376
+            },
+            "ar": {
+              "covered_range": [
+                514,
+                514
+              ],
+              "wrong_range": [
+                33,
+                33
+              ],
+              "fixed_covered": 514,
+              "fixed_wrong": 33
+            },
+            "de": {
+              "covered_range": [
+                516,
+                516
+              ],
+              "wrong_range": [
+                36,
+                36
+              ],
+              "fixed_covered": 516,
+              "fixed_wrong": 36
+            },
+            "en": {
+              "covered_range": [
+                533,
+                533
+              ],
+              "wrong_range": [
+                37,
+                37
+              ],
+              "fixed_covered": 533,
+              "fixed_wrong": 37
+            },
+            "id": {
+              "covered_range": [
+                529,
+                529
+              ],
+              "wrong_range": [
+                41,
+                41
+              ],
+              "fixed_covered": 529,
+              "fixed_wrong": 41
+            },
+            "ja": {
+              "covered_range": [
+                522,
+                522
+              ],
+              "wrong_range": [
+                41,
+                41
+              ],
+              "fixed_covered": 522,
+              "fixed_wrong": 41
+            },
+            "ko": {
+              "covered_range": [
+                518,
+                518
+              ],
+              "wrong_range": [
+                37,
+                37
+              ],
+              "fixed_covered": 518,
+              "fixed_wrong": 37
+            },
+            "pt": {
+              "covered_range": [
+                525,
+                525
+              ],
+              "wrong_range": [
+                40,
+                40
+              ],
+              "fixed_covered": 525,
+              "fixed_wrong": 40
+            },
+            "ru": {
+              "covered_range": [
+                524,
+                524
+              ],
+              "wrong_range": [
+                35,
+                35
+              ],
+              "fixed_covered": 524,
+              "fixed_wrong": 35
+            },
+            "sw": {
+              "covered_range": [
+                492,
+                492
+              ],
+              "wrong_range": [
+                35,
+                35
+              ],
+              "fixed_covered": 492,
+              "fixed_wrong": 35
+            },
+            "zh": {
+              "covered_range": [
+                519,
+                519
+              ],
+              "wrong_range": [
+                41,
+                41
+              ],
+              "fixed_covered": 519,
+              "fixed_wrong": 41
+            }
+          }
+        },
+        {
+          "k": 2,
+          "max_exposed": 3,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4824,
+                4824
+              ],
+              "wrong_range": [
+                288,
+                288
+              ],
+              "fixed_covered": 4824,
+              "fixed_wrong": 288
+            },
+            "ar": {
+              "covered_range": [
+                489,
+                489
+              ],
+              "wrong_range": [
+                28,
+                28
+              ],
+              "fixed_covered": 489,
+              "fixed_wrong": 28
+            },
+            "de": {
+              "covered_range": [
+                495,
+                495
+              ],
+              "wrong_range": [
+                29,
+                29
+              ],
+              "fixed_covered": 495,
+              "fixed_wrong": 29
+            },
+            "en": {
+              "covered_range": [
+                499,
+                499
+              ],
+              "wrong_range": [
+                27,
+                27
+              ],
+              "fixed_covered": 499,
+              "fixed_wrong": 27
+            },
+            "id": {
+              "covered_range": [
+                497,
+                497
+              ],
+              "wrong_range": [
+                32,
+                32
+              ],
+              "fixed_covered": 497,
+              "fixed_wrong": 32
+            },
+            "ja": {
+              "covered_range": [
+                487,
+                487
+              ],
+              "wrong_range": [
+                31,
+                31
+              ],
+              "fixed_covered": 487,
+              "fixed_wrong": 31
+            },
+            "ko": {
+              "covered_range": [
+                487,
+                487
+              ],
+              "wrong_range": [
+                27,
+                27
+              ],
+              "fixed_covered": 487,
+              "fixed_wrong": 27
+            },
+            "pt": {
+              "covered_range": [
+                495,
+                495
+              ],
+              "wrong_range": [
+                30,
+                30
+              ],
+              "fixed_covered": 495,
+              "fixed_wrong": 30
+            },
+            "ru": {
+              "covered_range": [
+                494,
+                494
+              ],
+              "wrong_range": [
+                28,
+                28
+              ],
+              "fixed_covered": 494,
+              "fixed_wrong": 28
+            },
+            "sw": {
+              "covered_range": [
+                394,
+                394
+              ],
+              "wrong_range": [
+                26,
+                26
+              ],
+              "fixed_covered": 394,
+              "fixed_wrong": 26
+            },
+            "zh": {
+              "covered_range": [
+                487,
+                487
+              ],
+              "wrong_range": [
+                30,
+                30
+              ],
+              "fixed_covered": 487,
+              "fixed_wrong": 30
+            }
+          }
+        },
+        {
+          "k": 3,
+          "max_exposed": 4,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                4137,
+                4137
+              ],
+              "wrong_range": [
+                172,
+                172
+              ],
+              "fixed_covered": 4137,
+              "fixed_wrong": 172
+            },
+            "ar": {
+              "covered_range": [
+                409,
+                409
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 409,
+              "fixed_wrong": 18
+            },
+            "de": {
+              "covered_range": [
+                437,
+                437
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 437,
+              "fixed_wrong": 20
+            },
+            "en": {
+              "covered_range": [
+                438,
+                438
+              ],
+              "wrong_range": [
+                15,
+                15
+              ],
+              "fixed_covered": 438,
+              "fixed_wrong": 15
+            },
+            "id": {
+              "covered_range": [
+                418,
+                418
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 418,
+              "fixed_wrong": 14
+            },
+            "ja": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                18,
+                18
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 18
+            },
+            "ko": {
+              "covered_range": [
+                413,
+                413
+              ],
+              "wrong_range": [
+                19,
+                19
+              ],
+              "fixed_covered": 413,
+              "fixed_wrong": 19
+            },
+            "pt": {
+              "covered_range": [
+                432,
+                432
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 432,
+              "fixed_wrong": 17
+            },
+            "ru": {
+              "covered_range": [
+                425,
+                425
+              ],
+              "wrong_range": [
+                20,
+                20
+              ],
+              "fixed_covered": 425,
+              "fixed_wrong": 20
+            },
+            "sw": {
+              "covered_range": [
+                319,
+                319
+              ],
+              "wrong_range": [
+                14,
+                14
+              ],
+              "fixed_covered": 319,
+              "fixed_wrong": 14
+            },
+            "zh": {
+              "covered_range": [
+                421,
+                421
+              ],
+              "wrong_range": [
+                17,
+                17
+              ],
+              "fixed_covered": 421,
+              "fixed_wrong": 17
+            }
+          }
+        },
+        {
+          "k": 8,
+          "max_exposed": 9,
+          "by_language": {
+            "all": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ar": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "de": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "en": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "id": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ja": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ko": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "pt": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "ru": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "sw": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            },
+            "zh": {
+              "covered_range": [
+                0,
+                0
+              ],
+              "wrong_range": [
+                0,
+                0
+              ],
+              "fixed_covered": 0,
+              "fixed_wrong": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

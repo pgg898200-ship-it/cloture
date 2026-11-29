@@ -1,0 +1,769 @@
+{
+  "all": {
+    "items": 5880,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 6515775,
+        "key_disagreements_item_assignments": 270900,
+        "expected_certified": 4137.0,
+        "coverage": 0.7035714285714286,
+        "key_disagreement_rate_among_certified": 0.04157602127145275
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 9213820,
+        "key_disagreements_item_assignments": 445760,
+        "expected_certified": 4387.533333333334,
+        "coverage": 0.7461791383219954,
+        "key_disagreement_rate_among_certified": 0.048379499490982025
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 30871035,
+        "key_disagreements_item_assignments": 1936170,
+        "expected_certified": 4900.164285714286,
+        "coverage": 0.8333612730806609,
+        "key_disagreement_rate_among_certified": 0.06271801382752473
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 4906440,
+        "key_disagreements_item_assignments": 355320,
+        "expected_certified": 5192.0,
+        "coverage": 0.8829931972789116,
+        "key_disagreement_rate_among_certified": 0.0724191063174114
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 5455,
+        "key_disagreements_item_assignments": 486,
+        "expected_certified": 5455.0,
+        "coverage": 0.9277210884353742,
+        "key_disagreement_rate_among_certified": 0.08909257561869845
+      }
+    ]
+  },
+  "ar": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 644175,
+        "key_disagreements_item_assignments": 28350,
+        "expected_certified": 409.0,
+        "coverage": 0.6955782312925171,
+        "key_disagreement_rate_among_certified": 0.044009779951100246
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 917140,
+        "key_disagreements_item_assignments": 44520,
+        "expected_certified": 436.73333333333335,
+        "coverage": 0.7427437641723356,
+        "key_disagreement_rate_among_certified": 0.04854220729659594
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3112830,
+        "key_disagreements_item_assignments": 184275,
+        "expected_certified": 494.1,
+        "coverage": 0.8403061224489796,
+        "key_disagreement_rate_among_certified": 0.05919854280510018
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 485730,
+        "key_disagreements_item_assignments": 31185,
+        "expected_certified": 514.0,
+        "coverage": 0.8741496598639455,
+        "key_disagreement_rate_among_certified": 0.06420233463035019
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 546,
+        "key_disagreements_item_assignments": 45,
+        "expected_certified": 546.0,
+        "coverage": 0.9285714285714286,
+        "key_disagreement_rate_among_certified": 0.08241758241758242
+      }
+    ]
+  },
+  "complete": {
+    "items": 5524,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 6515775,
+        "key_disagreements_item_assignments": 270900,
+        "expected_certified": 4137.0,
+        "coverage": 0.748913830557567,
+        "key_disagreement_rate_among_certified": 0.04157602127145275
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 9140740,
+        "key_disagreements_item_assignments": 439880,
+        "expected_certified": 4352.733333333334,
+        "coverage": 0.7879676562877143,
+        "key_disagreement_rate_among_certified": 0.04812301848646827
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 30199770,
+        "key_disagreements_item_assignments": 1883880,
+        "expected_certified": 4793.614285714286,
+        "coverage": 0.8677795593255405,
+        "key_disagreement_rate_among_certified": 0.06238060753442824
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 4724055,
+        "key_disagreements_item_assignments": 341145,
+        "expected_certified": 4999.0,
+        "coverage": 0.9049601737871108,
+        "key_disagreement_rate_among_certified": 0.07221444288857772
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 5224,
+        "key_disagreements_item_assignments": 460,
+        "expected_certified": 5224.0,
+        "coverage": 0.945691527878349,
+        "key_disagreement_rate_among_certified": 0.08805513016845329
+      }
+    ]
+  },
+  "incomplete": {
+    "items": 356,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 73080,
+        "key_disagreements_item_assignments": 5880,
+        "expected_certified": 34.8,
+        "coverage": 0.09775280898876404,
+        "key_disagreement_rate_among_certified": 0.08045977011494253
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 671265,
+        "key_disagreements_item_assignments": 52290,
+        "expected_certified": 106.55,
+        "coverage": 0.29929775280898874,
+        "key_disagreement_rate_among_certified": 0.07789770061004224
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 182385,
+        "key_disagreements_item_assignments": 14175,
+        "expected_certified": 193.0,
+        "coverage": 0.5421348314606742,
+        "key_disagreement_rate_among_certified": 0.07772020725388601
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 231,
+        "key_disagreements_item_assignments": 26,
+        "expected_certified": 231.0,
+        "coverage": 0.648876404494382,
+        "key_disagreement_rate_among_certified": 0.11255411255411256
+      }
+    ]
+  },
+  "de": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 688275,
+        "key_disagreements_item_assignments": 31500,
+        "expected_certified": 437.0,
+        "coverage": 0.7431972789115646,
+        "key_disagreement_rate_among_certified": 0.04576659038901602
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 959140,
+        "key_disagreements_item_assignments": 47880,
+        "expected_certified": 456.73333333333335,
+        "coverage": 0.7767573696145125,
+        "key_disagreement_rate_among_certified": 0.04991971974894176
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3145545,
+        "key_disagreements_item_assignments": 192105,
+        "expected_certified": 499.29285714285714,
+        "coverage": 0.8491375121477163,
+        "key_disagreement_rate_among_certified": 0.061072087666843106
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 487620,
+        "key_disagreements_item_assignments": 34020,
+        "expected_certified": 516.0,
+        "coverage": 0.8775510204081632,
+        "key_disagreement_rate_among_certified": 0.06976744186046512
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 544,
+        "key_disagreements_item_assignments": 47,
+        "expected_certified": 544.0,
+        "coverage": 0.9251700680272109,
+        "key_disagreement_rate_among_certified": 0.08639705882352941
+      }
+    ]
+  },
+  "en": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 689850,
+        "key_disagreements_item_assignments": 23625,
+        "expected_certified": 438.0,
+        "coverage": 0.7448979591836735,
+        "key_disagreement_rate_among_certified": 0.03424657534246575
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 968240,
+        "key_disagreements_item_assignments": 40460,
+        "expected_certified": 461.06666666666666,
+        "coverage": 0.7841269841269841,
+        "key_disagreement_rate_among_certified": 0.04178716020821284
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3189690,
+        "key_disagreements_item_assignments": 184275,
+        "expected_certified": 506.3,
+        "coverage": 0.8610544217687075,
+        "key_disagreement_rate_among_certified": 0.057772071894133914
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 503685,
+        "key_disagreements_item_assignments": 34965,
+        "expected_certified": 533.0,
+        "coverage": 0.9064625850340136,
+        "key_disagreement_rate_among_certified": 0.06941838649155722
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 551,
+        "key_disagreements_item_assignments": 42,
+        "expected_certified": 551.0,
+        "coverage": 0.9370748299319728,
+        "key_disagreement_rate_among_certified": 0.07622504537205081
+      }
+    ]
+  },
+  "id": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 658350,
+        "key_disagreements_item_assignments": 22050,
+        "expected_certified": 418.0,
+        "coverage": 0.7108843537414966,
+        "key_disagreement_rate_among_certified": 0.03349282296650718
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 940800,
+        "key_disagreements_item_assignments": 43400,
+        "expected_certified": 448.0,
+        "coverage": 0.7619047619047619,
+        "key_disagreement_rate_among_certified": 0.046130952380952384
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3171105,
+        "key_disagreements_item_assignments": 213570,
+        "expected_certified": 503.35,
+        "coverage": 0.8560374149659864,
+        "key_disagreement_rate_among_certified": 0.06734876328598391
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 499905,
+        "key_disagreements_item_assignments": 38745,
+        "expected_certified": 529.0,
+        "coverage": 0.8996598639455783,
+        "key_disagreement_rate_among_certified": 0.07750472589792061
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 549,
+        "key_disagreements_item_assignments": 49,
+        "expected_certified": 549.0,
+        "coverage": 0.9336734693877551,
+        "key_disagreement_rate_among_certified": 0.08925318761384335
+      }
+    ]
+  },
+  "ja": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 669375,
+        "key_disagreements_item_assignments": 28350,
+        "expected_certified": 425.0,
+        "coverage": 0.7227891156462585,
+        "key_disagreement_rate_among_certified": 0.042352941176470586
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 940100,
+        "key_disagreements_item_assignments": 47040,
+        "expected_certified": 447.6666666666667,
+        "coverage": 0.7613378684807256,
+        "key_disagreement_rate_among_certified": 0.05003723008190618
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3113460,
+        "key_disagreements_item_assignments": 209475,
+        "expected_certified": 494.2,
+        "coverage": 0.8404761904761905,
+        "key_disagreement_rate_among_certified": 0.06728045325779036
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 493290,
+        "key_disagreements_item_assignments": 38745,
+        "expected_certified": 522.0,
+        "coverage": 0.8877551020408163,
+        "key_disagreement_rate_among_certified": 0.07854406130268199
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 545,
+        "key_disagreements_item_assignments": 51,
+        "expected_certified": 545.0,
+        "coverage": 0.9268707482993197,
+        "key_disagreement_rate_among_certified": 0.09357798165137615
+      }
+    ]
+  },
+  "ko": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 650475,
+        "key_disagreements_item_assignments": 29925,
+        "expected_certified": 413.0,
+        "coverage": 0.7023809523809523,
+        "key_disagreement_rate_among_certified": 0.04600484261501211
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 922740,
+        "key_disagreements_item_assignments": 44380,
+        "expected_certified": 439.4,
+        "coverage": 0.7472789115646259,
+        "key_disagreement_rate_among_certified": 0.04809588833257472
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3110310,
+        "key_disagreements_item_assignments": 182700,
+        "expected_certified": 493.7,
+        "coverage": 0.839625850340136,
+        "key_disagreement_rate_among_certified": 0.05874012558233745
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 489510,
+        "key_disagreements_item_assignments": 34965,
+        "expected_certified": 518.0,
+        "coverage": 0.8809523809523809,
+        "key_disagreement_rate_among_certified": 0.07142857142857142
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 546,
+        "key_disagreements_item_assignments": 52,
+        "expected_certified": 546.0,
+        "coverage": 0.9285714285714286,
+        "key_disagreement_rate_among_certified": 0.09523809523809523
+      }
+    ]
+  },
+  "pt": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 680400,
+        "key_disagreements_item_assignments": 26775,
+        "expected_certified": 432.0,
+        "coverage": 0.7346938775510204,
+        "key_disagreement_rate_among_certified": 0.03935185185185185
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 957320,
+        "key_disagreements_item_assignments": 46060,
+        "expected_certified": 455.8666666666667,
+        "coverage": 0.7752834467120181,
+        "key_disagreement_rate_among_certified": 0.0481134834747002
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3156525,
+        "key_disagreements_item_assignments": 200610,
+        "expected_certified": 501.0357142857143,
+        "coverage": 0.8521015549076774,
+        "key_disagreement_rate_among_certified": 0.06355406657637751
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 496125,
+        "key_disagreements_item_assignments": 37800,
+        "expected_certified": 525.0,
+        "coverage": 0.8928571428571429,
+        "key_disagreement_rate_among_certified": 0.0761904761904762
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 550,
+        "key_disagreements_item_assignments": 49,
+        "expected_certified": 550.0,
+        "coverage": 0.935374149659864,
+        "key_disagreement_rate_among_certified": 0.0890909090909091
+      }
+    ]
+  },
+  "ru": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 669375,
+        "key_disagreements_item_assignments": 31500,
+        "expected_certified": 425.0,
+        "coverage": 0.7227891156462585,
+        "key_disagreement_rate_among_certified": 0.047058823529411764
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 944860,
+        "key_disagreements_item_assignments": 46480,
+        "expected_certified": 449.93333333333334,
+        "coverage": 0.7651927437641723,
+        "key_disagreement_rate_among_certified": 0.04919247295895688
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3149640,
+        "key_disagreements_item_assignments": 186795,
+        "expected_certified": 499.9428571428571,
+        "coverage": 0.850242954324587,
+        "key_disagreement_rate_among_certified": 0.05930677791747628
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 495180,
+        "key_disagreements_item_assignments": 33075,
+        "expected_certified": 524.0,
+        "coverage": 0.891156462585034,
+        "key_disagreement_rate_among_certified": 0.06679389312977099
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 549,
+        "key_disagreements_item_assignments": 43,
+        "expected_certified": 549.0,
+        "coverage": 0.9336734693877551,
+        "key_disagreement_rate_among_certified": 0.07832422586520947
+      }
+    ]
+  },
+  "sw": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 502425,
+        "key_disagreements_item_assignments": 22050,
+        "expected_certified": 319.0,
+        "coverage": 0.5425170068027211,
+        "key_disagreement_rate_among_certified": 0.0438871473354232
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 727300,
+        "key_disagreements_item_assignments": 39480,
+        "expected_certified": 346.3333333333333,
+        "coverage": 0.5890022675736961,
+        "key_disagreement_rate_among_certified": 0.05428296438883542
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 2607525,
+        "key_disagreements_item_assignments": 173205,
+        "expected_certified": 413.89285714285717,
+        "coverage": 0.703899416909621,
+        "key_disagreement_rate_among_certified": 0.0664250582448874
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 464940,
+        "key_disagreements_item_assignments": 33075,
+        "expected_certified": 492.0,
+        "coverage": 0.8367346938775511,
+        "key_disagreement_rate_among_certified": 0.07113821138211382
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 528,
+        "key_disagreements_item_assignments": 52,
+        "expected_certified": 528.0,
+        "coverage": 0.8979591836734694,
+        "key_disagreement_rate_among_certified": 0.09848484848484848
+      }
+    ]
+  },
+  "zh": {
+    "items": 588,
+    "layouts": [
+      {
+        "shape": "5+5",
+        "distinct_partitions": 126,
+        "certified_item_assignments": 0,
+        "key_disagreements_item_assignments": 0,
+        "expected_certified": 0.0,
+        "coverage": 0.0,
+        "key_disagreement_rate_among_certified": null
+      },
+      {
+        "shape": "4+4+2",
+        "distinct_partitions": 1575,
+        "certified_item_assignments": 663075,
+        "key_disagreements_item_assignments": 26775,
+        "expected_certified": 421.0,
+        "coverage": 0.7159863945578231,
+        "key_disagreement_rate_among_certified": 0.040380047505938245
+      },
+      {
+        "shape": "4+3+3",
+        "distinct_partitions": 2100,
+        "certified_item_assignments": 936180,
+        "key_disagreements_item_assignments": 46060,
+        "expected_certified": 445.8,
+        "coverage": 0.7581632653061224,
+        "key_disagreement_rate_among_certified": 0.049199940182443544
+      },
+      {
+        "shape": "3+3+2+2",
+        "distinct_partitions": 6300,
+        "certified_item_assignments": 3114405,
+        "key_disagreements_item_assignments": 209160,
+        "expected_certified": 494.35,
+        "coverage": 0.8407312925170068,
+        "key_disagreement_rate_among_certified": 0.06715889551936886
+      },
+      {
+        "shape": "2+2+2+2+2",
+        "distinct_partitions": 945,
+        "certified_item_assignments": 490455,
+        "key_disagreements_item_assignments": 38745,
+        "expected_certified": 519.0,
+        "coverage": 0.8826530612244898,
+        "key_disagreement_rate_among_certified": 0.0789980732177264
+      },
+      {
+        "shape": "1+1+1+1+1+1+1+1+1+1",
+        "distinct_partitions": 1,
+        "certified_item_assignments": 547,
+        "key_disagreements_item_assignments": 56,
+        "expected_certified": 547.0,
+        "coverage": 0.9302721088435374,
+        "key_disagreement_rate_among_certified": 0.10237659963436929
+      }
+    ]
+  }
+}
