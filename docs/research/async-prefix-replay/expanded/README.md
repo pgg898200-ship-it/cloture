@@ -2,7 +2,7 @@
 
 If a test uses a fixed launch order, the fastest replies can be misleading. Waiting for every earlier worker is also unnecessary. Fill every missing slot with a win, then with a loss. If both histories agree on whether the threshold is ever crossed, the decision is settled. If they disagree, the evidence still permits either answer.
 
-[Interactive article (download and open locally)](How-many-agents-must-finish.html) · [Illustrated PDF](How-many-agents-must-finish.pdf) · [Original study](../README.md)
+[Interactive article (download and open locally)](How-many-agents-must-finish.html) · [Illustrated PDF](How-many-agents-must-finish.pdf) · [Reproduce the six field replays](methods/README.md) · [Original study](../README.md)
 
 We tested this rule on 69,977 timed, graded agent runs, 339,072 agent-attributed pull requests, 1,678,464 unique scheduler jobs and 5,344,021 LLM service request rows. These are four different units across six datasets. Each field comparison holds the schedule fixed and preserves the launch-order verdict.
 

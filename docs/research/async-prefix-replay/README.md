@@ -1,5 +1,7 @@
 # When can a swarm decide before a slow agent answers?
 
+**Expanded study.** [How many agents must finish?](expanded/README.md) adds six field datasets, a test for when a crossing becomes impossible, and an interactive visual explanation.
+
 A slow agent can keep a decision waiting long after its answer has ceased to matter. In a replay of METR’s HCAST evaluations, we could establish the same decision more than three hours earlier in the median group that reached one. On a second suite, the median gain was nineteen milliseconds. The difference turns on a question a coordinator can answer exactly: could the missing results still change whether the test crosses its threshold?
 
 First consider what happens if the coordinator simply takes the fastest replies. Give 128 agents the same question. Each independently answers A with probability 0.6 and B with probability 0.4. Let B answers return first. We ran this experiment against Cloture 0.2.0, an open-source library that stops sampling when it has enough evidence for a winner. At a requested error rate of 5%, it certified **B in 200 of 200 runs**. Every decision took nine replies.
