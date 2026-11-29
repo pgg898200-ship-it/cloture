@@ -1,5 +1,7 @@
 # What changes as the worker pool grows?
 
+[Download the standalone article, *When fast workers get extra votes*](https://raw.githubusercontent.com/pgg898200-ship-it/cloture/research/fixed-roster-replay/benchmarks/fixed_roster/expanded/When-fast-workers-get-extra-votes.html). Open the downloaded HTML file in a browser to read it offline and use its interactive figures. [View the article file on GitHub](When-fast-workers-get-extra-votes.html)
+
 The shortest 31 jobs gave the wrong full-batch majority on 13 of 24 additional SWE-TaskFlow panels. Counting confirmed votes inside a **uniformly sampled** prefix lets the collector decide before every member of that prefix has finished, with a 1% error budget per fixed roster. Both rules use the same test and the same exact-quorum fallback.
 
 ![Time, launches and committed service saved as worker capacity changes](slots.svg)
