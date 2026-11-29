@@ -1,0 +1,103 @@
+{
+  "sha256": "a9341e2ef692ae4220830b046da228000becc623a1591c5634728d78c331c32b",
+  "eligible_rows": 339245,
+  "primary_clocks_and_verdict_matched": 5298,
+  "cases": [
+    {
+      "scope": "agent",
+      "days": 7,
+      "offset": 0,
+      "cohorts": 5298,
+      "strict": 2837,
+      "yes": 3016,
+      "median_fifo_minus_dual_seconds": 78875.0,
+      "median_if_admitted_seconds": 73611.0,
+      "strict_if_admitted": 2797,
+      "zero_gain_among_all_no": 2282
+    },
+    {
+      "scope": "agent",
+      "days": 7,
+      "offset": 32,
+      "cohorts": 5295,
+      "strict": 2848,
+      "yes": 3022,
+      "median_fifo_minus_dual_seconds": 79555.0,
+      "median_if_admitted_seconds": 74173.0,
+      "strict_if_admitted": 2808,
+      "zero_gain_among_all_no": 2273
+    },
+    {
+      "scope": "agent_repo",
+      "days": 7,
+      "offset": 0,
+      "cohorts": 2516,
+      "strict": 926,
+      "yes": 1794,
+      "median_fifo_minus_dual_seconds": 0.0,
+      "median_if_admitted_seconds": 0.0,
+      "strict_if_admitted": 432,
+      "zero_gain_among_all_no": 722
+    },
+    {
+      "scope": "agent_repo",
+      "days": 7,
+      "offset": 32,
+      "cohorts": 2002,
+      "strict": 793,
+      "yes": 1442,
+      "median_fifo_minus_dual_seconds": 0.0,
+      "median_if_admitted_seconds": 0.0,
+      "strict_if_admitted": 392,
+      "zero_gain_among_all_no": 560
+    },
+    {
+      "scope": "agent",
+      "days": 1,
+      "offset": 0,
+      "cohorts": 5298,
+      "strict": 1514,
+      "yes": 1677,
+      "median_fifo_minus_dual_seconds": 0.0,
+      "median_if_admitted_seconds": 0.0,
+      "strict_if_admitted": 1451,
+      "zero_gain_among_all_no": 3621
+    },
+    {
+      "scope": "agent",
+      "days": 1,
+      "offset": 32,
+      "cohorts": 5295,
+      "strict": 1522,
+      "yes": 1675,
+      "median_fifo_minus_dual_seconds": 0.0,
+      "median_if_admitted_seconds": 0.0,
+      "strict_if_admitted": 1447,
+      "zero_gain_among_all_no": 3620
+    },
+    {
+      "scope": "agent_repo",
+      "days": 1,
+      "offset": 0,
+      "cohorts": 2516,
+      "strict": 529,
+      "yes": 1520,
+      "median_fifo_minus_dual_seconds": 0.0,
+      "median_if_admitted_seconds": 0.0,
+      "strict_if_admitted": 168,
+      "zero_gain_among_all_no": 996
+    },
+    {
+      "scope": "agent_repo",
+      "days": 1,
+      "offset": 32,
+      "cohorts": 2002,
+      "strict": 501,
+      "yes": 1249,
+      "median_fifo_minus_dual_seconds": 0.0,
+      "median_if_admitted_seconds": 0.0,
+      "strict_if_admitted": 168,
+      "zero_gain_among_all_no": 753
+    }
+  ]
+}

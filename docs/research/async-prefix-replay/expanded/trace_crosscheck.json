@@ -1,0 +1,380 @@
+{
+  "independently_matched_rows": {
+    "hpc": 26226,
+    "burst": 83504
+  },
+  "pool_results": [
+    {
+      "corpus": "BurstGPT",
+      "flipped": "0",
+      "stratum": "all",
+      "panels": 41752,
+      "fifo": {
+        "later": 5694,
+        "median": 0.0,
+        "p90": 1
+      },
+      "five_bins": {
+        "later": 3163,
+        "median": 0.0,
+        "p90": 0
+      },
+      "width8": {
+        "later": 2471,
+        "median": 0.0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 4965,
+        "median": 0.0,
+        "p90": 1
+      },
+      "roster_at_last_start": {
+        "later": 106,
+        "median": 0.0,
+        "before_last_start": 41705
+      }
+    },
+    {
+      "corpus": "BurstGPT",
+      "flipped": "0",
+      "stratum": "verdict,1",
+      "panels": 40953,
+      "fifo": {
+        "later": 5545,
+        "median": 0,
+        "p90": 1
+      },
+      "five_bins": {
+        "later": 3048,
+        "median": 0,
+        "p90": 0
+      },
+      "width8": {
+        "later": 2469,
+        "median": 0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 4931,
+        "median": 0,
+        "p90": 1
+      },
+      "roster_at_last_start": {
+        "later": 73,
+        "median": 0,
+        "before_last_start": 40915
+      }
+    },
+    {
+      "corpus": "BurstGPT",
+      "flipped": "0",
+      "stratum": "verdict,0",
+      "panels": 799,
+      "fifo": {
+        "later": 149,
+        "median": 0,
+        "p90": 1
+      },
+      "five_bins": {
+        "later": 115,
+        "median": 0,
+        "p90": 1
+      },
+      "width8": {
+        "later": 2,
+        "median": 0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 34,
+        "median": 0,
+        "p90": 0
+      },
+      "roster_at_last_start": {
+        "later": 33,
+        "median": 0,
+        "before_last_start": 790
+      }
+    },
+    {
+      "corpus": "BurstGPT",
+      "flipped": "1",
+      "stratum": "all",
+      "panels": 41752,
+      "fifo": {
+        "later": 12012,
+        "median": 0.0,
+        "p90": 3
+      },
+      "five_bins": {
+        "later": 692,
+        "median": 0.0,
+        "p90": 0
+      },
+      "width8": {
+        "later": 22,
+        "median": 0.0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 105,
+        "median": 0.0,
+        "p90": 0
+      },
+      "roster_at_last_start": {
+        "later": 524,
+        "median": 0.0,
+        "before_last_start": 41660
+      }
+    },
+    {
+      "corpus": "BurstGPT",
+      "flipped": "1",
+      "stratum": "verdict,0",
+      "panels": 41435,
+      "fifo": {
+        "later": 11955,
+        "median": 0,
+        "p90": 3
+      },
+      "five_bins": {
+        "later": 665,
+        "median": 0,
+        "p90": 0
+      },
+      "width8": {
+        "later": 4,
+        "median": 0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 70,
+        "median": 0,
+        "p90": 0
+      },
+      "roster_at_last_start": {
+        "later": 521,
+        "median": 0,
+        "before_last_start": 41343
+      }
+    },
+    {
+      "corpus": "BurstGPT",
+      "flipped": "1",
+      "stratum": "verdict,1",
+      "panels": 317,
+      "fifo": {
+        "later": 57,
+        "median": 0,
+        "p90": 52
+      },
+      "five_bins": {
+        "later": 27,
+        "median": 0,
+        "p90": 0
+      },
+      "width8": {
+        "later": 18,
+        "median": 0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 35,
+        "median": 0,
+        "p90": 1
+      },
+      "roster_at_last_start": {
+        "later": 3,
+        "median": 0,
+        "before_last_start": 317
+      }
+    },
+    {
+      "corpus": "HPC",
+      "flipped": "0",
+      "stratum": "all",
+      "panels": 13113,
+      "fifo": {
+        "later": 9617,
+        "median": 2188,
+        "p90": 95186
+      },
+      "five_bins": {
+        "later": 6963,
+        "median": 2,
+        "p90": 4562
+      },
+      "width8": {
+        "later": 4968,
+        "median": 0,
+        "p90": 845
+      },
+      "width32": {
+        "later": 8046,
+        "median": 39,
+        "p90": 5910
+      },
+      "roster_at_last_start": {
+        "later": 5670,
+        "median": 0,
+        "before_last_start": 10453
+      }
+    },
+    {
+      "corpus": "HPC",
+      "flipped": "0",
+      "stratum": "verdict,1",
+      "panels": 12370,
+      "fifo": {
+        "later": 8965,
+        "median": 2234.5,
+        "p90": 85911
+      },
+      "five_bins": {
+        "later": 6513,
+        "median": 2.0,
+        "p90": 3968
+      },
+      "width8": {
+        "later": 4898,
+        "median": 0.0,
+        "p90": 919
+      },
+      "width32": {
+        "later": 7694,
+        "median": 55.0,
+        "p90": 5537
+      },
+      "roster_at_last_start": {
+        "later": 5094,
+        "median": 0.0,
+        "before_last_start": 10208
+      }
+    },
+    {
+      "corpus": "HPC",
+      "flipped": "0",
+      "stratum": "verdict,0",
+      "panels": 743,
+      "fifo": {
+        "later": 652,
+        "median": 370,
+        "p90": 494183
+      },
+      "five_bins": {
+        "later": 450,
+        "median": 2,
+        "p90": 118905
+      },
+      "width8": {
+        "later": 70,
+        "median": 0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 352,
+        "median": 0,
+        "p90": 35253
+      },
+      "roster_at_last_start": {
+        "later": 576,
+        "median": 124,
+        "before_last_start": 245
+      }
+    },
+    {
+      "corpus": "HPC",
+      "flipped": "1",
+      "stratum": "all",
+      "panels": 13113,
+      "fifo": {
+        "later": 12128,
+        "median": 33136,
+        "p90": 291930
+      },
+      "five_bins": {
+        "later": 5917,
+        "median": 0,
+        "p90": 4235
+      },
+      "width8": {
+        "later": 1098,
+        "median": 0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 3950,
+        "median": 0,
+        "p90": 8902
+      },
+      "roster_at_last_start": {
+        "later": 9386,
+        "median": 15763,
+        "before_last_start": 10504
+      }
+    },
+    {
+      "corpus": "HPC",
+      "flipped": "1",
+      "stratum": "verdict,0",
+      "panels": 12237,
+      "fifo": {
+        "later": 11630,
+        "median": 37474,
+        "p90": 305757
+      },
+      "five_bins": {
+        "later": 5634,
+        "median": 0,
+        "p90": 4492
+      },
+      "width8": {
+        "later": 916,
+        "median": 0,
+        "p90": 0
+      },
+      "width32": {
+        "later": 3622,
+        "median": 0,
+        "p90": 9702
+      },
+      "roster_at_last_start": {
+        "later": 9027,
+        "median": 20088,
+        "before_last_start": 10100
+      }
+    },
+    {
+      "corpus": "HPC",
+      "flipped": "1",
+      "stratum": "verdict,1",
+      "panels": 876,
+      "fifo": {
+        "later": 498,
+        "median": 1.0,
+        "p90": 90693
+      },
+      "five_bins": {
+        "later": 283,
+        "median": 0.0,
+        "p90": 362
+      },
+      "width8": {
+        "later": 182,
+        "median": 0.0,
+        "p90": 19
+      },
+      "width32": {
+        "later": 328,
+        "median": 0.0,
+        "p90": 684
+      },
+      "roster_at_last_start": {
+        "later": 359,
+        "median": 0.0,
+        "before_last_start": 404
+      }
+    }
+  ]
+}
