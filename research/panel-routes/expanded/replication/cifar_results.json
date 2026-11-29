@@ -1,0 +1,128 @@
+{
+  "all_uniform_selections": {
+    "4/3/3": {
+      "expected_certified_items": 7960.40599370381,
+      "expected_certified_key_disagreements": 5.141514663092093,
+      "mean_item_probability": 0.796040599370381
+    },
+    "4/4/2": {
+      "expected_certified_items": 7236.917092565108,
+      "expected_certified_key_disagreements": 3.040484390583451,
+      "mean_item_probability": 0.7236917092565108
+    },
+    "5/5": {
+      "expected_certified_items": 0.0,
+      "expected_certified_key_disagreements": 0.0,
+      "mean_item_probability": 0.0
+    }
+  },
+  "attention_check_rows_removed": 25710,
+  "fixed_panel": {
+    "4/3/3": {
+      "certified": 7922,
+      "key_disagreements": 5
+    },
+    "4/4/2": {
+      "certified": 7215,
+      "key_disagreements": 4
+    },
+    "5/5": {
+      "certified": 0,
+      "key_disagreements": 0
+    }
+  },
+  "fixed_panel_by_heldout_agreement": {
+    "heldout_majority_share_ge_90pct": {
+      "4/3/3": 7585,
+      "4/4/2": 7008,
+      "5/5": 0,
+      "items": 8769
+    },
+    "heldout_majority_share_lt_90pct": {
+      "4/3/3": 337,
+      "4/4/2": 207,
+      "5/5": 0,
+      "items": 1231
+    }
+  },
+  "fixed_panel_raw_plurality": {
+    "tie": 49,
+    "unique": 9951,
+    "unique_wrong": 90
+  },
+  "fixed_panel_selection": "first ten distinct annotators per image ordered by SHA256(cifar10h-panel-v1/{image index}/{annotator ID}), IDs break hash ties",
+  "fixed_panel_sha256": "0e593501e9011efc80f4c185c0645d2fb076c71b9be97fe31a76356982d6b96d",
+  "images": 10000,
+  "layout_slot_indices": {
+    "4/3/3": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        4,
+        8,
+        9
+      ]
+    ],
+    "4/4/2": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        4,
+        9
+      ]
+    ],
+    "5/5": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    ]
+  },
+  "max_ratings_per_image": 63,
+  "min_ratings_per_image": 50,
+  "ordinary_ratings": 514200,
+  "raw_rows": 539910,
+  "selected_ballots": 100000,
+  "self_checks": {
+    "all_equality_pattern_layout_checks": 347925,
+    "draw_formula_checks": 36,
+    "exhaustive_layout_checks": 177147
+  },
+  "sha256": "4b0283f9b2ae72a616eeb4a2a38474cc2a238eb041bfb8df5ead3a8a47f35aa3",
+  "source": "https://raw.githubusercontent.com/jcpeterson/cifar-10h/389f22d9d300ec71a4c44735d46f550c94b957ab/data/cifar10h-raw.zip",
+  "source_commit": "389f22d9d300ec71a4c44735d46f550c94b957ab",
+  "uniform_draw_paired_gain": {
+    "expected_additional_images": 723.488901138702,
+    "sd_additional_images_independent_panel_draw_per_image": 25.07005481983055
+  },
+  "unique_annotators": 2571
+}

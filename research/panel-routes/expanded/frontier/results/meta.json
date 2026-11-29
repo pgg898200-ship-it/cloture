@@ -1,0 +1,49 @@
+{
+  "fixture_sha256": "e8666bfe20efe407338faebc2e0d2351102d5aedc0c4ff604b9afc3c2cdcd9a2",
+  "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5",
+    "deepseek-v4.1-flash-flex",
+    "gemini-3.8-flash",
+    "gemma-4-31b",
+    "glm-5.3",
+    "glm-5.3-flash-flex",
+    "gpt-6-luna",
+    "gpt-6.1-sol",
+    "qwen-3.8-27b"
+  ],
+  "original_vector": "0010111001",
+  "route_ids": {
+    "0": "LLM Gateway",
+    "1": "Neuralwatt",
+    "2": "hypothetical third",
+    "3": "hypothetical fourth"
+  },
+  "rows": 5880,
+  "languages": [
+    "ar",
+    "de",
+    "en",
+    "id",
+    "ja",
+    "ko",
+    "pt",
+    "ru",
+    "sw",
+    "zh"
+  ],
+  "source_items": 588,
+  "train_ids": 292,
+  "heldout_ids": 296,
+  "partitions": 43947,
+  "labeled_layouts": 1048576,
+  "transfer_max_new": 2,
+  "transfer_max_moves": 4,
+  "learned": "0012213031",
+  "balanced": "0010112233",
+  "heldout_nonenglish_delta": 0.0011261261261261261,
+  "heldout_nonenglish_delta_cluster_bootstrap95": [
+    -0.0033783783783783786,
+    0.005630630630630631
+  ]
+}

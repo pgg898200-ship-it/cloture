@@ -1,0 +1,94 @@
+{
+  "developers": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ]
+  ],
+  "by_route_count": {
+    "1": {
+      "partitions": 1,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "2": {
+      "partitions": 511,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "3": {
+      "partitions": 9330,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "4": {
+      "partitions": 34105,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "5": {
+      "partitions": 42525,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "6": {
+      "partitions": 22827,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "7": {
+      "partitions": 5880,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "8": {
+      "partitions": 750,
+      "partition_and_sole_dissent_assignments_certified": 0,
+      "partitions_certifying_some_sole_dissent": 0,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "9": {
+      "partitions": 45,
+      "partition_and_sole_dissent_assignments_certified": 90,
+      "partitions_certifying_some_sole_dissent": 45,
+      "partitions_certifying_every_sole_dissent": 0
+    },
+    "10": {
+      "partitions": 1,
+      "partition_and_sole_dissent_assignments_certified": 10,
+      "partitions_certifying_some_sole_dissent": 1,
+      "partitions_certifying_every_sole_dissent": 1
+    }
+  },
+  "total_partitions": 115975,
+  "distinct_partition_and_sole_dissent_cases": 1159750,
+  "nine_route_two_dissent_cases_checked": 4050,
+  "nine_route_two_dissent_cases_certified": {
+    "different_labels_inside_shared_route": 45
+  }
+}

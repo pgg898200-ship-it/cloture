@@ -1,0 +1,329 @@
+{
+  "placements_examined": 115975,
+  "feasible_by_min_moves_and_routes": [
+    {
+      "moves": 6,
+      "routes": 5,
+      "placements": 825,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        3,
+        12,
+        48,
+        192,
+        768
+      ]
+    },
+    {
+      "moves": 6,
+      "routes": 6,
+      "placements": 2925,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        3,
+        12,
+        48,
+        192,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 6,
+      "routes": 7,
+      "placements": 1200,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        3,
+        12,
+        48,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 6,
+      "routes": 8,
+      "placements": 100,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        3,
+        20,
+        8,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 7,
+      "routes": 6,
+      "placements": 1200,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        3,
+        12,
+        144,
+        288,
+        64,
+        512
+      ]
+    },
+    {
+      "moves": 7,
+      "routes": 7,
+      "placements": 1350,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        3,
+        12,
+        144,
+        32,
+        64,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 7,
+      "routes": 8,
+      "placements": 330,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        3,
+        12,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 7,
+      "routes": 9,
+      "placements": 20,
+      "min_tolerated_positions": 2,
+      "max_tolerated_positions": 2,
+      "example_max": [
+        3,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 8,
+      "routes": 5,
+      "placements": 120,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        5,
+        18,
+        40,
+        192,
+        768
+      ]
+    },
+    {
+      "moves": 8,
+      "routes": 6,
+      "placements": 600,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        5,
+        18,
+        40,
+        192,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 8,
+      "routes": 7,
+      "placements": 600,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        5,
+        18,
+        40,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 8,
+      "routes": 8,
+      "placements": 200,
+      "min_tolerated_positions": 0,
+      "max_tolerated_positions": 0,
+      "example_max": [
+        5,
+        18,
+        8,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 8,
+      "routes": 9,
+      "placements": 25,
+      "min_tolerated_positions": 2,
+      "max_tolerated_positions": 2,
+      "example_max": [
+        5,
+        2,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    {
+      "moves": 8,
+      "routes": 10,
+      "placements": 1,
+      "min_tolerated_positions": 10,
+      "max_tolerated_positions": 10,
+      "example_max": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    }
+  ],
+  "universal_one_dissent_with_developer_changes": [
+    {
+      "new_developers": 0,
+      "min_routes": 10,
+      "min_route_moves_at_min_routes": 8,
+      "example_layout": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "example_unsplit_developer_pairs": [
+        3,
+        24,
+        96,
+        384
+      ]
+    },
+    {
+      "new_developers": 1,
+      "min_routes": 10,
+      "min_route_moves_at_min_routes": 8,
+      "example_layout": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "example_unsplit_developer_pairs": [
+        3,
+        24,
+        96
+      ]
+    },
+    {
+      "new_developers": 2,
+      "min_routes": 8,
+      "min_route_moves_at_min_routes": 7,
+      "example_layout": [
+        1,
+        2,
+        4,
+        40,
+        80,
+        128,
+        256,
+        512
+      ],
+      "example_unsplit_developer_pairs": [
+        24,
+        96
+      ]
+    },
+    {
+      "new_developers": 3,
+      "min_routes": 8,
+      "min_route_moves_at_min_routes": 6,
+      "example_layout": [
+        1,
+        2,
+        4,
+        136,
+        48,
+        64,
+        256,
+        512
+      ],
+      "example_unsplit_developer_pairs": [
+        24
+      ]
+    },
+    {
+      "new_developers": 4,
+      "min_routes": 5,
+      "min_route_moves_at_min_routes": 6,
+      "example_layout": [
+        3,
+        12,
+        48,
+        192,
+        768
+      ],
+      "example_unsplit_developer_pairs": []
+    }
+  ]
+}

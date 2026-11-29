@@ -1,0 +1,61 @@
+{
+  "4/4/2": [
+    {
+      "certified": 438,
+      "disagreed_with_key": 15,
+      "assignments": 25
+    }
+  ],
+  "4/3/3": [
+    {
+      "certified": 450,
+      "disagreed_with_key": 21,
+      "assignments": 10
+    },
+    {
+      "certified": 456,
+      "disagreed_with_key": 21,
+      "assignments": 10
+    },
+    {
+      "certified": 458,
+      "disagreed_with_key": 19,
+      "assignments": 10
+    },
+    {
+      "certified": 460,
+      "disagreed_with_key": 20,
+      "assignments": 10
+    },
+    {
+      "certified": 461,
+      "disagreed_with_key": 17,
+      "assignments": 10
+    },
+    {
+      "certified": 461,
+      "disagreed_with_key": 19,
+      "assignments": 10
+    },
+    {
+      "certified": 461,
+      "disagreed_with_key": 21,
+      "assignments": 10
+    },
+    {
+      "certified": 466,
+      "disagreed_with_key": 18,
+      "assignments": 10
+    },
+    {
+      "certified": 466,
+      "disagreed_with_key": 19,
+      "assignments": 10
+    },
+    {
+      "certified": 468,
+      "disagreed_with_key": 18,
+      "assignments": 10
+    }
+  ]
+}

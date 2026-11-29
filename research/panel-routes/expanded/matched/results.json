@@ -1,0 +1,334 @@
+{
+  "multilingual_revision": "691773a72b353486961d40e99a6c5cbe31c89c43",
+  "archive_revision": "f418b116db00b065c2aea046518d8fcf74d39872",
+  "english_items": 588,
+  "archive_items": 12032,
+  "exact_matches": 509,
+  "excluded_unique": 79,
+  "exclusions": {
+    "ID absent in archive": [],
+    "Different question or ordered options": [
+      393,
+      413,
+      494,
+      797,
+      1202,
+      1607,
+      1648,
+      2041,
+      2202,
+      2303,
+      2363,
+      2424,
+      2485,
+      2734,
+      2880,
+      2980,
+      3080,
+      3101,
+      3182,
+      3283,
+      3303,
+      3343,
+      3423,
+      3463,
+      3583,
+      3603,
+      3705,
+      3925,
+      4309,
+      4329,
+      4369,
+      4473,
+      4534,
+      4694,
+      5591,
+      6046,
+      6329,
+      6621,
+      6818,
+      6880,
+      6940,
+      7001,
+      7083,
+      7267,
+      7453,
+      7676,
+      9242,
+      9502,
+      9522,
+      9703,
+      9885,
+      9987,
+      10193,
+      10579,
+      10703,
+      11315,
+      11335,
+      11396,
+      11436,
+      11477,
+      11497,
+      11517,
+      11637,
+      11677,
+      11697,
+      11717,
+      11757,
+      11777,
+      11797,
+      11817,
+      11837,
+      11878,
+      11918,
+      11978,
+      12098,
+      12118,
+      12198
+    ],
+    "Different key": [
+      8680,
+      8881
+    ],
+    "Different subject": []
+  },
+  "groups": {
+    "lite_english": {
+      "unresolved_votes": 22,
+      "incomplete_rows": 18,
+      "layouts": [
+        {
+          "shape": "5+5",
+          "distinct_partitions": 126,
+          "certified_item_assignments": 0,
+          "key_disagreements_item_assignments": 0,
+          "expected_certified": 0.0,
+          "coverage": 0.0,
+          "key_disagreement_rate_among_certified": null
+        },
+        {
+          "shape": "4+4+2",
+          "distinct_partitions": 1575,
+          "certified_item_assignments": 607950,
+          "key_disagreements_item_assignments": 22050,
+          "expected_certified": 386.0,
+          "coverage": 0.7583497053045186,
+          "key_disagreement_rate_among_certified": 0.03626943005181347
+        },
+        {
+          "shape": "4+3+3",
+          "distinct_partitions": 2100,
+          "certified_item_assignments": 852040,
+          "key_disagreements_item_assignments": 36400,
+          "expected_certified": 405.73333333333335,
+          "coverage": 0.7971185330713818,
+          "key_disagreement_rate_among_certified": 0.04272099901413079
+        },
+        {
+          "shape": "3+3+2+2",
+          "distinct_partitions": 6300,
+          "certified_item_assignments": 2797515,
+          "key_disagreements_item_assignments": 156240,
+          "expected_certified": 444.05,
+          "coverage": 0.8723968565815324,
+          "key_disagreement_rate_among_certified": 0.05584956649026011
+        },
+        {
+          "shape": "2+2+2+2+2",
+          "distinct_partitions": 945,
+          "certified_item_assignments": 441315,
+          "key_disagreements_item_assignments": 30240,
+          "expected_certified": 467.0,
+          "coverage": 0.9174852652259332,
+          "key_disagreement_rate_among_certified": 0.06852248394004283
+        },
+        {
+          "shape": "1+1+1+1+1+1+1+1+1+1",
+          "distinct_partitions": 1,
+          "certified_item_assignments": 482,
+          "key_disagreements_item_assignments": 36,
+          "expected_certified": 482.0,
+          "coverage": 0.9469548133595285,
+          "key_disagreement_rate_among_certified": 0.07468879668049792
+        }
+      ]
+    },
+    "archive": {
+      "unresolved_votes": 106,
+      "incomplete_rows": 98,
+      "layouts": [
+        {
+          "shape": "5+5",
+          "distinct_partitions": 126,
+          "certified_item_assignments": 0,
+          "key_disagreements_item_assignments": 0,
+          "expected_certified": 0.0,
+          "coverage": 0.0,
+          "key_disagreement_rate_among_certified": null
+        },
+        {
+          "shape": "4+4+2",
+          "distinct_partitions": 1575,
+          "certified_item_assignments": 201600,
+          "key_disagreements_item_assignments": 14175,
+          "expected_certified": 128.0,
+          "coverage": 0.25147347740667975,
+          "key_disagreement_rate_among_certified": 0.0703125
+        },
+        {
+          "shape": "4+3+3",
+          "distinct_partitions": 2100,
+          "certified_item_assignments": 345800,
+          "key_disagreements_item_assignments": 25340,
+          "expected_certified": 164.66666666666666,
+          "coverage": 0.3235101506221349,
+          "key_disagreement_rate_among_certified": 0.07327935222672065
+        },
+        {
+          "shape": "3+3+2+2",
+          "distinct_partitions": 6300,
+          "certified_item_assignments": 1638675,
+          "key_disagreements_item_assignments": 151470,
+          "expected_certified": 260.10714285714283,
+          "coverage": 0.5110159977547011,
+          "key_disagreement_rate_among_certified": 0.09243443635864342
+        },
+        {
+          "shape": "2+2+2+2+2",
+          "distinct_partitions": 945,
+          "certified_item_assignments": 311970,
+          "key_disagreements_item_assignments": 37800,
+          "expected_certified": 330.12698412698415,
+          "coverage": 0.6485795365952537,
+          "key_disagreement_rate_among_certified": 0.12116549668237331
+        },
+        {
+          "shape": "1+1+1+1+1+1+1+1+1+1",
+          "distinct_partitions": 1,
+          "certified_item_assignments": 395,
+          "key_disagreements_item_assignments": 62,
+          "expected_certified": 395.0,
+          "coverage": 0.7760314341846758,
+          "key_disagreement_rate_among_certified": 0.1569620253164557
+        }
+      ]
+    }
+  },
+  "both_panels_complete": {
+    "items": 405,
+    "groups": {
+      "lite_english": [
+        {
+          "shape": "5+5",
+          "distinct_partitions": 126,
+          "certified_item_assignments": 0,
+          "key_disagreements_item_assignments": 0,
+          "expected_certified": 0.0,
+          "coverage": 0.0,
+          "key_disagreement_rate_among_certified": null
+        },
+        {
+          "shape": "4+4+2",
+          "distinct_partitions": 1575,
+          "certified_item_assignments": 491400,
+          "key_disagreements_item_assignments": 18900,
+          "expected_certified": 312.0,
+          "coverage": 0.7703703703703704,
+          "key_disagreement_rate_among_certified": 0.038461538461538464
+        },
+        {
+          "shape": "4+3+3",
+          "distinct_partitions": 2100,
+          "certified_item_assignments": 687120,
+          "key_disagreements_item_assignments": 31360,
+          "expected_certified": 327.2,
+          "coverage": 0.8079012345679012,
+          "key_disagreement_rate_among_certified": 0.045639771801140996
+        },
+        {
+          "shape": "3+3+2+2",
+          "distinct_partitions": 6300,
+          "certified_item_assignments": 2246895,
+          "key_disagreements_item_assignments": 136080,
+          "expected_certified": 356.65,
+          "coverage": 0.8806172839506173,
+          "key_disagreement_rate_among_certified": 0.06056357773727744
+        },
+        {
+          "shape": "2+2+2+2+2",
+          "distinct_partitions": 945,
+          "certified_item_assignments": 353430,
+          "key_disagreements_item_assignments": 26460,
+          "expected_certified": 374.0,
+          "coverage": 0.9234567901234568,
+          "key_disagreement_rate_among_certified": 0.0748663101604278
+        },
+        {
+          "shape": "1+1+1+1+1+1+1+1+1+1",
+          "distinct_partitions": 1,
+          "certified_item_assignments": 387,
+          "key_disagreements_item_assignments": 32,
+          "expected_certified": 387.0,
+          "coverage": 0.9555555555555556,
+          "key_disagreement_rate_among_certified": 0.082687338501292
+        }
+      ],
+      "archive": [
+        {
+          "shape": "5+5",
+          "distinct_partitions": 126,
+          "certified_item_assignments": 0,
+          "key_disagreements_item_assignments": 0,
+          "expected_certified": 0.0,
+          "coverage": 0.0,
+          "key_disagreement_rate_among_certified": null
+        },
+        {
+          "shape": "4+4+2",
+          "distinct_partitions": 1575,
+          "certified_item_assignments": 201600,
+          "key_disagreements_item_assignments": 14175,
+          "expected_certified": 128.0,
+          "coverage": 0.3160493827160494,
+          "key_disagreement_rate_among_certified": 0.0703125
+        },
+        {
+          "shape": "4+3+3",
+          "distinct_partitions": 2100,
+          "certified_item_assignments": 338520,
+          "key_disagreements_item_assignments": 25060,
+          "expected_certified": 161.2,
+          "coverage": 0.3980246913580247,
+          "key_disagreement_rate_among_certified": 0.0740281224152192
+        },
+        {
+          "shape": "3+3+2+2",
+          "distinct_partitions": 6300,
+          "certified_item_assignments": 1554885,
+          "key_disagreements_item_assignments": 143280,
+          "expected_certified": 246.80714285714285,
+          "coverage": 0.6094003527336861,
+          "key_disagreement_rate_among_certified": 0.09214829392527421
+        },
+        {
+          "shape": "2+2+2+2+2",
+          "distinct_partitions": 945,
+          "certified_item_assignments": 277005,
+          "key_disagreements_item_assignments": 34020,
+          "expected_certified": 293.12698412698415,
+          "coverage": 0.7237703311777386,
+          "key_disagreement_rate_among_certified": 0.1228136676233281
+        },
+        {
+          "shape": "1+1+1+1+1+1+1+1+1+1",
+          "distinct_partitions": 1,
+          "certified_item_assignments": 340,
+          "key_disagreements_item_assignments": 55,
+          "expected_certified": 340.0,
+          "coverage": 0.8395061728395061,
+          "key_disagreement_rate_among_certified": 0.16176470588235295
+        }
+      ]
+    }
+  }
+}

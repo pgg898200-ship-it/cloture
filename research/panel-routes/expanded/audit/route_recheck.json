@@ -1,0 +1,20 @@
+{
+  "joint_route_certifications": {
+    "10": 10,
+    "9": 90
+  },
+  "matched": {
+    "all_questions": {
+      "questions": 509,
+      "lite": 852040,
+      "archive": 345800,
+      "denominator": 1068900
+    },
+    "complete_questions": {
+      "questions": 405,
+      "lite": 687120,
+      "archive": 338520,
+      "denominator": 850500
+    }
+  }
+}

@@ -1,0 +1,5 @@
+slice,eligible,min,median,mean,max,learned,deterministic_blind,unique_partitions
+en_train,292,248,250.0,250.16,253,253,250,300
+en_test,296,252,255.0,255.14,260,257,255,300
+other_lang_test,2664,2222,2234.0,2233.94,2246,2234,2231,300
+all_pooled,5880,4853,4883.0,4881.51,4904,4896,4879,300
