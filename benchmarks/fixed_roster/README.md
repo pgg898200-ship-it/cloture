@@ -4,6 +4,10 @@ A release gate asks whether strictly more than half of a frozen roster of tasks 
 
 The scheduler keeps a fixed number of slots busy. In every prefix it counts how many passes and failures have arrived. A decision requires enough confirmed votes for a sequential test to cross its threshold even if every missing vote in that prefix opposes the proposed verdict. A verified absolute quorum anywhere in the roster provides a second, exact exit.
 
+## Complete TaskFlow release
+
+The expanded replay covers all 36 published batches and 36,000 schedules. The shortest 31 jobs reverse the full-roster majority in 18 of 36 batches. At 32 workers the collector saved 5.75% of simulated decision time and 6.09% of launches on the two added prompt conditions, relative to waiting for the same test's complete prefixes. At 700 workers all jobs had already started. [Results, capacity curve and reproduction](expanded/README.md)
+
 ## Matched replay
 
 The inputs are all twelve single-prompt SWE-TaskFlow batches, four models and three runs per model. Each contains 700 fixed task outcomes and selected-attempt durations. Each policy used the same 100 random permutations per batch. With 32 slots, the result was:

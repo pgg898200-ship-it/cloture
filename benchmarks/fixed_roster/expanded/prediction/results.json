@@ -1,0 +1,599 @@
+{
+  "slots": 32,
+  "seeds": 100,
+  "panels": [
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "gemini_3_7_flash-run1",
+      "old_pass": 422,
+      "new_pass": 383,
+      "agreement": 0.8471428571428572,
+      "totals": {
+        "blind": {
+          "starts": 47445,
+          "seconds": 2289699.4081070004,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 54102,
+          "seconds": 2629186.9826249997,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 64975,
+          "seconds": 3173764.0963370013,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "gemini_3_7_flash-run2",
+      "old_pass": 422,
+      "new_pass": 401,
+      "agreement": 0.8842857142857142,
+      "totals": {
+        "blind": {
+          "starts": 31411,
+          "seconds": 1359012.3045909996,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 34960,
+          "seconds": 1522497.1164199996,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 52937,
+          "seconds": 2348371.4009280005,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "gemini_3_7_flash-run3",
+      "old_pass": 422,
+      "new_pass": 386,
+      "agreement": 0.8657142857142858,
+      "totals": {
+        "blind": {
+          "starts": 42635,
+          "seconds": 1878770.6544189996,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 46951,
+          "seconds": 2079525.5792209995,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 63675,
+          "seconds": 2852958.885440999,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "luna-run1",
+      "old_pass": 360,
+      "new_pass": 333,
+      "agreement": 0.8328571428571429,
+      "totals": {
+        "blind": {
+          "starts": 65017,
+          "seconds": 1278222.8072590004,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 67292,
+          "seconds": 1325674.7594509993,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 69314,
+          "seconds": 1369554.7798069997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "luna-run2",
+      "old_pass": 360,
+      "new_pass": 321,
+      "agreement": 0.8328571428571429,
+      "totals": {
+        "blind": {
+          "starts": 52527,
+          "seconds": 828428.29637,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 58008,
+          "seconds": 917737.9419389996,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 65365,
+          "seconds": 1040192.6136140003,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "luna-run3",
+      "old_pass": 360,
+      "new_pass": 334,
+      "agreement": 0.8485714285714285,
+      "totals": {
+        "blind": {
+          "starts": 65692,
+          "seconds": 1164580.7405610003,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 68014,
+          "seconds": 1206349.8674040004,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 69300,
+          "seconds": 1234136.3088639998,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "mini-run1",
+      "old_pass": 312,
+      "new_pass": 300,
+      "agreement": 0.8257142857142857,
+      "totals": {
+        "blind": {
+          "starts": 35140,
+          "seconds": 820532.7826450001,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 44549,
+          "seconds": 1054712.1546869997,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 53210,
+          "seconds": 1271224.4783290003,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "mini-run2",
+      "old_pass": 312,
+      "new_pass": 291,
+      "agreement": 0.8185714285714286,
+      "totals": {
+        "blind": {
+          "starts": 30071,
+          "seconds": 671467.500216,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 39863,
+          "seconds": 905733.8126569999,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 48547,
+          "seconds": 1117982.3124570001,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "mini-run3",
+      "old_pass": 312,
+      "new_pass": 305,
+      "agreement": 0.8271428571428572,
+      "totals": {
+        "blind": {
+          "starts": 38198,
+          "seconds": 862760.0248930001,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 45967,
+          "seconds": 1047565.2293310002,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 56434,
+          "seconds": 1297807.920861,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "terra-run1",
+      "old_pass": 380,
+      "new_pass": 400,
+      "agreement": 0.8342857142857143,
+      "totals": {
+        "blind": {
+          "starts": 35836,
+          "seconds": 687181.3342000003,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 43555,
+          "seconds": 844057.2003359996,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 53523,
+          "seconds": 1046532.9604089997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "terra-run2",
+      "old_pass": 380,
+      "new_pass": 393,
+      "agreement": 0.85,
+      "totals": {
+        "blind": {
+          "starts": 39384,
+          "seconds": 701342.067937,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 46402,
+          "seconds": 834035.7303249999,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 56357,
+          "seconds": 1021958.6399929996,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "terra-run3",
+      "old_pass": 380,
+      "new_pass": 382,
+      "agreement": 0.8514285714285714,
+      "totals": {
+        "blind": {
+          "starts": 48487,
+          "seconds": 947470.4674159997,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 53306,
+          "seconds": 1047371.4646349999,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 63889,
+          "seconds": 1263735.1522149993,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "gemini_3_7_flash-run1",
+      "old_pass": 422,
+      "new_pass": 389,
+      "agreement": 0.8528571428571429,
+      "totals": {
+        "blind": {
+          "starts": 41417,
+          "seconds": 2010933.8536089999,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 47023,
+          "seconds": 2298081.994803999,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 63094,
+          "seconds": 3116106.5581930005,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "gemini_3_7_flash-run2",
+      "old_pass": 422,
+      "new_pass": 402,
+      "agreement": 0.8857142857142857,
+      "totals": {
+        "blind": {
+          "starts": 31438,
+          "seconds": 1353926.1855370004,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 35497,
+          "seconds": 1539262.5316589999,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 53168,
+          "seconds": 2347874.7626509997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "gemini_3_7_flash-run3",
+      "old_pass": 422,
+      "new_pass": 379,
+      "agreement": 0.87,
+      "totals": {
+        "blind": {
+          "starts": 48219,
+          "seconds": 2144848.4201470003,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 55003,
+          "seconds": 2459091.4991110004,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 65172,
+          "seconds": 2928324.1655360004,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "luna-run1",
+      "old_pass": 360,
+      "new_pass": 313,
+      "agreement": 0.8414285714285714,
+      "totals": {
+        "blind": {
+          "starts": 46103,
+          "seconds": 842105.4885529998,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 52202,
+          "seconds": 959756.5311719999,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 59867,
+          "seconds": 1107914.3525939998,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "luna-run2",
+      "old_pass": 360,
+      "new_pass": 316,
+      "agreement": 0.8342857142857143,
+      "totals": {
+        "blind": {
+          "starts": 49369,
+          "seconds": 725300.2223450002,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 54931,
+          "seconds": 811469.7786810001,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 62523,
+          "seconds": 929208.5818529997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "luna-run3",
+      "old_pass": 360,
+      "new_pass": 333,
+      "agreement": 0.8557142857142858,
+      "totals": {
+        "blind": {
+          "starts": 64784,
+          "seconds": 1097340.1282739998,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 67330,
+          "seconds": 1142018.596364,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 69462,
+          "seconds": 1182240.8083099995,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "mini-run1",
+      "old_pass": 312,
+      "new_pass": 295,
+      "agreement": 0.8242857142857143,
+      "totals": {
+        "blind": {
+          "starts": 33092,
+          "seconds": 715712.835771,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 41905,
+          "seconds": 920397.4585780001,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 50625,
+          "seconds": 1123756.899484,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "mini-run2",
+      "old_pass": 312,
+      "new_pass": 291,
+      "agreement": 0.8157142857142857,
+      "totals": {
+        "blind": {
+          "starts": 30723,
+          "seconds": 671693.5472530001,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 41030,
+          "seconds": 914374.6030870001,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 48715,
+          "seconds": 1098994.5834229998,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "mini-run3",
+      "old_pass": 312,
+      "new_pass": 306,
+      "agreement": 0.8228571428571428,
+      "totals": {
+        "blind": {
+          "starts": 38861,
+          "seconds": 874954.231531,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 47160,
+          "seconds": 1071627.4503839999,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 56423,
+          "seconds": 1291859.3144059998,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "terra-run1",
+      "old_pass": 380,
+      "new_pass": 393,
+      "agreement": 0.8414285714285714,
+      "totals": {
+        "blind": {
+          "starts": 41609,
+          "seconds": 752761.1757769999,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 47387,
+          "seconds": 862281.895175,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 56597,
+          "seconds": 1037306.3265679996,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "terra-run2",
+      "old_pass": 380,
+      "new_pass": 382,
+      "agreement": 0.8628571428571429,
+      "totals": {
+        "blind": {
+          "starts": 48695,
+          "seconds": 839791.3183690002,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 52349,
+          "seconds": 905482.689959,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 63488,
+          "seconds": 1109615.21338,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "terra-run3",
+      "old_pass": 380,
+      "new_pass": 376,
+      "agreement": 0.8571428571428571,
+      "totals": {
+        "blind": {
+          "starts": 55788,
+          "seconds": 1098546.6460070002,
+          "wrong": 0
+        },
+        "prior": {
+          "starts": 58638,
+          "seconds": 1159357.924153,
+          "wrong": 0
+        },
+        "shuffled": {
+          "starts": 66424,
+          "seconds": 1319013.0981380001,
+          "wrong": 0
+        }
+      }
+    }
+  ],
+  "totals": {
+    "blind": {
+      "starts": 1061941,
+      "seconds": 26617382.441787012,
+      "wrong": 0
+    },
+    "prior": {
+      "starts": 1203424,
+      "seconds": 30457650.792157996,
+      "wrong": 0
+    },
+    "shuffled": {
+      "starts": 1433084,
+      "seconds": 37630434.213791,
+      "wrong": 0
+    }
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "seeds": 100,
+  "slots": 32,
+  "panels": [
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "gemini_3_7_flash-run1",
+      "totals": {
+        "residual": {
+          "starts": 41453,
+          "seconds": 1991777.7493670003,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 57325,
+          "seconds": 2787790.029754001,
+          "wrong": 1
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "gemini_3_7_flash-run2",
+      "totals": {
+        "residual": {
+          "starts": 24234,
+          "seconds": 1028022.0687320003,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 41257,
+          "seconds": 1810257.2704360005,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "gemini_3_7_flash-run3",
+      "totals": {
+        "residual": {
+          "starts": 38365,
+          "seconds": 1685792.7713609992,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 54589,
+          "seconds": 2432092.004647999,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "luna-run1",
+      "totals": {
+        "residual": {
+          "starts": 61470,
+          "seconds": 1207505.5828179996,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 67034,
+          "seconds": 1323757.2816589994,
+          "wrong": 2
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "luna-run2",
+      "totals": {
+        "residual": {
+          "starts": 46985,
+          "seconds": 737974.0831990001,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 61802,
+          "seconds": 980721.5033970001,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "luna-run3",
+      "totals": {
+        "residual": {
+          "starts": 63792,
+          "seconds": 1128277.524327,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 68684,
+          "seconds": 1221953.183349,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "mini-run1",
+      "totals": {
+        "residual": {
+          "starts": 29220,
+          "seconds": 674174.120617,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 43941,
+          "seconds": 1040088.9938889997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "mini-run2",
+      "totals": {
+        "residual": {
+          "starts": 27440,
+          "seconds": 606566.7965709999,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 38396,
+          "seconds": 870180.932167,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "mini-run3",
+      "totals": {
+        "residual": {
+          "starts": 34105,
+          "seconds": 761993.0690909998,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 47832,
+          "seconds": 1093791.9101580004,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "terra-run1",
+      "totals": {
+        "residual": {
+          "starts": 28577,
+          "seconds": 537035.5117039998,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 45434,
+          "seconds": 880792.8708310004,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "terra-run2",
+      "totals": {
+        "residual": {
+          "starts": 31686,
+          "seconds": 554243.5467560001,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 49725,
+          "seconds": 897376.7709989998,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "qa_tfas_optimized_sol",
+      "panel": "terra-run3",
+      "totals": {
+        "residual": {
+          "starts": 40894,
+          "seconds": 793012.447082,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 57354,
+          "seconds": 1129114.1508269995,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "gemini_3_7_flash-run1",
+      "totals": {
+        "residual": {
+          "starts": 34458,
+          "seconds": 1658957.4182890004,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 51459,
+          "seconds": 2519643.017176,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "gemini_3_7_flash-run2",
+      "totals": {
+        "residual": {
+          "starts": 24487,
+          "seconds": 1034080.192767,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 42929,
+          "seconds": 1881188.8292969991,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "gemini_3_7_flash-run3",
+      "totals": {
+        "residual": {
+          "starts": 45793,
+          "seconds": 2033965.5335570006,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 59147,
+          "seconds": 2649607.642554001,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "luna-run1",
+      "totals": {
+        "residual": {
+          "starts": 39039,
+          "seconds": 704366.8067930001,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 55163,
+          "seconds": 1017386.1291769996,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "luna-run2",
+      "totals": {
+        "residual": {
+          "starts": 43286,
+          "seconds": 631075.3913819997,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 58806,
+          "seconds": 870224.0400829997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "luna-run3",
+      "totals": {
+        "residual": {
+          "starts": 62266,
+          "seconds": 1050465.3810010003,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 67688,
+          "seconds": 1151103.0601269994,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "mini-run1",
+      "totals": {
+        "residual": {
+          "starts": 28211,
+          "seconds": 603068.4830930002,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 42118,
+          "seconds": 925854.3800839997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "mini-run2",
+      "totals": {
+        "residual": {
+          "starts": 28617,
+          "seconds": 620619.9504989998,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 41908,
+          "seconds": 935480.4507349997,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "mini-run3",
+      "totals": {
+        "residual": {
+          "starts": 35796,
+          "seconds": 798365.0783110004,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 51300,
+          "seconds": 1170360.7029259999,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "terra-run1",
+      "totals": {
+        "residual": {
+          "starts": 33800,
+          "seconds": 603457.5641930001,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 50126,
+          "seconds": 912712.5507230001,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "terra-run2",
+      "totals": {
+        "residual": {
+          "starts": 39597,
+          "seconds": 674424.2021339998,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 57067,
+          "seconds": 991053.6764940001,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "group": "split_prompt",
+      "panel": "terra-run3",
+      "totals": {
+        "residual": {
+          "starts": 47666,
+          "seconds": 933994.9858189998,
+          "wrong": 0
+        },
+        "shuffled_residual": {
+          "starts": 63877,
+          "seconds": 1266529.920827,
+          "wrong": 0
+        }
+      }
+    }
+  ],
+  "totals": {
+    "residual": {
+      "starts": 931237,
+      "seconds": 23053216.259462997,
+      "wrong": 0
+    },
+    "shuffled_residual": {
+      "starts": 1274961,
+      "seconds": 32759061.302316997,
+      "wrong": 3
+    }
+  }
+}
